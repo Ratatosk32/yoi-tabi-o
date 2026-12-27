@@ -19,14 +19,22 @@ export function quoteIndex(quotes) {
   };
 }
 
+function excerpt(text) {
+  const t = String(text || '').trim();
+  if (!t) return t;
+  const head = /^[a-z]/.test(t) ? '…' : '';
+  const tail = /[.!?…"'”’)」』。！？）]$/.test(t) ? '' : '…';
+  return head + t + tail;
+}
+
 export function quoteFigure(quote, ui, lang) {
   if (!quote) return null;
   const english = quote.en && quote.en.trim() && quote.en !== quote.text ? quote.en : null;
   const date = checkedDate(quote.checked, lang);
   return h('figure.quote',
     h('blockquote', { cite: quote.url || null },
-      h('p.quote-text', { lang: quote.lang || null }, quote.text),
-      english ? h('p.quote-en', { lang: 'en' }, english) : null),
+      h('p.quote-text', { lang: quote.lang || null }, excerpt(quote.text)),
+      english ? h('p.quote-en', { lang: 'en' }, excerpt(english)) : null),
     h('figcaption.quote-meta', [ui.quoteFromSource, date ? fill(ui.checkedOn, { date }) : null].filter(Boolean).join(' · ')));
 }
 

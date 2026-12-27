@@ -202,11 +202,11 @@
       "blocks": [
         {
           "type": "p",
-          "text": "If you have time for only one railway view in Tokyo, make it Ochanomizu. The Kanda River runs at the bottom of a steep green gorge here, and the gorge is man-made: in the Edo period the Sendai domain dug through the plateau to carry the Kanda River as the castle's outer moat, finishing in 1661 {fact:ochanomizu-gorge}. The name means water for tea, after a temple well whose water was sent to the shogun {fact:s-ochanomizu}. Tokyo's railway engineers have since stacked their lines into the gorge like a model railway built with no space and infinite patience."
+          "text": "If you have time for only one railway view in Tokyo, make it Ochanomizu. The Kanda River runs at the bottom of a steep green gorge here, and the gorge is man-made, dug through the plateau in the Edo period to carry the river as the castle's outer moat {fact:ochanomizu-gorge}. The name means water for tea, after a temple well whose water was sent to the shogun {fact:s-ochanomizu}. Tokyo's railway engineers have since stacked their lines into the gorge like a model railway built with no space and infinite patience."
         },
         {
           "type": "p",
-          "text": "Stand by Hijiri-bashi, the Bridge of Saints, so named because it links two sanctuaries, a Confucian shrine on one bank and an Orthodox cathedral on the other {fact:s-hijiribashi}. Below, a yellow Chuo-Sobu local glides along a viaduct; an orange-striped Chuo Rapid slides out from under a bridge, above a tunnel mouth hung with ivy; further off stands a green steel arch bridge. Then comes the best trick of all: a red Marunouchi Line subway train bursts out of the hillside, crosses the river in daylight and dives straight back into the earth, like a mole checking the weather {fact:ochanomizu-marunouchi}."
+          "text": "Stand by Hijiri-bashi, the Bridge of Saints, which links a Confucian shrine on one bank to an Orthodox cathedral on the other {fact:s-hijiribashi}. Below, a yellow Chuo-Sobu local glides along a viaduct, and an orange-striped Chuo Rapid slides out from under a bridge, above a tunnel mouth hung with ivy. Then comes the best trick of all: a red Marunouchi Line subway train bursts out of the hillside, crosses the river in daylight and dives straight back into the earth, like a mole checking the weather {fact:ochanomizu-marunouchi}."
         },
         {
           "type": "photo",
@@ -216,7 +216,7 @@
         },
         {
           "type": "p",
-          "text": "The next day, between Shinjuku and Yoyogi, comes one of the most Japanese objects in Japan: the {ja:踏切|fumikiri}, the level crossing. A yellow-and-black cross, twin red lamps blinking in turn, an arrow showing which way the next train is coming, a striped barrier, an emergency button and a pink stencil in four languages begging pedestrians not to stop on the tracks. A silver Odakyu train with a blue stripe rolls through {fact:yoyogi-odakyu}. Behind it rises the spired NTT Docomo Yoyogi Building, which to a European eye looks like the Empire State Building on a business trip."
+          "text": "The next day, between Shinjuku and Yoyogi, comes one of the most Japanese objects in Japan: the {ja:踏切|fumikiri}, the level crossing, with its yellow-and-black cross, twin red lamps blinking in turn, an arrow showing which way the next train is coming and a pink stencil in four languages begging pedestrians not to stop on the tracks. A silver Odakyu train with a blue stripe rolls through. Behind it rises the spired NTT Docomo Yoyogi Building, which to a European eye looks like the Empire State Building on a business trip."
         },
         {
           "type": "photo",
@@ -228,7 +228,7 @@
           "type": "aside",
           "about": "Trains",
           "title": "Fewer crossings, far fewer crashes",
-          "text": "Japan still has about 32,000 level crossings, down from 71,070 in 1960. Accidents at them have fallen from 5,482 a year in 1960 to a provisional 184 in fiscal 2025, as crossings were closed or upgraded one by one, decade after decade.",
+          "text": "Japan still has about 32,000 level crossings, fewer than half as many as in 1960. Accidents at them have fallen even faster, from 5,482 a year in 1960 to a provisional 184 in fiscal 2025, as crossings were closed or upgraded one by one, decade after decade.",
           "ja": "踏切",
           "romaji": "fumikiri",
           "source": {
@@ -238,7 +238,7 @@
         },
         {
           "type": "p",
-          "text": "A crossing like this is Tokyo's railway at its smallest; just up the line it is at its largest. Shinjuku is the busiest station on Earth, with an average of 2.7 million passengers a day in 2022 {fact:s-shinjuku-station}. Shinjuku Gyoen, a few minutes' walk from the crowds, is a garden of lawns and quiet. In Shibuya the scramble crossing turns green and fills from every corner at once, about 3,000 people in one phase {fact:shibuya-crossing}, and then empties again. By the station the bronze Hachiko still waits for his master's train {fact:s-hachiko}. Of these districts there are no photographs from this trip, only the memory of a good day."
+          "text": "A crossing like this is Tokyo's railway at its smallest; just up the line it is at its largest. Shinjuku is the busiest station on Earth, with an average of 2.7 million passengers a day in 2022 {fact:s-shinjuku-station}, and Shinjuku Gyoen, a few minutes' walk from the crowds, is a garden of lawns and quiet. In Shibuya the scramble crossing turns green, fills from every corner at once and empties again. Of these districts there are no photographs from this trip, only the memory of a good day."
         },
         {
           "type": "pull",
@@ -252,7 +252,7 @@
           "type": "aside",
           "about": "Trains",
           "title": "Sixty years without a passenger casualty",
-          "text": "The Tokaido Shinkansen opened in 1964. Its operator, JR Central, reports no passenger deaths or injuries since service began, an average delay of 1.6 minutes per train in fiscal 2023 with typhoons and earthquakes included, 372 trains and about 432,000 passengers a day, and a top speed of 285 km/h.",
+          "text": "The Tokaido Shinkansen opened in 1964. Its operator, JR Central, reports no passenger deaths or injuries since service began, and an average delay of 1.6 minutes per train in fiscal 2023, typhoons and earthquakes included. A kitchen timer would barely get going.",
           "ja": "東海道新幹線",
           "romaji": "Tokaido Shinkansen",
           "source": {
