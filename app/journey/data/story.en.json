@@ -15,7 +15,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "The first night in Tokyo brings a particular kind of tired. The traveller's body is still running on another continent's clock, while the eyes are asked to read a river of light. Ueno after dark on 11 December is a fine place to start: along Chuo-dori a green city bus, somehow both enormous and polite, waits at the lights, and the neon does not so much glow as narrate. Signs climb the buildings like books stacked on a shelf, written from top to bottom."
+          "text": "The first night in Tokyo brings a particular kind of tired. The traveller's body is still running on another continent's clock, while the eyes are asked to read a river of light. Ueno after dark on 11 December is a fine place to start: along Chuo-dori a green city bus, somehow both enormous and polite, waits at the lights, and the neon does not so much glow as narrate. Signs climb the buildings like books stacked on a shelf, written from top to bottom. The ears, meanwhile, report something stranger than the eyes: for one of the world's great cities, Tokyo is astonishingly quiet. Even on the big avenues the traffic hums rather than roars, and nobody leans on a horn; the [Road Traffic Act](https://laws.e-gov.go.jp/law/335AC0000000105) forbids sounding one except at the few blind corners where a sign demands it, or to prevent danger."
         },
         {
           "type": "photo",
@@ -78,6 +78,22 @@
         {
           "type": "p",
           "text": "The temple lands around it became something new in 1873, when the Meiji government ordered public parks and the burnt-out precincts of Kan'ei-ji on Ueno Hill were designated park land, the first in Japan by local reckoning {fact:s-ueno-park}. Ueno Zoo is up the hill; its last two pandas flew back to China in January 2026, leaving Japan without a single panda for the first time since 1972 {fact:ueno-no-pandas}. At dawn the park belongs to joggers, crows and very small dogs in very good coats."
+        },
+        {
+          "type": "p",
+          "text": "It is cold, the dry winter cold that finds the gap between glove and sleeve, and at the edge of the park the most welcome resident turns out to be a machine. A drinks vending machine glows beside the path, and in the same window as the chilled bottles stands a row of cans labelled in red: hot. A coin, a clunk, and a can almost too hot to hold drops into the tray. It warms the hands first and the rest of the traveller second, and after the morning's language exam it is a relief to meet a shopkeeper that asks no questions at all."
+        },
+        {
+          "type": "aside",
+          "about": "Everyday Japan",
+          "title": "Two climates in one box",
+          "text": "A standard Japanese drink machine keeps two climates in one box: ice-cold cans and bottles share the shelves with piping-hot ones, red labels by the buttons for hot, blue for cold. Some machines even pump the heat produced by their cooling into warming the coffee, a thrift worthy of a temple kitchen. The fleet is shrinking, though: drink machines recently [fell below two million](https://www.sakigake.jp/news/article/20260406CO0082/) for the first time in thirty years of records.",
+          "ja": "自販機",
+          "romaji": "jihanki",
+          "source": {
+            "label": "Nippon.com: vending machines",
+            "url": "https://www.nippon.com/en/articles/-/19502"
+          }
         },
         {
           "type": "p",
@@ -910,7 +926,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Every button is in Japanese. Shinkansen number four, Mishima to Tokyo on 20 December, completes the set, and the new base near Asakusabashi is a room with its own small kitchen: a washing machine, a hob and a microwave, none of which behaves like its European cousin. Out comes the study app, and the washer is decoded one character at a time, like a codebreaker in a war film. The machine, meanwhile, weighs the laundry by itself and decides how much water it deserves. It is clearly the more intelligent party in the relationship."
+          "text": "Every button is in Japanese. Shinkansen number four, Mishima to Tokyo on 20 December, completes the set, and the new base near Asakusabashi is a room with its own small kitchen: a washing machine, a hob and a microwave, none of which behaves like its European cousin. Out comes the study app, and the washer is decoded one character at a time, like a codebreaker in a war film. The machine, meanwhile, weighs the laundry by itself and decides how much water it deserves. It is clearly the more intelligent party in the relationship. The toilet, whose control panel outdoes the washing machine's, deserves a long story of its own, so this one will not even try."
         },
         {
           "type": "aside",
@@ -989,6 +1005,10 @@
             "label": "Kikkoman Food Forum: the story of ramen",
             "url": "https://www.kikkoman.com/en/foodforum/the-japanese-table/32-4.html"
           }
+        },
+        {
+          "type": "p",
+          "text": "Ramen night begins at a machine. Inside the door of a small shop stands a {ja:食券機|shokkenki}, a ticket vending machine with a wall of buttons: money in, button pressed, paper ticket out, and the ticket goes across the counter to the cook. No menu, no conversation, no bill; the whole negotiation takes place between a customer and a vending machine. Then the bowl arrives, and it is superb. The last rule is the hardest for a European who likes to linger: [in Japan ramen counts as fast food, and diners are expected to eat and move on](https://www.tastingtable.com/2252468/japanese-ramen-restaurants-time-rules-tourists/). So the bowl is emptied, the stool goes to the next person in line, and the traveller is back on the pavement, warm, happy and slightly stunned at how short paradise can be."
         },
         {
           "type": "tip",
