@@ -77,7 +77,7 @@
         },
         {
           "type": "p",
-          "text": "The temple lands around it became something new in 1873, when the Meiji government ordered public parks and the burnt-out precincts of Kan'ei-ji on Ueno Hill were designated park land, the first in Japan by local reckoning {fact:s-ueno-park}. Ueno Zoo is up the hill; its last two pandas flew back to China in January 2026, leaving Japan without a single panda for the first time since 1972 {fact:ueno-no-pandas}. At dawn the park belongs to joggers, crows and very small dogs in very good coats."
+          "text": "The temple lands around it became something new in 1873, when the Meiji government ordered public parks and the burnt-out precincts of Kan'ei-ji on Ueno Hill were designated park land, the first in Japan by local reckoning {fact:s-ueno-park}. Ueno Zoo is up the hill; its last two pandas left for China in January 2026, leaving Japan without a single panda for the first time since 1972 {fact:ueno-no-pandas}. At dawn the park belongs to joggers, crows and very small dogs in very good coats."
         },
         {
           "type": "p",
@@ -87,7 +87,7 @@
           "type": "aside",
           "about": "Everyday Japan",
           "title": "Two climates in one box",
-          "text": "A standard Japanese drink machine keeps two climates in one box: ice-cold cans and bottles share the shelves with piping-hot ones, red labels by the buttons for hot, blue for cold. Some machines even pump the heat produced by their cooling into warming the coffee, a thrift worthy of a temple kitchen. The fleet is shrinking, though: drink machines recently [fell below two million](https://www.sakigake.jp/news/article/20260406CO0082/) for the first time in thirty years of records.",
+          "text": "A standard Japanese drink machine keeps two climates in one box: ice-cold cans and bottles share the shelves with piping-hot ones, red labels by the buttons for hot, blue for cold. Some machines even pump the heat produced by their cooling into warming the coffee, a thrift worthy of a temple kitchen. The fleet is shrinking, though: drink machines [fell below two million](https://www.sakigake.jp/news/article/20260406CO0082/) at the end of 2025, for the first time in thirty years of records.",
           "ja": "自販機",
           "romaji": "jihanki",
           "source": {
@@ -163,7 +163,7 @@
         },
         {
           "type": "p",
-          "text": "Inside the walls, the East Gardens occupy the castle's former inner compounds, free and open to all since 1968 {fact:s-east-gardens}. You can climb the bare stone platform laid in 1658 for a new main keep that was never built; the keep it was meant to replace, the tallest castle tower ever raised in Japan, burned in 1657 {fact:imperial-palace-keep}. Autumn arrives late in Tokyo: in mid-December the maples of the Ninomaru garden are still blazing, and the glass towers of Otemachi peer over the pines like neighbours over a fence."
+          "text": "Inside the walls, the East Gardens occupy the castle's former inner compounds, open to all since 1968 {fact:s-east-gardens}. You can climb the bare stone platform laid in 1658 for a new main keep that was never built; the keep it was meant to replace, the tallest castle tower ever raised in Japan, burned in 1657 {fact:imperial-palace-keep}. Autumn arrives late in Tokyo: in mid-December the maples of the Ninomaru garden are still blazing, and the glass towers of Otemachi peer over the pines like neighbours over a fence."
         },
         {
           "type": "photo",
@@ -173,7 +173,7 @@
         },
         {
           "type": "p",
-          "text": "A short walk east lies Nihonbashi. On the fifth floor of a department store nearby is the first permanent Pokémon Café, opened in 2018 after years of pop-ups {fact:pokemon-cafe-first}, and it proves every bit as much fun as it sounds, at any age. Outside, the district does what Tokyo does best, which is to put a glass tower next to a lamp post that remembers another century, while cranes stand over everything like herons. And in the middle of it all is the bridge itself, Nihonbashi, the Bridge of Japan, where every road in the country begins."
+          "text": "A short walk east lies Nihonbashi. On the fifth floor of a shopping centre nearby is the first permanent Pokémon Café, opened in 2018 after years of pop-ups {fact:pokemon-cafe-first}, and it proves every bit as much fun as it sounds, at any age. Outside, the district does what Tokyo does best, which is to put a glass tower next to a lamp post that remembers another century, while cranes stand over everything like herons. And in the middle of it all is the bridge itself, Nihonbashi, the Bridge of Japan, where the nation's road network begins."
         },
         {
           "type": "aside",
@@ -244,7 +244,7 @@
           "type": "aside",
           "about": "Trains",
           "title": "Fewer crossings, far fewer crashes",
-          "text": "Japan still has about 32,000 level crossings, fewer than half as many as in 1960. Accidents at them have fallen even faster, from 5,482 a year in 1960 to a provisional 184 in fiscal 2025, as crossings were closed or upgraded one by one, decade after decade.",
+          "text": "Japan still has about 32,000 level crossings, fewer than half as many as in 1960. Accidents at them have fallen even faster, from 5,482 in fiscal 1960 to a provisional 184 in fiscal 2025.",
           "ja": "踏切",
           "romaji": "fumikiri",
           "source": {
@@ -267,8 +267,8 @@
         {
           "type": "aside",
           "about": "Trains",
-          "title": "Sixty years without a passenger casualty",
-          "text": "The Tokaido Shinkansen opened in 1964. Its operator, JR Central, reports no passenger deaths or injuries since service began, and an average delay of 1.6 minutes per train in fiscal 2023, typhoons and earthquakes included. A kitchen timer would barely get going.",
+          "title": "Sixty years without an accident hurting a passenger",
+          "text": "The Tokaido Shinkansen opened in 1964. Its operator, JR Central, reports no accident killing or injuring passengers on board since service began, and an average delay of 1.6 minutes per train in fiscal 2023, delays from natural disasters included. A kitchen timer would barely get going.",
           "ja": "東海道新幹線",
           "romaji": "Tokaido Shinkansen",
           "source": {
@@ -337,7 +337,7 @@
         },
         {
           "type": "p",
-          "text": "Downtown, Kyoto shows another face. A group in rental kimono crosses the road, obis tied in elaborate bows, phones in hand. A few streets away, in the afternoon light, the great dark gate of Bukko-ji frames its main hall, and its name, the Light of Amida, comes from a dream: when rivals stole the temple's sacred image, Emperor Go-Daigo dreamed of a ray of light that led his men to it {fact:s-bukkoji}."
+          "text": "Downtown, Kyoto shows another face. A group in rental kimono crosses the road, obis tied in elaborate bows, phones in hand. A few streets away, in the afternoon light, the great dark gate of Bukko-ji frames its main hall, and its name, the Light of Amida, comes, by the temple's account, from a dream: when rivals stole the temple's sacred image, Emperor Go-Daigo dreamed of a ray of light that led his men to it {fact:s-bukkoji}."
         },
         {
           "type": "photo",
@@ -369,7 +369,7 @@
         },
         {
           "type": "p",
-          "text": "Evening ends in Nishiki Market, about 390 metres long and known as Kyoto's kitchen {fact:s-nishiki}. Under a roof of coloured glass, lanterns marked 錦, nishiki, brocade, hang over pickles, tofu, sweets, skewers and a crowd moving at the speed of chopsticks. Beneath your feet runs the secret of the place: cool groundwater that kept the stalls' food fresh in wells long before refrigerators {fact:nishiki-water}. And when a rival market nearly had it shut down in the 1770s, the man who saved it was a painter {fact:nishiki-jakuchu}."
+          "text": "Evening ends in Nishiki Market, about 390 metres long and known as Kyoto's kitchen {fact:s-nishiki}. Under a roof of coloured glass, lanterns marked 錦, nishiki, brocade, hang over pickles, tofu, sweets, skewers and a crowd moving at the speed of chopsticks. Beneath your feet runs the secret of the place: cool groundwater that kept the stalls' food fresh in wells long before refrigerators {fact:nishiki-water}. And when a rival market nearly had it shut down in the 1770s, the district head who fought to save it was a painter {fact:nishiki-jakuchu}."
         },
         {
           "type": "photo",
@@ -437,7 +437,7 @@
         },
         {
           "type": "p",
-          "text": "Climb into the forest toward Kasuga Taisha and the deer give way to lanterns. They wear moss like fur hats, ferns grow from their roofs, and every one of them was a gift: first from aristocrats, monks and warriors, later from merchants, and finally from ordinary people who pooled their money {fact:kasuga-taisha-toro-donors}. Kasuga has nearly 3,000 lanterns, all lit together only at two festivals a year {fact:s-kasuga-lanterns}. Like the gates of Inari, the lanterns are thank-you notes paid for by their senders: Japan has been crowdfunding its sacred places for a very long time."
+          "text": "Climb into the forest toward Kasuga Taisha and the deer give way to lanterns. They wear moss like fur hats, ferns grow from their roofs, and every one of them was a gift: first from aristocrats, monks and warriors, later from merchants, and finally from ordinary people who pooled their money {fact:kasuga-taisha-toro-donors}. Kasuga has nearly 3,000 lanterns, lit only at two festivals a year {fact:s-kasuga-lanterns}. Like the gates of Inari, the lanterns are thank-you notes paid for by their senders: Japan has been crowdfunding its sacred places for a very long time."
         },
         {
           "type": "photo",
@@ -508,7 +508,7 @@
         },
         {
           "type": "p",
-          "text": "Down at the river the weather has painted a scroll. Fog lies across the forested hills in long white bands, the pleasure boats wait at their moorings, and the water is the colour of weak tea. This one river changes its name like a traveller changes trains: officially it is the Katsura, but from Hozu Bridge near Kameoka it is the Hozu, and here at Arashiyama it is the Oi {fact:arashiyama-river-names}. The bridge that crosses it here is Togetsukyo, the Moon-Crossing Bridge, named because an emperor boating under a full moon thought the moon was walking across it {fact:s-togetsukyo}."
+          "text": "Down at the river the weather has painted a scroll. Fog lies across the forested hills in long white bands, the pleasure boats wait at their moorings, and the water is the colour of weak tea. This one river changes its name like a traveller changes trains: officially it is the Katsura, but from Hozu Bridge near Kameoka it is the Hozu, and here at Arashiyama it is the Oi {fact:arashiyama-river-names}. The bridge that crosses it here is Togetsukyo, the Moon-Crossing Bridge, named, the story goes, because an emperor boating under a full moon thought the moon was walking across it {fact:s-togetsukyo}."
         },
         {
           "type": "photo",
@@ -528,7 +528,7 @@
           "type": "aside",
           "about": "Everyday Japan",
           "title": "An American name, a Japanese invention",
-          "text": "The konbini began as an import. In 1973 the supermarket group Ito-Yokado took a licence for 7-Eleven from the Southland Corporation of Dallas {fact:s-konbini-licence}, and the first Japanese store opened in Toyosu, Tokyo, on 15 May 1974, trading from seven to eleven, as the name promised. A 24-hour trial followed in 1975. Then Japan rebuilt the idea: sales data steering every order from 1982, electricity bills paid at the till from 1987, bank ATMs from 2001 and, from 2010, certified copies of a resident's record. The name stayed. The hours did not.",
+          "text": "The konbini began as an import. In 1973 the supermarket group Ito-Yokado took a licence for 7-Eleven from the Southland Corporation of Dallas {fact:s-konbini-licence}, and the first Japanese store opened in Toyosu, Tokyo, on 15 May 1974, trading from seven to eleven, as the name promised. A 24-hour trial followed in 1975. Then Japan rebuilt the idea: sales data steering orders from 1982, electricity bills paid at the till from 1987, bank ATMs from 2001 and, from 2010, certified copies of a resident's record. The name stayed. The hours did not.",
           "ja": "コンビニ",
           "romaji": "konbini",
           "source": {
@@ -1230,7 +1230,7 @@
           "type": "aside",
           "about": "Practical",
           "title": "Tax-free, now as a refund",
-          "text": "For purchases from 1 November 2026, visitors pay the full tax-inclusive price in tax-free shops. Within 90 days of purchase, and before checking in their bags, they have the goods confirmed at a customs terminal in the departure lobby; only then is the consumption tax refunded. The minimum is still 5,000 yen before tax per store per day {fact:narita-tax-free-rules}, and every item on a receipt must be with you, or none of that receipt counts.",
+          "text": "For purchases from 1 November 2026, visitors pay the full tax-inclusive price in tax-free shops. Within 90 days of purchase, and before checking in their bags, they get customs confirmation at a tax-free terminal in the departure lobby, goods in hand; only then is the consumption tax refunded. The minimum is 5,000 yen before tax per store per day {fact:narita-tax-free-rules}, and every item on a receipt must be with you, or none of that receipt counts.",
           "ja": "免税制度（リファンド方式）",
           "romaji": "menzei seido (rifando hoshiki)",
           "source": {

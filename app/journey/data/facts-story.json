@@ -138,8 +138,8 @@
   "s-nihonbashi": {
     "spot": "nihonbashi",
     "title": {
-      "en": "Where every road begins",
-      "ja": "すべての道が始まる場所"
+      "en": "Where the road network begins",
+      "ja": "道路網が始まる場所"
     },
     "text": {
       "en": "Nihonbashi bridge was built in 1603 and became the hub of the Gokaido, the five great roads of the Edo period, including the Tokaido and the Nakasendo. The Japan National Road Origin Marker set into its centre still marks the start of the country's road network.",
@@ -227,8 +227,8 @@
       "ja": "3万2,000の踏切"
     },
     "text": {
-      "en": "Japan has about 32,000 level crossings, down from 71,070 in 1960. Accidents at them fell from 5,482 a year in 1960 to a provisional 184 in fiscal 2025, the result of decades of barriers, lights, obstacle detectors and closures.",
-      "ja": "日本の踏切は約3万2,000か所で、1960年の7万1,070か所から減った。踏切事故は1960年の年間5,482件から、2025年度には速報値で184件まで減少した。遮断機、警報灯、障害物検知装置、そして廃止を何十年も積み重ねてきた結果だ。"
+      "en": "Japan has about 32,000 level crossings, down from 71,070 in 1960. Accidents at them fell from 5,482 in fiscal 1960 to a provisional 184 in fiscal 2025.",
+      "ja": "日本の踏切は約3万2,000か所で、1960年の7万1,070か所から減った。踏切事故は1960年度の5,482件から、2025年度には速報値で184件まで減少した。"
     },
     "ja": "踏切",
     "romaji": "fumikiri",
@@ -274,12 +274,12 @@
   "s-shinkansen": {
     "spot": "tokyo-station",
     "title": {
-      "en": "Sixty years, no passenger casualties",
-      "ja": "60年間、乗客の死傷者ゼロ"
+      "en": "Sixty years, no accident hurting a passenger",
+      "ja": "60年間、乗客の死傷事故ゼロ"
     },
     "text": {
-      "en": "The Tokaido Shinkansen opened in 1964. JR Central reports no passenger deaths or injuries since service began, an average delay of 1.6 minutes per train in fiscal 2023 (natural disasters included), 372 trains and about 432,000 passengers a day, and a top speed of 285 km/h.",
-      "ja": "東海道新幹線は1964年に開業した。JR東海によれば、開業以来、乗客の死亡・負傷はゼロ。2023年度の1列車あたりの平均遅延は（自然災害を含めて）1.6分、1日372本、約43万2,000人を運び、最高速度は時速285キロだ。"
+      "en": "The Tokaido Shinkansen opened in 1964. JR Central reports no accident killing or injuring passengers on board since service began, an average delay of 1.6 minutes per train in fiscal 2023 (natural disasters included), 372 trains and about 432,000 passengers a day, and a top speed of 285 km/h.",
+      "ja": "東海道新幹線は1964年に開業した。JR東海によれば、開業以来、乗車中の乗客が死傷する事故はゼロ。2023年度の1列車あたりの平均遅延は（自然災害を含めて）1.6分、1日372本、約43万2,000人を運び、最高速度は時速285キロだ。"
     },
     "ja": "東海道新幹線",
     "romaji": "Tokaido Shinkansen",
@@ -414,8 +414,8 @@
       "ja": "3,000基の灯籠"
     },
     "text": {
-      "en": "Kasuga Taisha has nearly 3,000 stone and metal lanterns, and more than 70% of Japan's surviving lanterns older than the Muromachi period are here. All are lit only twice a year, at the Setsubun and Chugen Mantoro festivals in February and on 14-15 August. The shrine is rebuilt or refurbished every 20 years.",
-      "ja": "春日大社には石と金属の灯籠が3,000基近くあり、日本に残る室町時代以前の灯籠の7割以上がここにある。すべてに火が入るのは年に2回、2月の節分万燈籠と、8月14・15日の中元万燈籠だけだ。社殿は20年ごとに建て替えや修繕が行われる。"
+      "en": "Kasuga Taisha has nearly 3,000 stone and metal lanterns, and more than 70% of Japan's surviving lanterns older than the Muromachi period are here. They are lit only twice a year, at the Setsubun and Chugen Mantoro festivals in February and on 14-15 August. The shrine is rebuilt or refurbished every 20 years.",
+      "ja": "春日大社には石と金属の灯籠が3,000基近くあり、日本に残る室町時代以前の灯籠の7割以上がここにある。火が入るのは年に2回、2月の節分万燈籠と、8月14・15日の中元万燈籠だけだ。社殿は20年ごとに建て替えや修繕が行われる。"
     },
     "ja": "春日大社・万燈籠",
     "romaji": "Kasuga Taisha, Mantoro",
@@ -448,8 +448,8 @@
       "ja": "月が渡る橋"
     },
     "text": {
-      "en": "Togetsukyo means 'moon-crossing bridge': Emperor Kameyama, boating under a full moon, thought the moon seemed to be crossing it. A bridge stood here in 836; the present 155 m one of 1934 looks wooden but is reinforced concrete, with only the parapets in cypress.",
-      "ja": "渡月橋は「月が渡る橋」の意味。満月の夜に舟遊びをしていた亀山天皇が、月が橋を渡っていくように見えたことによる。836年にはここに橋があった。1934年に架けられた現在の長さ155mの橋は木造に見えるが鉄筋コンクリート造で、欄干だけがヒノキだ。"
+      "en": "Togetsukyo means 'moon-crossing bridge': the name stems from a tale of Emperor Kameyama, who, boating under a full moon, thought the moon seemed to be crossing it. A bridge stood here in 836; the present 155 m one of 1934 looks wooden but is reinforced concrete, with only the parapets in cypress.",
+      "ja": "渡月橋は「月が渡る橋」の意味。名の由来は、満月の夜に舟遊びをしていた亀山天皇が、月が橋を渡っていくように見えたという話だ。836年にはここに橋があった。1934年に架けられた現在の長さ155mの橋は木造に見えるが鉄筋コンクリート造で、欄干だけがヒノキだ。"
     },
     "ja": "渡月橋",
     "romaji": "Togetsukyo",

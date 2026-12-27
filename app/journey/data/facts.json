@@ -91,14 +91,14 @@
    "ja": "パンダのいない冬"
   },
   "text": {
-   "en": "In January 2026 Ueno Zoo's twin pandas Xiao Xiao and Lei Lei were returned to China, with no replacement in sight. For the first time since 1972, when China gave Ueno its first pair, Japan has no pandas at all.",
-   "ja": "2026年1月、上野動物園の双子のパンダ、シャオシャオとレイレイが中国へ返還され、後継の見通しは立っていない。中国が上野に最初のつがいを贈った1972年以来はじめて、日本にパンダが1頭もいなくなった。"
+   "en": "On 27 January 2026 Ueno Zoo's twin pandas Xiao Xiao and Lei Lei, born in 2021, left for China. For the first time since two pandas arrived in 1972, Japan has no giant pandas at all.",
+   "ja": "2026年1月27日、上野動物園の双子のパンダ、2021年生まれのシャオシャオとレイレイが中国へ向けて出発した。1972年に2頭がやって来て以来はじめて、日本にジャイアントパンダが1頭もいなくなった。"
   },
   "ja": "パンダ",
   "romaji": "panda",
   "source": {
-   "label": "Time Out Tokyo",
-   "url": "https://www.timeout.com/tokyo/news/japan-to-lose-all-of-its-pandas-by-the-end-of-january-011626"
+   "label": "China Daily (Xinhua), 27 January 2026",
+   "url": "https://www.chinadaily.com.cn/a/202601/27/WS697851f2a310d6866eb35f93.html"
   }
  },
  "ueno-oldest-zoo": {
@@ -703,8 +703,8 @@
    "ja": "減った踏切、激減した事故"
   },
   "text": {
-   "en": "In fiscal 1960 Japan had 71,070 level crossings and 5,482 crossing accidents a year. Today about 32,000 crossings remain, and accidents number around two hundred a year. The barriers, alarms and arrow signs at every fumikiri are part of how that drop happened.",
-   "ja": "1960年度、日本には7万1,070か所の踏切があり、踏切事故は年間5,482件起きていた。今では踏切は約3万2,000か所に減り、事故は年200件ほど。どの踏切にもある遮断機や警報機、矢印の標示が、この減少を支えてきた。"
+   "en": "In fiscal 1960 Japan had 71,070 level crossings and 5,482 crossing accidents a year. Today about 32,000 crossings remain, and accidents number around two hundred a year.",
+   "ja": "1960年度、日本には7万1,070か所の踏切があり、踏切事故は年間5,482件起きていた。今では踏切は約3万2,000か所に減り、事故は年200件ほど。"
   },
   "ja": "踏切",
   "romaji": "fumikiri",
@@ -971,8 +971,8 @@
  "tokyo-station-safety": {
   "spot": "tokyo-station",
   "title": {
-   "en": "No passenger casualties since 1964",
-   "ja": "1964年から乗客の死傷者ゼロ"
+   "en": "No passenger hurt in an accident since 1964",
+   "ja": "1964年から乗客の死傷事故ゼロ"
   },
   "text": {
    "en": "Since the Tokaido Shinkansen opened in 1964, JR Central reports no accidents resulting in fatalities or injuries of passengers on board.",
@@ -1825,8 +1825,8 @@
    "ja": "月が渡る橋"
   },
   "text": {
-   "en": "Togetsukyo, 155 metres long across the Katsura River, means 'moon-crossing bridge'. The name comes from the Kamakura-period Emperor Kameyama, who at a full-moon boating party thought the moon looked as if it were crossing the bridge.",
-   "ja": "桂川にかかる長さ155メートルの渡月橋は、「月が渡る橋」を意味する。名づけたのは鎌倉時代の亀山天皇で、満月の夜の舟遊びで、月が橋を渡っていくように見えたことによる。"
+   "en": "Togetsukyo, 155 metres long across the Katsura River, means 'moon-crossing bridge'. The name stems from a tale of the Kamakura-period Emperor Kameyama, who at a full-moon boating party thought the moon looked as if it were crossing the bridge.",
+   "ja": "桂川にかかる長さ155メートルの渡月橋は、「月が渡る橋」を意味する。名の由来は鎌倉時代の亀山天皇にまつわる話で、満月の夜の舟遊びで、月が橋を渡っていくように見えたという。"
   },
   "ja": "渡月橋",
   "romaji": "Togetsukyō",
