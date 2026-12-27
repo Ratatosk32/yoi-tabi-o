@@ -925,16 +925,10 @@
           "text": "Akihabara in the rain is at its most cinematic. Umbrellas bob down a narrow lane of glowing signs; a long red banner on a lamp post announces a special crime-and-fire watch for the neighbourhood. On a utility pole the wiring has reached a complexity that would interest a neurosurgeon, beside a vertical sign for a shop called 日本電脳工房, using a lovely old word, {ja:電脳|denno}, electric brain, for computer. The district went from radios to washing machines to computers to anime {fact:akihabara-to-otaku}, and its name is older and stranger than any of them: it comes from a fire god, whose shrine stood on a firebreak cleared after the great fire of 1869 {fact:s-akihabara}."
         },
         {
-          "type": "gallery",
-          "ids": [
-            "P148",
-            "P149"
-          ],
-          "caption": "Akihabara: a rainy lane of umbrellas and signs, and, the next morning nearby, a utility pole carrying an alarming amount of wiring beside a sign for the 'Japan Electric-Brain Workshop'.",
-          "alts": [
-            "A narrow wet street at dusk with umbrellas, glowing shop signs and a long red vertical banner.",
-            "A utility pole densely wrapped with cables and transformers beside a tall vertical shop sign with Japanese characters, an elevated railway behind."
-          ]
+          "type": "photo",
+          "id": "P149",
+          "caption": "The next morning nearby: a utility pole carrying an alarming amount of wiring beside a sign for the 'Japan Electric-Brain Workshop', with the elevated railway behind.",
+          "alt": "A utility pole densely wrapped with cables and transformers beside a tall vertical shop sign with Japanese characters, an elevated railway behind."
         },
         {
           "type": "p",
@@ -1030,16 +1024,10 @@
           "text": "That afternoon the clouds lift over Minato and Tokyo Tower appears above a blaze of maples. Around its feet, Shiba Park, one of Japan's oldest parks, hides Momiji-dani, the Autumn Leaf Valley, a man-made ravine of stone steps and maples still burning red, orange and gold in the third week of December {fact:s-shiba-park}."
         },
         {
-          "type": "gallery",
-          "ids": [
-            "P154",
-            "P157"
-          ],
-          "caption": "Tokyo Tower over the maples, and stone steps through Momiji-dani in Shiba Park.",
-          "alts": [
-            "Tokyo Tower's red and white lattice rising above bright red maple leaves against blue sky and clouds.",
-            "Stone steps climbing through red maples and dark rocks."
-          ]
+          "type": "photo",
+          "id": "P157",
+          "caption": "Stone steps through Momiji-dani in Shiba Park.",
+          "alt": "Stone steps climbing through red maples and dark rocks."
         },
         {
           "type": "aside",
