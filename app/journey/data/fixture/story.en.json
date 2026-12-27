@@ -1,0 +1,599 @@
+{
+ "lang": "en",
+ "placeholder": "FIXTURE ONLY: designer's layout text, never shown when app/journey/data/story.en.json exists.",
+ "title": "Thirteen Days of Winter",
+ "subtitle": "Placeholder subtitle: a winter journey from Tokyo to Kyoto, Nara, Fuji and the lantern town of Shuzenji.",
+ "kicker": "Japan, December 2026",
+ "dates": "11–23 December 2026",
+ "dek": "Placeholder standfirst. The storyteller's dek goes here: two or three sentences that set the tone of the whole feature.",
+ "chapters": [
+  {
+   "id": "tokyo-dawn",
+   "spot": "ueno",
+   "region": "tokyo",
+   "kicker": "Tokyo",
+   "title": "Jet lag at the lotus pond",
+   "titleJa": "上野の夜明け",
+   "date": "11–12 December",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P004",
+     "caption": "Placeholder caption for an empty Ueno shopping street before dawn.",
+     "alt": "an empty Ueno shopping street before dawn"
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. The storyteller's opening goes here: the arrival, the {ja:商店街|shotengai|covered shopping street} asleep under its lanterns, the first walk at an hour when nobody else is awake."
+    },
+    {
+     "type": "aside",
+     "about": "Placeholder: by the way",
+     "title": "Placeholder aside title",
+     "text": "Placeholder aside. A short sourced note explaining why the thing in the previous paragraph exists goes here.",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "Placeholder source",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. A second paragraph about {ja:不忍池|Shinobazu-no-ike} {fact:fx-ueno} and the dry lotus stalks in winter, with the hall on its island floating in the grey light."
+    },
+    {
+     "type": "photo",
+     "id": "P008",
+     "caption": "Placeholder caption for Bentendo hall behind dry winter lotus stalks.",
+     "alt": "Bentendo hall behind dry winter lotus stalks"
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. More text, the kind that carries the reader from the pond into the city: a kei car parked with millimetre precision, a vending machine glowing on an empty corner."
+    },
+    {
+     "type": "pull",
+     "text": "Placeholder pull quote: a line from the chapter worth printing large."
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P001",
+      "P010",
+      "P020"
+     ],
+     "caption": "Placeholder caption: three Tokyo moments, night to morning."
+    },
+    {
+     "type": "tip",
+     "title": "If you go",
+     "items": [
+      "Placeholder tip one.",
+      "Placeholder tip two, with a {ja:駅|eki|station} marker."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "old-edo",
+   "spot": "imperial-palace",
+   "region": "tokyo",
+   "kicker": "Tokyo",
+   "title": "Moats, bridges and three trains at once",
+   "titleJa": "江戸の名残",
+   "date": "12–13 December",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P003",
+     "caption": "Placeholder caption for the Imperial Palace moat and a watchtower.",
+     "alt": "the Imperial Palace moat and a watchtower"
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. Placeholder text about the palace moats {fact:fx-palace} and the stone walls, then Nihonbashi and the old road markers."
+    },
+    {
+     "type": "aside",
+     "about": "Placeholder: by the way",
+     "title": "Placeholder aside title",
+     "text": "Placeholder aside. A short sourced note explaining why the thing in the previous paragraph exists goes here.",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "Placeholder source",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "photo",
+     "id": "P014",
+     "caption": "Placeholder caption for the East Gardens.",
+     "alt": "Pond and pines in the East Gardens",
+     "spot": "imperial-palace"
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. At {ja:御茶ノ水|Ochanomizu} the trains stack over the river like a model railway {fact:fx-ochanomizu}.",
+     "spot": "ochanomizu"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P017",
+      "P018",
+      "P180"
+     ],
+     "caption": "Placeholder caption: Ochanomizu, where the lines cross the Kanda River."
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. A {ja:踏切|fumikiri|railroad crossing} in Yoyogi {fact:fx-crossing}, bells ringing, the barrier arms down for exactly as long as needed.",
+     "spot": "shinjuku"
+    },
+    {
+     "type": "photo",
+     "id": "P021",
+     "caption": "Placeholder caption for an Odakyu train behind a railroad crossing.",
+     "alt": "an Odakyu train behind a railroad crossing"
+    },
+    {
+     "type": "fact",
+     "id": "fx-crossing"
+    }
+   ]
+  },
+  {
+   "id": "kyoto-gates",
+   "spot": "fushimi-inari",
+   "region": "kyoto",
+   "kicker": "Kyoto",
+   "title": "Ten thousand gates before breakfast",
+   "titleJa": "千本鳥居",
+   "date": "14–15 December",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P025",
+     "caption": "Placeholder caption for the torii tunnel at Fushimi Inari.",
+     "alt": "the torii tunnel at Fushimi Inari"
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. Placeholder about the first shinkansen ride and the {ja:鳥居|torii|shrine gate} tunnel at dawn {fact:fx-inari}."
+    },
+    {
+     "type": "aside",
+     "about": "Placeholder: by the way",
+     "title": "Placeholder aside title",
+     "text": "Placeholder aside. A short sourced note explaining why the thing in the previous paragraph exists goes here.",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "Placeholder source",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P026",
+      "P024"
+     ],
+     "caption": "Placeholder caption: inscriptions and guardians on the mountain."
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. Nishiki Market under its coloured roof.",
+     "spot": "nishiki"
+    },
+    {
+     "type": "photo",
+     "id": "P032",
+     "caption": "Placeholder caption for Nishiki Market arcade.",
+     "alt": "Nishiki Market arcade"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P030",
+      "P031"
+     ],
+     "caption": "Placeholder caption: residents of a Kyoto cat cafe."
+    },
+    {
+     "type": "photo",
+     "id": "P028",
+     "caption": "Placeholder caption for the gate of Bukko-ji.",
+     "alt": "the gate of Bukko-ji"
+    }
+   ]
+  },
+  {
+   "id": "nara-deer",
+   "spot": "nara-park",
+   "region": "nara",
+   "kicker": "Nara",
+   "title": "The deer who bow back",
+   "titleJa": "奈良の鹿",
+   "date": "16 December",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P034",
+     "caption": "Placeholder caption for a sika deer by a mossy wall.",
+     "alt": "a sika deer by a mossy wall"
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. Placeholder text about Nara's {ja:鹿|shika|deer} {fact:fx-deer} and the lanterns of Kasuga."
+    },
+    {
+     "type": "aside",
+     "about": "Placeholder: by the way",
+     "title": "Placeholder aside title",
+     "text": "Placeholder aside. A short sourced note explaining why the thing in the previous paragraph exists goes here.",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "Placeholder source",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P037",
+      "P039",
+      "P040",
+      "P041"
+     ],
+     "caption": "Placeholder caption: deer, moss and stone lanterns."
+    },
+    {
+     "type": "photo",
+     "id": "P042",
+     "caption": "Placeholder caption for a deer in front of a temple hall.",
+     "alt": "a deer in front of a temple hall"
+    },
+    {
+     "type": "photo",
+     "id": "P043",
+     "caption": "Placeholder caption for a wooden house reflected in a pond.",
+     "alt": "a wooden house reflected in a pond"
+    }
+   ]
+  },
+  {
+   "id": "arashiyama",
+   "spot": "arashiyama",
+   "region": "kyoto",
+   "kicker": "Kyoto",
+   "title": "Bamboo at nine, fog at ten",
+   "titleJa": "嵐山",
+   "date": "17 December",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P053",
+     "caption": "Placeholder caption for looking straight up into the bamboo canopy.",
+     "alt": "looking straight up into the bamboo canopy"
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. Placeholder text about the {ja:竹林|chikurin|bamboo grove} {fact:fx-bamboo} early in the morning."
+    },
+    {
+     "type": "aside",
+     "about": "Placeholder: by the way",
+     "title": "Placeholder aside title",
+     "text": "Placeholder aside. A short sourced note explaining why the thing in the previous paragraph exists goes here.",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "Placeholder source",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "photo",
+     "id": "P055",
+     "caption": "Placeholder caption for the bamboo path, a tall frame.",
+     "alt": "the bamboo path, a tall frame"
+    },
+    {
+     "type": "photo",
+     "id": "P057",
+     "caption": "Placeholder caption for fog over the river and moored boats.",
+     "alt": "fog over the river and moored boats"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P045",
+      "P059"
+     ],
+     "caption": "Placeholder caption: the macaques of Iwatayama."
+    }
+   ]
+  },
+  {
+   "id": "fuji",
+   "spot": "nihondaira",
+   "region": "shizuoka",
+   "kicker": "Shizuoka",
+   "title": "The mountain that would not stop",
+   "titleJa": "紅富士",
+   "date": "17–18 December",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P079",
+     "caption": "Placeholder caption for Fuji turns pink at dawn.",
+     "alt": "Fuji turns pink at dawn"
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. Placeholder about the extra night, the {ja:紅富士|akafuji|red Fuji} {fact:fx-fuji} at dawn and the city lights below."
+    },
+    {
+     "type": "aside",
+     "about": "Placeholder: by the way",
+     "title": "Placeholder aside title",
+     "text": "Placeholder aside. A short sourced note explaining why the thing in the previous paragraph exists goes here.",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "Placeholder source",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P060",
+      "P061",
+      "P062",
+      "P080",
+      "P067",
+      "P087"
+     ],
+     "caption": "Placeholder caption: one morning, six hours of Fuji."
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. The McDonald's drive-thru that frames the mountain better than any viewpoint.",
+     "spot": "miho"
+    },
+    {
+     "type": "photo",
+     "id": "P092",
+     "caption": "Placeholder caption for a drive-thru sign with Fuji in the gap.",
+     "alt": "a drive-thru sign with Fuji in the gap"
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. Miho no Matsubara {fact:fx-miho}, the pines and the black sand.",
+     "spot": "miho"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P094",
+      "P095",
+      "P076",
+      "P099"
+     ],
+     "caption": "Placeholder caption: Miho beach and pine grove."
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P108",
+      "P109"
+     ],
+     "caption": "Placeholder caption: the lighthouse and its cats."
+    },
+    {
+     "type": "photo",
+     "id": "P111",
+     "caption": "Placeholder caption for Suruga Bay mirror-calm.",
+     "alt": "Suruga Bay mirror-calm"
+    }
+   ]
+  },
+  {
+   "id": "shuzenji",
+   "spot": "shuzenji",
+   "region": "izu",
+   "kicker": "Izu",
+   "title": "Lanterns on the Katsura River",
+   "titleJa": "修善寺",
+   "date": "19 December",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P116",
+     "caption": "Placeholder caption for Shuzenji's river and bamboo lit at night.",
+     "alt": "Shuzenji's river and bamboo lit at night"
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. Placeholder about the little railway {ja:伊豆箱根鉄道|Izuhakone Tetsudo} and the {ja:温泉|onsen|hot spring} town {fact:fx-shuzenji}."
+    },
+    {
+     "type": "aside",
+     "about": "Placeholder: by the way",
+     "title": "Placeholder aside title",
+     "text": "Placeholder aside. A short sourced note explaining why the thing in the previous paragraph exists goes here.",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "Placeholder source",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P120",
+      "P121",
+      "P147"
+     ],
+     "caption": "Placeholder caption: getting there: shinkansen, Fuji, a two-car train."
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P122",
+      "P124",
+      "P128",
+      "P130"
+     ],
+     "caption": "Placeholder caption: Shuzenji by day."
+    },
+    {
+     "type": "photo",
+     "id": "P135",
+     "caption": "Placeholder caption for a Korean diner in an onsen town.",
+     "alt": "a Korean diner in an onsen town"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P142",
+      "P137",
+      "P133"
+     ],
+     "caption": "Placeholder caption: the illumination."
+    }
+   ]
+  },
+  {
+   "id": "neon-return",
+   "spot": "akihabara",
+   "region": "tokyo",
+   "kicker": "Tokyo",
+   "title": "Back to the neon",
+   "titleJa": "東京ふたたび",
+   "date": "20–22 December",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P150",
+     "caption": "Placeholder caption for Ginza crossing in the rain.",
+     "alt": "Ginza crossing in the rain"
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. Placeholder about Akihabara, Ginza in the rain and the return to the city."
+    },
+    {
+     "type": "aside",
+     "about": "Placeholder: by the way",
+     "title": "Placeholder aside title",
+     "text": "Placeholder aside. A short sourced note explaining why the thing in the previous paragraph exists goes here.",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "Placeholder source",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. Tokyo Tower above the maples of Shiba Park.",
+     "spot": "tokyo-tower"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P151",
+      "P154"
+     ],
+     "caption": "Placeholder caption: Shiba Park maples and Tokyo Tower."
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. Marunouchi's ginkgo {fact:fx-ginkgo} and the palace under blue sky.",
+     "spot": "marunouchi"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P159",
+      "P160",
+      "P164"
+     ],
+     "caption": "Placeholder caption: blue sky over the moats."
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. Skytree in Christmas colours {fact:fx-skytree}.",
+     "spot": "skytree"
+    },
+    {
+     "type": "photo",
+     "id": "P170",
+     "caption": "Placeholder caption for Skytree lit for Christmas.",
+     "alt": "Skytree lit for Christmas"
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. The Sumida at night and the pagoda of Senso-ji.",
+     "spot": "asakusa"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P162",
+      "P175",
+      "P178"
+     ],
+     "caption": "Placeholder caption: Sumida and Asakusa at night."
+    }
+   ]
+  },
+  {
+   "id": "departure",
+   "spot": "narita",
+   "region": "japan",
+   "kicker": "Departure",
+   "title": "Dawn over the mountains",
+   "titleJa": "帰路",
+   "date": "23 December",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P149",
+     "caption": "Placeholder caption for utility pole spaghetti in Akihabara.",
+     "alt": "utility pole spaghetti in Akihabara"
+    },
+    {
+     "type": "p",
+     "text": "Placeholder paragraph. Placeholder closing: the walk to Ueno, the Skyliner, and the night flight."
+    },
+    {
+     "type": "aside",
+     "about": "Placeholder: by the way",
+     "title": "Placeholder aside title",
+     "text": "Placeholder aside. A short sourced note explaining why the thing in the previous paragraph exists goes here.",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "Placeholder source",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "photo",
+     "id": "P182",
+     "caption": "Placeholder caption for snowy mountains at dawn from the plane window.",
+     "alt": "snowy mountains at dawn from the plane window"
+    }
+   ]
+  }
+ ],
+ "ui": {}
+}

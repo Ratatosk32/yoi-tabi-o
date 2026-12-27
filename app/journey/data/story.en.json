@@ -1,0 +1,1286 @@
+{
+  "lang": "en",
+  "title": "The Precise Country",
+  "subtitle": "Thirteen days, four bullet trains and one extremely photogenic volcano: a winter journey through Japan",
+  "dek": "From lantern-lit dawns in Ueno to the snow cap of Fuji blushing pink over Suruga Bay, a December journey along the old Tokaido road: on foot, by a bullet train whose idea of lateness is measured in seconds, and by a little country line with orange seats.",
+  "dates": "11–23 December 2026",
+  "chapters": [
+    {
+      "id": "tokyo-dawn",
+      "spot": "ueno",
+      "region": "tokyo",
+      "kicker": "Chapter 1 · Tokyo, Ueno",
+      "title": "Jet Lag, With Lanterns",
+      "titleJa": "上野の夜明け",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "There is a particular kind of tired that exists only on the first night in Tokyo. Your body is still somewhere over a continent, eight time zones behind; your eyes, meanwhile, are being asked to read a river of light. You arrive in Ueno after dark on 11 December, wheel a suitcase down Chuo-dori past a green city bus that is somehow both enormous and polite, and discover that the neon here does not so much glow as narrate. Signs climb the buildings like books stacked on a shelf, because Japanese can be written top to bottom {fact:asakusabashi-tategaki}."
+        },
+        {
+          "type": "photo",
+          "id": "P001",
+          "caption": "Ueno, first night: Chuo-dori looking south, a Toei bus, and signs written top to bottom.",
+          "alt": "A wide avenue in Ueno at night, lined with tall buildings covered in vertical neon signs, a green city bus and pedestrians waiting at a crossing."
+        },
+        {
+          "type": "p",
+          "text": "Under the railway tracks toward Okachimachi runs {ja:アメ横|Ameyoko}, a market that sounds like an auction and smells like a grill, and the first lesson of the trip begins here: in Japan, food is not a break from sightseeing, it is the sightseeing. Over thirteen days there will be ramen in steaming bowls, yakitori off the charcoal, raw octopus with wasabi, wagyu, crab. Tonight it is enough to know that the name of the street is itself a menu item."
+        },
+        {
+          "type": "aside",
+          "about": "History",
+          "title": "A street named after candy",
+          "text": "After the war a black market grew up by Ueno Station. A few stalls selling hard candy multiplied into hundreds of candy shops, and the alley became Ameya Yokocho, 'Candy Store Alley', shortened to Ameyoko. Shops near Okachimachi selling American goods earned a rival nickname, America Yokocho, and the two alleys eventually merged. Former soldiers set up the merchants' association in 1949. Tokyo rarely chooses between two good stories when it can keep both.",
+          "ja": "アメ横",
+          "romaji": "Ameyoko",
+          "source": {
+            "label": "Japan Tourism Agency multilingual database: Ameyoko history",
+            "url": "https://www.mlit.go.jp/tagengo-db/en/R1-00098.html"
+          }
+        },
+        {
+          "type": "p",
+          "text": "At 5:30 the next morning your body announces, with total confidence, that it is lunchtime. Jet lag in Japan hands you the city before the city is awake. A {ja:商店街|shotengai}, a neighbourhood shopping street, lies empty under an arch reading 上中, short for Ueno Naka-dori, with its nickname, うえちゅん, Ue-chun, perched on top in pink hiragana. The red paper lanterns of the little drinking places are still lit for nobody {fact:ueno-akachochin}. The zebra crossing has been freshly painted, as zebra crossings in Japan always seem to have been."
+        },
+        {
+          "type": "photo",
+          "id": "P004",
+          "caption": "5:36 a.m. under the 上中 arch of Ueno Naka-dori. Reading lesson one: 上 (ue, up) and 中 (naka or chu, middle), hence the nickname うえちゅん on top. The red lanterns mean food and drink.",
+          "alt": "An empty shopping street before dawn, seen through an ornate arch with large sculpted characters reading 上中 and smaller pink hiragana above them, red lanterns glowing on the left."
+        },
+        {
+          "type": "p",
+          "text": "The first coffee of the day becomes the first exam. You have studied Japanese for weeks, and now the moment comes: 'Kohi o hitotsu, onegaishimasu.' One coffee, please. The barista does not blink, does not switch to English, simply nods and makes the coffee, and you walk out into the cold holding a paper cup and a small, ridiculous glow of triumph. Later that day a second phrase earns its keep, the one every traveller should learn before any other."
+        },
+        {
+          "type": "aside",
+          "about": "Language",
+          "title": "The two phrases that run a trip",
+          "text": "Onegaishimasu, 'please', does the work of a hundred sentences when ordering or asking for help; sumimasen, 'excuse me', calls a waiter or apologises for a nudged elbow. And for the important question there is a ready-made pattern, '___ wa doko desu ka?', 'where is ___?'. Otearai wa doko desu ka? Where is the toilet? Toire is the standard word; otearai, literally 'hand-washing', is the gentler one you will also see on signs.",
+          "ja": "お手洗いはどこですか",
+          "romaji": "otearai wa doko desu ka",
+          "source": {
+            "label": "Nihongo Master: essential Japanese travel phrases",
+            "url": "https://www.nihongomaster.com/blog/21-essential-japanese-travel-phrases/"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Ten minutes' walk away lies Shinobazu Pond, and in December it is a field of brown lotus stalks bent like question marks, which is exactly how a jet-lagged brain feels. The pond is a leftover of the sea, the last of the marshes that remained when an ancient cove of Tokyo Bay withdrew {fact:shinobazu-cove}. Across the stalks floats Bentendo, an octagonal hall with a green roof, on an island built deliberately as a copy: the priest Tenkai, founder of the great temple of Kan'ei-ji here, modelled it on Chikubu Island in Lake Biwa, and the hall's eight-armed goddess Benzaiten came from that island too {fact:s-bentendo}. Edo, the shogun's new capital, was busy importing the sacred geography of the old one."
+        },
+        {
+          "type": "photo",
+          "id": "P008",
+          "caption": "Bentendo across the winter lotus of Shinobazu Pond, a very orderly bonfire waiting for a match.",
+          "alt": "The green-roofed Bentendo temple hall across a wide field of dry brown lotus stalks under a pale dawn sky."
+        },
+        {
+          "type": "p",
+          "text": "The temple lands around it became something new in 1873, when the Meiji government ordered public parks and the burnt-out precincts of Kan'ei-ji on Ueno Hill were designated park land, the first in Japan by local reckoning {fact:s-ueno-park}. Ueno Zoo is up the hill; its last two pandas flew back to China in January 2026, leaving Japan without a single panda for the first time since 1972 {fact:ueno-no-pandas}. At dawn the park belongs to joggers, crows and very small dogs in very good coats."
+        },
+        {
+          "type": "p",
+          "text": "From a high window later that morning the city reveals its scale: a carpet of low buildings and, rising out of it like a needle left in a pincushion, Tokyo Skytree. Back at street level the side streets have their own grammar. A narrow road with no traffic at all, and a red light that everyone obeys anyway, including you, because the alternative is being the only person in Tokyo who did not. When it changes, the light is green, though Japanese calls it blue {fact:ueno-ao-shingo}. A small silver box of a van waits at the line."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P009",
+            "P010"
+          ],
+          "caption": "Tokyo from above and from below: Skytree over a grey December morning, and a side street with a kei van, a red post box and the city's famous overhead wiring.",
+          "alts": [
+            "Tokyo Skytree rising above a sprawl of low-rise buildings under an overcast sky.",
+            "A narrow, empty Tokyo street with a red traffic light, dense overhead power lines, a small silver van and a red post box."
+          ]
+        },
+        {
+          "type": "aside",
+          "about": "Everyday Japan",
+          "title": "The car built to a legal box",
+          "text": "That little van is a kei car, a category defined by law: no more than 3.4 m long and 1.48 m wide, under 2 m tall, with an engine under 660 cc, limits in force since 1998. Private kei cars wear yellow number plates, commercial ones black. In 2013 they took a record 40 percent of Japan's new-car sales. No wonder they suit the narrow side streets.",
+          "ja": "軽自動車",
+          "romaji": "kei jidosha",
+          "source": {
+            "label": "Wikipedia: Kei car",
+            "url": "https://en.wikipedia.org/wiki/Kei_car"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Overhead runs the other signature of Tokyo streets, a spaghetti of cables strung from concrete poles: only 9 percent of the roads in the 23 wards have their lines underground {fact:s-power-lines}. Photographers curse the wires for a day, then photograph them on purpose."
+        },
+        {
+          "type": "tip",
+          "title": "If you go",
+          "items": [
+            "Jet lag is an asset: Ueno Park and Shinobazu Pond at dawn are calm, free and open.",
+            "Ameyoko runs along and under the tracks between Ueno and Okachimachi stations.",
+            "Learn ten phrases before you fly. They will not all be needed, and every one that works will feel like winning a small prize."
+          ]
+        }
+      ],
+      "date": "11–12 December"
+    },
+    {
+      "id": "old-edo",
+      "spot": "imperial-palace",
+      "region": "tokyo",
+      "kicker": "Chapter 2 · Tokyo, the Palace and Nihonbashi",
+      "title": "The Castle That Learned to Be a Palace",
+      "titleJa": "江戸の堀",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tokyo's centre is not a skyscraper or a station but a hole in the map: a wooded rectangle wrapped in moats, where the noise of the city simply stops. This was Edo Castle, seat of the Tokugawa shoguns, and since 1868 it has been the home of the emperor. From 1888 to 1948 it was officially Kyujo, the palace castle; ever since, it has been Kokyo, the Imperial Palace {fact:s-edo-castle}."
+        },
+        {
+          "type": "p",
+          "text": "At a quarter to nine on a still, grey morning the outer moat is a mirror. Massive walls of fitted stone, {ja:石垣|ishigaki}, rise straight out of the water, and on top sits a white {ja:櫓|yagura}, a corner watchtower, its roof curving up at the ends like a smile that does not reach the eyes. The reflection is so perfect that the photograph works upside down. The outer garden alone contains twelve moats {fact:imperial-palace-moats}; Edo did not believe in a single line of defence."
+        },
+        {
+          "type": "photo",
+          "id": "P003",
+          "caption": "A yagura watchtower on the old Edo Castle walls, doubled by the moat.",
+          "alt": "A white Japanese watchtower with a curved grey roof on top of a massive stone wall, perfectly reflected in a calm moat, with trees behind."
+        },
+        {
+          "type": "p",
+          "text": "Inside the walls, the East Gardens occupy the castle's former inner compounds, free and open to all since 1968 {fact:s-east-gardens}. You can climb the bare stone platform of the main keep, a tower that was once the tallest in Japan and burned in 1657 {fact:imperial-palace-keep}. Autumn arrives late in Tokyo: in mid-December the maples of the Ninomaru garden are still blazing, and the glass towers of Otemachi peer over the pines like neighbours over a fence."
+        },
+        {
+          "type": "photo",
+          "id": "P014",
+          "caption": "The Ninomaru garden in December: black pines, a maple still in autumn colour, and the towers of Otemachi keeping a respectful distance.",
+          "alt": "A Japanese garden with a still pond, sculpted pines and a red-leaved maple, with modern glass office towers visible above the trees."
+        },
+        {
+          "type": "p",
+          "text": "A short walk east lies Nihonbashi, the Bridge of Japan, and with it the beginning of every road in the country. Around the bridge the district does what Tokyo does best, which is to put a glass tower next to a lamp post that remembers another century. Cranes stand over everything like herons. Nearby, on the fifth floor of a department store, is the first permanent Pokémon Café, opened in 2018 after years of pop-ups {fact:pokemon-cafe-first}. It turns out to be every bit as much fun as it sounds, at any age."
+        },
+        {
+          "type": "aside",
+          "about": "History",
+          "title": "Kilometre zero",
+          "text": "Nihonbashi bridge was built in 1603, the year the Tokugawa shogunate began, and became the hub of the Gokaido, the five great roads of the Edo period, the Tokaido and the Nakasendo among them. The Japan National Road Origin Marker set into the centre of the bridge still marks the start of the national road network. Remember the Tokaido: in two days you will follow it at 285 kilometres an hour.",
+          "ja": "日本橋",
+          "romaji": "Nihonbashi",
+          "source": {
+            "label": "GO TOKYO: an Edo walk around Nihonbashi",
+            "url": "https://www.gotokyo.org/en/story/walks-and-tours/edo_nihonbashi/index.html"
+          }
+        },
+        {
+          "type": "photo",
+          "id": "P016",
+          "caption": "A period lamp post and the sign of the Yanagiya Building in Nihonbashi, with tower cranes overhead. Tokyo is always under construction and always remembering.",
+          "alt": "An ornate street lamp with a sign reading 柳屋ビル in green, against a glass office tower and red-and-white construction cranes."
+        },
+        {
+          "type": "p",
+          "text": "Walk north toward Ochanomizu and the streets become a free reading course. A round red sign says 消火栓, {ja:消火栓|shokasen}, fire hydrant, helpfully subtitled in English. A blue signpost points left to 根津, Nezu, and right to 神田, Kanda. A shop sign offers 鮨, sushi, in a single dense character with the radical for fish on its left. Learn a few dozen kanji before you come and the city starts to talk back."
+        },
+        {
+          "type": "tip",
+          "title": "If you go",
+          "items": [
+            "The East Gardens are free; enter by the Ote-mon, Hirakawa-mon or Kitahanebashi-mon gates. They close on most Mondays and Fridays.",
+            "Stand on Nihonbashi and look for the road origin marker in the middle of the bridge."
+          ]
+        }
+      ],
+      "date": "12 December"
+    },
+    {
+      "id": "rails",
+      "spot": "ochanomizu",
+      "region": "tokyo",
+      "kicker": "Chapter 3 · Tokyo, Ochanomizu to Shinjuku",
+      "title": "A City Built Around the Timetable",
+      "titleJa": "線路の街",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you have time for only one railway view in Tokyo, make it Ochanomizu. The Kanda River runs at the bottom of a steep green gorge here, and the gorge is man-made: in the Edo period the river was rerouted straight through what had been high ground {fact:ochanomizu-gorge}. The name means water for tea, after a temple well whose water was sent to the shogun {fact:s-ochanomizu}. Tokyo's railway engineers have since stacked their lines into the gorge like a model railway built with no space and infinite patience."
+        },
+        {
+          "type": "p",
+          "text": "Stand by Hijiri-bashi, the Bridge of Saints, so named because it links two sanctuaries, a Confucian shrine on one bank and an Orthodox cathedral on the other {fact:s-hijiribashi}. Below you a yellow Chuo-Sobu local glides along a viaduct {fact:ochanomizu-chuo-sobu}; an orange-striped Chuo Rapid slides out from under a bridge, above a tunnel mouth hung with ivy {fact:ochanomizu-chuo-rapid}; further off stands a green steel arch bridge. Then comes the best trick of all: a red Marunouchi Line subway train bursts out of the hillside, crosses the river in daylight and dives straight back into the earth, like a mole checking the weather {fact:ochanomizu-marunouchi}."
+        },
+        {
+          "type": "photo",
+          "id": "P180",
+          "caption": "The Kanda River gorge at Ochanomizu: a red Marunouchi train crossing the river, a yellow Chuo-Sobu local on the viaduct above and an orange-striped Chuo Rapid below. Trains here are stacked like crockery.",
+          "alt": "Three trains at once in the Ochanomizu gorge: a red subway train crossing the river, a yellow train on a viaduct and an orange-striped train, with the green arch bridge behind."
+        },
+        {
+          "type": "p",
+          "text": "The next day, between Shinjuku and Yoyogi, you meet one of the most Japanese objects in Japan: the {ja:踏切|fumikiri}, the level crossing. A yellow-and-black cross, twin red lamps blinking in turn, an arrow showing which way the next train is coming, a striped barrier, an emergency button and a pink stencil in four languages begging you not to stop on the tracks. A silver Odakyu train with a blue stripe rolls through {fact:yoyogi-odakyu}. Behind it rises the NTT Docomo Yoyogi Building, 272 metres to the tip of its spire and crowned since 2002 by a clock 15 metres across {fact:s-docomo}. To a European eye it looks like the Empire State Building on a business trip."
+        },
+        {
+          "type": "photo",
+          "id": "P021",
+          "caption": "Shinjuku-Yoyogi: a fully equipped fumikiri, an Odakyu train and the Docomo tower doing its Manhattan impression.",
+          "alt": "A Japanese railroad crossing with a yellow-and-black X sign, red warning lights and a direction arrow, a silver train with a blue stripe passing, and a tall spired skyscraper behind."
+        },
+        {
+          "type": "aside",
+          "about": "Trains",
+          "title": "Fewer crossings, far fewer crashes",
+          "text": "Japan still has about 32,000 level crossings, down from 71,070 in 1960. Accidents at them have fallen from 5,482 a year in 1960 to a provisional 184 in fiscal 2025, as crossings were closed or upgraded one by one, decade after decade. The worst offenders even have an official name, akazu no fumikiri, 'the crossing that won't open' {fact:s-akazu}.",
+          "ja": "踏切",
+          "romaji": "fumikiri",
+          "source": {
+            "label": "MLIT road statistics: level-crossing data (PDF, Japanese)",
+            "url": "https://www.mlit.go.jp/road/toukei_chousa/road_db/pdf/2026/14-1-11.pdf"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Shinjuku station is the busiest on Earth, with an average of 2.7 million passengers a day in 2022, more than four times its nearest rival, the Gare du Nord in Paris {fact:s-shinjuku-station}, and well over two hundred exits {fact:shinjuku-exits}. A few minutes away, Shinjuku Gyoen is the compensation: lawns, a French formal garden, an English landscape garden and a Japanese one, side by side {fact:shinjuku-gyoen-styles}. In Shibuya the scramble crossing turns green and fills from every corner at once, as many as 3,000 people in one phase {fact:shibuya-crossing}, while by the station stands the bronze Hachiko, the Akita dog who kept meeting his dead master's train for almost ten years {fact:s-hachiko}. His actual pelt, it turns out, is in a museum back in Ueno Park {fact:shibuya-hachiko-ueno}."
+        },
+        {
+          "type": "pull",
+          "text": "In Europe a train is late when it is late. In Japan a train is late when the delay can be measured with a kitchen timer."
+        },
+        {
+          "type": "p",
+          "text": "On 14 December comes shinkansen number one, Tokyo to Kyoto. The doors open exactly where the line on the platform says they will, and the train leaves at the minute printed on the ticket, not the minute after. Next door, at the same station, JR East's cleaning crews famously turn round an entire bullet train in about seven minutes {fact:tokyo-station-seven-minutes}."
+        },
+        {
+          "type": "aside",
+          "about": "Trains",
+          "title": "Sixty years without a passenger casualty",
+          "text": "The Tokaido Shinkansen opened in 1964. Its operator, JR Central, reports no passenger deaths or injuries since service began, an average delay of 1.6 minutes per train in fiscal 2023 with typhoons and earthquakes included, 372 trains and about 432,000 passengers a day, and a top speed of 285 km/h. In Europe that delay figure would be called a timetable; here it is a problem to be solved.",
+          "ja": "東海道新幹線",
+          "romaji": "Tokaido Shinkansen",
+          "source": {
+            "label": "JR Central: about the Shinkansen",
+            "url": "https://global.jr-central.co.jp/en/company/about_shinkansen/"
+          }
+        },
+        {
+          "type": "tip",
+          "title": "If you go",
+          "items": [
+            "The classic Ochanomizu view is from Hijiri-bashi, by the station's Hijiribashi exit; wait for the red Marunouchi Line.",
+            "On the Tokaido Shinkansen toward Kyoto, book a window seat E, on the right-hand side, for Fuji {fact:s-fuji-seat}."
+          ]
+        }
+      ],
+      "date": "12–14 December"
+    },
+    {
+      "id": "kyoto-gates",
+      "spot": "fushimi-inari",
+      "region": "kyoto",
+      "kicker": "Chapter 4 · Kyoto",
+      "title": "Thank-You Notes in Vermilion",
+      "titleJa": "千本鳥居",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The first evening in Kyoto is the kind every city should offer a new arrival: a walk with no plan, lantern light on wooden fronts, the odd feeling of having travelled a couple of hours and several centuries. Then an early night, because the next morning has an appointment with a mountain."
+        },
+        {
+          "type": "p",
+          "text": "Fushimi Inari Taisha is the head shrine of an estimated thirty thousand Inari shrines across Japan, and it dates its founding to 711 {fact:s-inari}. The shrine offers, among others, a charming explanation of its own name: ine ga narimashita, 'the rice has grown' {fact:fushimi-inari-name}. Its fame, though, is the walk: thousands of vermilion {ja:鳥居|torii} gates threading up the wooded slopes of Mount Inari, so close together that they form tunnels. Arrive at half past seven on a December morning and you can have a tunnel to yourself, a privilege roughly like having the Louvre to yourself, except that the Louvre does not glow."
+        },
+        {
+          "type": "photo",
+          "id": "P025",
+          "caption": "7:37 a.m. in the Senbon Torii. The inscription reads 平成二十年五月吉日建之, 'erected on a lucky day in May, Heisei 20', which is 2008.",
+          "alt": "A long tunnel of closely spaced vermilion torii gates with black bases over a stone path, black Japanese inscriptions on the pillars."
+        },
+        {
+          "type": "aside",
+          "about": "Belief",
+          "title": "A god of rice who went into business",
+          "text": "Thousands of torii wind through the hills behind the shrine; the shrine itself counts around 10,000 of all sizes {fact:fushimi-inari-torii-count}. Inari began as the god of rice and sake; as fewer Japanese farmed and more commuted, worshippers came to pray for prosperity in business too. That is why the black brushwork on the pillars so often reads 株式会社, kabushiki gaisha, 'company limited', beside a date: every gate is a gift, and a thank-you note written in wood.",
+          "ja": "千本鳥居",
+          "romaji": "Senbon Torii",
+          "source": {
+            "label": "Kyoto City Official Travel Guide: Fushimi Inari Taisha",
+            "url": "https://kyoto.travel/en/destinations/fushimi-inaritaisha-shrine/"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Read the pillars as you climb. You will meet 奉納, {ja:奉納|hono}, offering; 吉日, kichijitsu, a lucky day; era dates such as 令和三年, the third year of Reiwa, 2021. The shrine even publishes a price list for sponsors, from the smallest gate upward {fact:fushimi-inari-torii-price}, and the vermilion itself is meant as a charm against evil {fact:fushimi-inari-vermilion}. The stone foxes everywhere are messengers, not the god; the shrine says the real messenger foxes are as invisible as Inari {fact:fushimi-inari-foxes}."
+        },
+        {
+          "type": "p",
+          "text": "A little beyond the main tunnels, the quiet Fushimi Jinpo Shrine keeps ten sacred treasures, mirrors and a sword among them, and its bamboo approach is linked by local tradition to The Tale of the Bamboo Cutter, the classic story of a princess from the moon {fact:s-jinpo}. A {ja:狛犬|komainu}, a stone lion-dog, guards the gate with an expression that says it has seen a great many tourists and found most of them wanting."
+        },
+        {
+          "type": "photo",
+          "id": "P024",
+          "caption": "The guardian of Fushimi Jinpo Shrine, moss in its mane, beside the stone pillar bearing the shrine's name.",
+          "alt": "A weathered stone lion-dog statue with a fierce open mouth beside a tall stone pillar carved with the name 伏見神寶神社, trees and a stone torii behind."
+        },
+        {
+          "type": "p",
+          "text": "Downtown, Kyoto shows another face. A group in rental kimono crosses the road, obis tied in elaborate bows, phones in hand. In the afternoon light the great dark gate of Bukko-ji frames its main hall, and its name, the Light of Amida, comes from a dream: when rivals stole the temple's sacred image, Emperor Go-Daigo dreamed of a ray of light that led his men to it {fact:s-bukkoji}."
+        },
+        {
+          "type": "photo",
+          "id": "P027",
+          "caption": "Downtown Kyoto: a group in rental kimono waits to cross, obis tied in elaborate bows. Here the street itself turns into a period drama.",
+          "alt": "A group of people in colourful rental kimono seen from behind at a Kyoto street crossing, a red traffic light and a multi-storey building above them."
+        },
+        {
+          "type": "photo",
+          "id": "P028",
+          "caption": "The gate of Bukko-ji framing its main hall, a gilded lantern hanging at its heart.",
+          "alt": "A massive dark wooden temple gate with a golden hanging lantern, framing a large temple hall across a paved courtyard."
+        },
+        {
+          "type": "p",
+          "text": "Then the cats. In a Kyoto cat cafe a long-haired tabby receives visitors with the expression of a duchess who suspects you have come about the drains, while a grey-and-white Scottish Fold, ears folded flat, watches the door for someone more important. You pay for time, wash your hands and sit very still. It is the most humbling hour of the trip."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P030",
+            "P031"
+          ],
+          "caption": "The management.",
+          "alts": [
+            "A fluffy long-haired tabby cat with green eyes staring directly at the camera.",
+            "A grey and white Scottish Fold cat with folded ears and amber eyes, sitting upright and looking to one side."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Evening ends in Nishiki Market, about 390 metres long and known as Kyoto's kitchen {fact:s-nishiki}. Under a roof of coloured glass, lanterns marked 錦, nishiki, brocade, hang over pickles, tofu, sweets, skewers and a crowd moving at the speed of chopsticks. Beneath your feet runs the secret of the place: cool groundwater that kept the stalls' food fresh in wells long before refrigerators {fact:nishiki-water}. And when a rival market nearly had it shut down in the 1770s, the man who saved it was a painter {fact:nishiki-jakuchu}."
+        },
+        {
+          "type": "photo",
+          "id": "P032",
+          "caption": "Nishiki Market at dusk: the character 錦 (nishiki, brocade) on every lantern, and a very slow, very happy queue.",
+          "alt": "A crowded covered market street with a red, green and yellow glass roof, hanging lanterns marked with the character 錦, and shop signs on both sides."
+        },
+        {
+          "type": "tip",
+          "title": "If you go",
+          "items": [
+            "Start up Fushimi Inari before 8 a.m. for empty tunnels; Mount Inari is 233 m high.",
+            "Fushimi Jinpo Shrine is free and a short detour past the Senbon Torii.",
+            "At a cat cafe, follow the house rules; the cats already do not."
+          ]
+        }
+      ],
+      "date": "14–15 December"
+    },
+    {
+      "id": "nara-deer",
+      "spot": "nara-park",
+      "region": "nara",
+      "kicker": "Chapter 5 · Nara",
+      "title": "The Deer Who Bowed First",
+      "titleJa": "鹿と灯籠",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Nara, a short train ride from Kyoto, is run by deer. They wander the lawns, temple courtyards and bus stops of Nara Park with the unhurried air of owners inspecting a property, and there are a great many of them: the July 2026 census counted 1,687 {fact:nara-park-deer-count}."
+        },
+        {
+          "type": "photo",
+          "id": "P037",
+          "caption": "A young Nara deer conducting a security check.",
+          "alt": "A young sika deer with large ears standing on grass and looking straight into the camera."
+        },
+        {
+          "type": "aside",
+          "about": "Nature",
+          "title": "Messengers of the gods, on a special diet",
+          "text": "Legend says the thunder god Takemikazuchi arrived in Nara riding a white deer, and so deer became the messengers of Kasuga Taisha shrine. Today they are designated natural monuments. Shika senbei, the only food visitors may give them, are made of wheat flour and rice bran with no sugar, and part of the price funds deer protection. When you run out, spread your arms wide: the deer understand.",
+          "ja": "鹿せんべい",
+          "romaji": "shika senbei",
+          "source": {
+            "label": "Nara City Tourism Association: Nara deer",
+            "url": "https://narashikanko.or.jp/en/deer"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Buy a stack of {ja:鹿せんべい|shika senbei} and you become the most popular person in Nara for about ninety seconds. Then comes the famous moment: a deer looks you in the eye and dips its head, once, twice. It is a bow. Or it is a negotiating technique refined over generations of tourists: a Nara Women's University researcher who counted found the average deer bowed 10.2 times before the pandemic and only 6.4 times once the tourists vanished {fact:nara-park-bow}. Either way you bow back, because you are in Japan and it would be rude not to, the deer takes the cracker, and both of you feel the transaction has been conducted with dignity."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P034",
+            "P038"
+          ],
+          "caption": "Portraits of the residents of Nara Park, all of them legally natural monuments, and all of them aware of it.",
+          "alts": [
+            "A sika deer in front of a mossy stone wall, ears forward.",
+            "A deer leaning over a log fence toward the camera."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Climb into the forest toward Kasuga Taisha and the deer give way to lanterns. They wear moss like fur hats, ferns grow from their roofs, and every one of them was a gift: first from aristocrats, monks and warriors, later from merchants, and finally from ordinary people who pooled their money {fact:kasuga-taisha-toro-donors}. Kasuga has nearly 3,000 lanterns, all lit together only at two festivals a year {fact:s-kasuga-lanterns}. The Japanese have been crowdfunding their sacred places for a very long time."
+        },
+        {
+          "type": "photo",
+          "id": "P040",
+          "caption": "Kasuga's stone lanterns in their winter moss.",
+          "alt": "A row of stone lanterns covered in thick green moss and ferns in a forest."
+        },
+        {
+          "type": "p",
+          "text": "Back in the open, beside the vermilion South Octagonal Hall of Kofuku-ji, a tree hangs heavy with small orange citrus and the deer pose in front of it as if hired for the brochure. The hall dates from 1741 and is stop number nine of the Saigoku pilgrimage to 33 temples of Kannon, which is why a pilgrimage banner flutters by its door {fact:s-nanendo}. The temple's famous pagoda is not in the picture for a good reason: it is wrapped up for a long repair {fact:kofukuji-pagoda-wrapped}. Down the slope, an old wooden house stands on posts at the edge of Sarusawa Pond, so still that the building behind it appears twice, once upright and once upside down. Local lore credits the little pond with seven wonders, among them that it is never clear and never muddy {fact:sarusawa-seven-wonders}."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P042",
+            "P043"
+          ],
+          "caption": "Kofuku-ji's octagonal Nan'endo with two deer and a citrus tree, and an old wooden house doubled in Sarusawa Pond.",
+          "alts": [
+            "Two deer standing in front of a red and white octagonal temple hall with curved roofs, a citrus tree with orange fruit to the left.",
+            "A traditional two-storey wooden house built over a pond, perfectly reflected in the still water, with a modern building behind."
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "If you go",
+          "items": [
+            "Feed the deer only shika senbei, one at a time, and keep paper maps and plastic bags out of reach.",
+            "Male deer can be aggressive, especially in autumn; give antlered stags room."
+          ]
+        }
+      ],
+      "date": "16 December"
+    },
+    {
+      "id": "arashiyama",
+      "spot": "arashiyama-bamboo",
+      "region": "kyoto",
+      "kicker": "Chapter 6 · Kyoto, Arashiyama",
+      "title": "Green Cathedral, Grey Mist",
+      "titleJa": "嵐山の竹と霧",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Some journeys change shape. A trip south to the beach town of Shirahama, planned for this day, was cancelled, and the plan folded itself into something better: one more Kyoto morning, spent where the city ends and the mountains begin."
+        },
+        {
+          "type": "p",
+          "text": "At nine o'clock in the bamboo grove of Arashiyama the light is green and the sound is wooden. The stems rise in their thousands, straight as organ pipes, and high above they lean together and creak in the wind like a ship's rigging. Technically all of this is grass, a grass that can grow more than a metre in a day {fact:arashiyama-bamboo-grass}. Look straight up and the grove becomes a kaleidoscope, a green star around a pale hole of sky. Every visitor takes this photograph. You will take it eleven times. The grove does not mind."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P050",
+            "P053",
+            "P055"
+          ],
+          "caption": "The Arashiyama bamboo grove at nine in the morning: the path, the canopy star, and a frame as tall as the bamboo itself.",
+          "alts": [
+            "A paved path running between towering walls of bamboo, with two tiny figures far away.",
+            "Looking straight up into a bamboo canopy that radiates out like a star around a patch of sky.",
+            "A very tall narrow image of a bamboo-lined path stretching into the distance under a green canopy."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Down at the river the weather has painted a scroll. Fog lies across the forested hills in long white bands, the pleasure boats wait at their moorings, and the water is the colour of weak tea. This one river changes its name like a traveller changes trains: Hozu in the gorge, Oi above the bridge, Katsura below it {fact:arashiyama-river-names}. The bridge in question is Togetsukyo, the Moon-Crossing Bridge, named because an emperor boating under a full moon thought the moon was walking across it {fact:s-togetsukyo}."
+        },
+        {
+          "type": "photo",
+          "id": "P057",
+          "caption": "Fog over the hills above the Oi River at Arashiyama: an ink painting that forgot to dry.",
+          "alt": "Forested mountains wreathed in low white fog above a calm river with moored boats and riverside buildings."
+        },
+        {
+          "type": "p",
+          "text": "Then up, steeply and muddily, to the Iwatayama Monkey Park. The genius of the place is the feeding hut: the humans go inside, behind wire mesh, and the monkeys gather outside to be handed peanuts through the grille. For once you are the exhibit, and the exhibit has paid for admission."
+        },
+        {
+          "type": "aside",
+          "about": "Nature",
+          "title": "Every monkey has a name",
+          "text": "About 120 wild Japanese macaques live on Iwatayama, around a hilltop visitor centre 160 metres up. There is no fence; at night they climb into the forest to sleep. Kyoto University researchers began studying the troop in 1954, the park opened in 1957, and staff have named every monkey since. Their species lives farther north than any other primate except us {fact:iwatayama-north}.",
+          "ja": "嵐山モンキーパークいわたやま",
+          "romaji": "Arashiyama Monkey Park Iwatayama",
+          "source": {
+            "label": "Japan Tourism Agency multilingual database: Monkey Park Iwatayama",
+            "url": "https://www.mlit.go.jp/tagengo-db/en/R2-01466.html"
+          }
+        },
+        {
+          "type": "p",
+          "text": "It has been raining. A baby macaque, soaked to the skin, sits on the edge of a feeding cage looking like a small, damp philosopher. Another has discovered puddles and investigates one with both hands while the whole of Kyoto spreads out in the mist behind it. An adult sits in a bare tree, red-faced, watching fog roll over the hills, and it is clear that he has the best view in the city and knows it."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P058",
+            "P059",
+            "P045"
+          ],
+          "caption": "Iwatayama in the rain: a wet infant, a puddle scientist and a philosopher in a tree.",
+          "alts": [
+            "A wet baby macaque perched on a wooden ledge in front of a wire cage.",
+            "A baby macaque playing in a muddy puddle on a hilltop path, with a rope fence and misty city behind.",
+            "An adult macaque with a red face sitting on a bare branch with fog-covered autumn hills behind."
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "If you go",
+          "items": [
+            "Reach the bamboo grove early; by mid-morning the path fills up.",
+            "The climb to the Monkey Park is steep and slippery after rain; feed the monkeys only from inside the hut."
+          ]
+        }
+      ],
+      "date": "17 December"
+    },
+    {
+      "id": "nihondaira",
+      "spot": "nihondaira",
+      "region": "shizuoka",
+      "kicker": "Chapter 7 · Shizuoka, Nihondaira",
+      "title": "The Mountain That Would Not Stop Being Beautiful",
+      "titleJa": "日本平と富士",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Shinkansen number two, on 17 December, runs east from Kyoto along the Tokaido to Shizuoka, a city most visitors pass at full speed without a glance. That is a mistake. Above the port district of Shimizu rises Nihondaira, a hill of tea fields and lawns barely 300 metres high with, quite literally, a whole map spread out below {fact:nihondaira-panorama}. In 1950 it came first among the plains in a national poll of the hundred best tourist spots, and in 1959 the state made it a Place of Scenic Beauty {fact:nihondaira-number-one}."
+        },
+        {
+          "type": "aside",
+          "about": "Place",
+          "title": "A hill named after a hero",
+          "text": "Nihondaira takes its name from Yamato Takeru, the legendary prince said to have climbed it; Kusanagi Shrine on its slopes keeps his story. It is famous for views of Fuji and Shimizu Port over tea fields, tea picking runs from mid-April to October, and a ropeway glides across a valley to the Kunozan Toshogu shrine in about five minutes.",
+          "ja": "日本平",
+          "romaji": "Nihondaira",
+          "source": {
+            "label": "Visit Shizuoka: Nihondaira",
+            "url": "https://www.visit-shizuoka.com/en/feature/detail_32.html"
+          }
+        },
+        {
+          "type": "p",
+          "text": "You arrive after dark. Below the plateau a sea of cloud has settled over the city, and the lights of Shizuoka glow through it as though the town were underwater. The trees on the lawn are lit gold. Above the cloud, if you look hard, a darker triangle stands against the dark sky: the mountain everyone came for, keeping its face to itself until morning."
+        },
+        {
+          "type": "photo",
+          "id": "P060",
+          "caption": "Arrival night at Nihondaira: a sea of cloud over the city lights, the plateau's trees lit gold, and Fuji no more than a dark silhouette above the cloud.",
+          "alt": "A dark grassy plateau with illuminated trees, overlooking a layer of low cloud glowing with the city lights beneath it, the faint dark cone of Fuji rising above the cloud."
+        },
+        {
+          "type": "p",
+          "text": "At six the next morning, it is there. In the blue hour Fuji stands alone above the dark line of hills, 3,776 metres of nearly perfect cone, with the lights of Shimizu port still twinkling at its feet. Its last eruption began on 16 December 1707, so this sunrise is, almost to the day, an anniversary {fact:fuji-last-eruption}. Then the sun, still below the horizon, finds the summit before anything else, and the snow turns pink, then rose, then glowing salmon, while the rest of the world is still blue."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P061",
+            "P079",
+            "P080"
+          ],
+          "caption": "Dawn at Nihondaira, 18 December: blue hour at 6:11, then beni-Fuji at 6:42 and 6:47.",
+          "alts": [
+            "Mount Fuji at blue hour above dark hills and the lights of a port city.",
+            "Fuji's snow cap glowing pink above blue hills and a city by the bay.",
+            "Close view of Fuji's summit lit pink and salmon against a peach sky."
+          ]
+        },
+        {
+          "type": "aside",
+          "about": "Language",
+          "title": "Beni-Fuji, not Red Fuji",
+          "text": "When fresh snow on Fuji catches the first sun and turns pink or red just after sunrise, the sight is called beni-Fuji, 'crimson Fuji'; Weathernews reported exactly this on 11 November 2026, the morning after fresh snow. Hokusai's famous Red Fuji is a different creature: a snowless mountain glowing red on summer and autumn mornings {fact:s-red-fuji}. Winter gets the pink edition.",
+          "ja": "紅富士",
+          "romaji": "beni-Fuji",
+          "source": {
+            "label": "Weathernews (Japanese), November 2026",
+            "url": "https://weathernews.jp/news/202611/110061/"
+          }
+        },
+        {
+          "type": "p",
+          "text": "The light changes every few minutes, so you keep going out on the terrace in a hotel dressing gown, and coming back in, and going out again, like a cuckoo in a clock. By eight the sky is flawless enamel and Fuji is white and sharp enough to cut paper. Below lies Shimizu, a port with two distinctions that rarely share a sentence: beauty and the biggest tuna catch in Japan {fact:s-shimizu-port}. Its streets are also the setting of the anime Chibi Maruko-chan {fact:s-maruko}."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P067",
+            "P087"
+          ],
+          "caption": "Morning: Fuji over the golden lawn and the port, and the same view from two armchairs and a newspaper.",
+          "alts": [
+            "Fuji under a clear blue sky above Shimizu city, the bay and a golden-brown lawn.",
+            "A hotel terrace with two green armchairs and a small round table with a newspaper, Fuji visible beyond the glass."
+          ]
+        },
+        {
+          "type": "pull",
+          "text": "The plan said one night. The mountain said otherwise. The stay was extended, because nobody could name a single thing in the world worth leaving this view for."
+        },
+        {
+          "type": "p",
+          "text": "So you stay. In the afternoon clouds drift in and out, and Fuji plays with them, now wearing a scarf, now a collar, now nothing at all. Below, the ropeway runs to the shrine where Tokugawa Ieyasu's tomb faces west, as he asked {fact:nihondaira-ieyasu}. Mostly, though, you sit and look. Japanese has a word for this, {ja:絶景|zekkei}, a breathtaking view; its first character, 絶, also means 'to sever', which feels about right. You use it more often in a day than in your whole life before."
+        },
+        {
+          "type": "tip",
+          "title": "If you go",
+          "items": [
+            "Be on the plateau before sunrise: on this trip beni-Fuji came between about 6:40 and 6:50 in mid-December.",
+            "The Nihondaira Ropeway crosses to Kunozan Toshogu in about five minutes."
+          ]
+        }
+      ],
+      "date": "17–18 December"
+    },
+    {
+      "id": "miho",
+      "spot": "miho",
+      "region": "shizuoka",
+      "kicker": "Chapter 8 · Shizuoka, Shimizu and Miho",
+      "title": "Pines, Pebbles and an Angel's Robe",
+      "titleJa": "三保松原",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Coming down from the plateau, you learn that in Shizuoka Fuji does not stay in the frame you put it in. It turns up behind everything. Behind a bus shelter, between a parked kei car and a McDonald's sign announcing ドライブスルー, doraibu-suru, drive-thru, open 7:00 to 22:00. Japanese spells borrowed words in katakana, the angular script, which means that learning to read is partly a matter of saying English slowly in a Japanese accent. Fuji turns up behind a pier with a single red car parked on it like a full stop. It turns up in a puddle."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P092",
+            "P094"
+          ],
+          "caption": "Fuji in the gaps: behind a bus shelter and a drive-thru sign, and upside down in a beach puddle at Miho.",
+          "alts": [
+            "A bus shelter and red pavement, a small car and a McDonald's drive-thru sign, with snow-capped Fuji visible in a gap between buildings.",
+            "Fuji reflected upside down in a still puddle on a pebbly beach, with pine trees behind."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Miho no Matsubara is a long pebble beach on the Miho peninsula, backed by a dark wall of pines, about 30,000 of them, nearly all Japanese black pines tough enough for wind and blown sand {fact:miho-pines}. This is where an angel once lost her clothes."
+        },
+        {
+          "type": "aside",
+          "about": "Legend",
+          "title": "The feather robe",
+          "text": "In the Hagoromo legend a celestial maiden hangs her hagoromo, a robe of heaven, on a pine at Miho and goes for a swim. A fisherman finds it and holds it to ransom; the price is a dance. A pine near the middle of the grove, the Hagoromo-no-Matsu, carries the story today {fact:miho-kami-no-michi}. It may be the only ransom in history settled in choreography.",
+          "ja": "羽衣伝説",
+          "romaji": "Hagoromo densetsu",
+          "source": {
+            "label": "JNTO: Miho no Matsubara",
+            "url": "https://www.japan.travel/en/spot/1303/"
+          }
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P095",
+            "P071"
+          ],
+          "caption": "Miho no Matsubara: Fuji over the pine grove, and the long pebble beach.",
+          "alts": [
+            "Snow-capped Fuji rising above a dense grove of pine trees.",
+            "A long grey pebble beach with white surf and a pine forest, Fuji small on the horizon."
+          ]
+        },
+        {
+          "type": "aside",
+          "about": "Heritage",
+          "title": "The beach that fought for its place",
+          "text": "Fujisan was inscribed as a World Heritage Site in June 2013, as a 'sacred place and source of artistic inspiration', with 25 component sites. UNESCO's advisers had recommended leaving out Miho no Matsubara, which lies 45 km from the summit. Japan argued that its cultural value made it part of the mountain's story, and the beach stayed in. Stand on the pebbles with Fuji floating over the pines and you will be glad it did.",
+          "ja": "富士山 世界文化遺産",
+          "romaji": "Fujisan sekai bunka isan",
+          "source": {
+            "label": "nippon.com: Fuji's World Heritage registration",
+            "url": "https://www.nippon.com/en/articles/-/17124"
+          }
+        },
+        {
+          "type": "p",
+          "text": "The stones deserve a closer look: smooth grey, black and rust-coloured pebbles laid out by the sea in ranks, with driftwood between them, hissing as the surf drags them back. Along the seawall the pines lean over the path, framing Fuji so obligingly that it seems arranged, which, in a country of gardeners, it may have been. Further on, silver plumes of {ja:薄|susuki} grass wave in front of the mountain, and a white sailboat slides across the bay in the golden light like an advertisement for a life you did not know you wanted."
+        },
+        {
+          "type": "photo",
+          "id": "P107",
+          "caption": "A sailboat on Suruga Bay in the afternoon gold.",
+          "alt": "A white sailboat on the bay with Fuji glowing gold in afternoon light behind."
+        },
+        {
+          "type": "p",
+          "text": "Off the tip of the peninsula a white light tower stands at the end of a breakwater, perfectly placed in front of the mountain {fact:shimizu-port-breakwater-lights}, and on the concrete below, two stray cats eat their lunch with their backs to the most photographed volcano on Earth. This, you decide, is the correct attitude to fame. Then the bay goes glassy calm, container cranes standing at its edge, and Fuji appears twice, once in the sky and once in the water, small and perfect, like a stamp on a letter."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P108",
+            "P109"
+          ],
+          "caption": "The breakwater light, and lunch with a view the diners are ignoring.",
+          "alts": [
+            "A white lighthouse on a breakwater with snow-capped Fuji directly behind it across the bay.",
+            "Two stray cats eating on a concrete ledge, with a lighthouse, a beach and Fuji in the background."
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "If you go",
+          "items": [
+            "The Hagoromo pine stands near the middle of the grove; the pine-lined Kami-no-michi leads from it to Miho Shrine {fact:miho-kami-no-michi}.",
+            "On this trip the summit was clearest in the morning; clouds gathered after lunch."
+          ]
+        }
+      ],
+      "date": "18 December"
+    },
+    {
+      "id": "shuzenji",
+      "spot": "shuzenji",
+      "region": "izu",
+      "kicker": "Chapter 9 · Mishima, the Izu Peninsula and Shuzenji",
+      "title": "Lantern Night in a Drifting Land",
+      "titleJa": "修善寺の灯り",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Shinkansen number three, on 19 December, is the shortest of the four: Shizuoka to Mishima, barely time to sit down. It is a Hikari or a Kodama, because the mighty Nozomi does not deign to stop at any of Shizuoka Prefecture's six stations {fact:shizuoka-station-nozomi}. And from the window, on the left side, comes the reward of the whole Tokaido: Fuji, close and enormous, wearing a {ja:笠雲|kasagumo}, a cap cloud, perched on the summit like a hat. Below, steam pours from the chimneys of Fuji City's paper mills."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P120",
+            "P121"
+          ],
+          "caption": "An N700-series shinkansen at Shizuoka Station, and Fuji in a kasagumo cap cloud over the paper-mill chimneys of Fuji City, seen from the train.",
+          "alts": [
+            "A white shinkansen train with a long nose standing at a platform under overhead wires.",
+            "Snow-capped Fuji with a lens-shaped cap cloud on its summit, white steam rising from industrial chimneys and rooftops in the foreground."
+          ]
+        },
+        {
+          "type": "aside",
+          "about": "Weather",
+          "title": "When Fuji wears a hat, take an umbrella",
+          "text": "Weather lore around the mountain says that when Fuji puts on a kasagumo, rain is on the way: one hat for rain, two for wind and rain. Yamanashi's tourism office adds that rain has followed within 24 hours about seven times in ten. The paper mills below have their own connection to the mountain: Fuji City is the centre of Japan's paper industry because of Fuji's abundant underground water {fact:s-fuji-paper}, and one factory alone can roll out 1.3 million toilet rolls a day {fact:fuji-city-toilet-paper}.",
+          "ja": "笠雲",
+          "romaji": "kasagumo",
+          "source": {
+            "label": "Yamanashi Prefecture official tourism site: Fuji's clouds (Japanese)",
+            "url": "https://www.yamanashi-kankou.jp/kankou/spot/p_9641.html"
+          }
+        },
+        {
+          "type": "p",
+          "text": "That underground water is the key to Mishima, and the town is worth a wander before the next train. Clear streams run between the houses; the Genbe River, fed by a spring in Rakujuen park by the station, has stepping stones you can walk along, right down the middle of the stream. Around 1960 the river was nearly killed by pumping and waste; citizens brought it back {fact:mishima-genbe-river}. Mishima has one more literary footnote: the pen name of the novelist Yukio Mishima was coined by editors meeting at a Shuzenji inn, after their train had passed Mishima station {fact:mishima-yukio}."
+        },
+        {
+          "type": "aside",
+          "about": "Water",
+          "title": "The city of water",
+          "text": "Rain and snow that soak into Fuji and the Hakone foothills travel underground for decades and resurface all over Mishima, which is why it is called the 'city of water'. Next door, the Kakitagawa springs, a national natural monument, pour out about 1.2 million tons a day at around 15 degrees and supply drinking water to Mishima, Numazu and Atami. You are, in effect, drinking snow that fell decades ago.",
+          "ja": "水の都 三島",
+          "romaji": "Mizu no miyako Mishima",
+          "source": {
+            "label": "Shizuoka Prefecture: water journeys, east and Izu (Japanese)",
+            "url": "https://www.pref.shizuoka.jp/kurashikankyo/shizenkankyo/mizu_miyako/1002388/1012425.html"
+          }
+        },
+        {
+          "type": "p",
+          "text": "From Mishima the little Izuhakone Railway, open since 1898, rattles south {fact:s-izuhakone}. The carriage has orange seats, triangular hand straps in several colours and a gallery of hanging adverts: the local football team in a grid of portraits, and an aquarium on the Izu coast announcing, in pink letters, that dogs are welcome all winter. Outside slides the Izu Peninsula, which has a better travel story than yours."
+        },
+        {
+          "type": "photo",
+          "id": "P147",
+          "caption": "The Izuhakone Railway: orange seats, hand straps and an advert inviting your dog to the aquarium.",
+          "alt": "The empty interior of a local train with orange bench seats, hanging hand straps in several colours and printed advertisements overhead."
+        },
+        {
+          "type": "aside",
+          "about": "Geology",
+          "title": "A peninsula that sailed in from the south",
+          "text": "About 20 million years ago Izu was a cluster of submarine volcanoes several hundred kilometres to the south, near the latitude of Iwo-jima. The Philippine Sea Plate carried it north until, around a million years ago, it collided with Honshu; by about 600,000 years ago it had become a peninsula. It is still pushing, and the crust is still buckling under the strain.",
+          "ja": "伊豆半島の成り立ち",
+          "romaji": "Izu Hanto no naritachi",
+          "source": {
+            "label": "Izu Peninsula Geopark: how Izu was formed (Japanese)",
+            "url": "https://izugeopark.org/intro/intro2/"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Shuzenji is a hot-spring town in a narrow valley, sometimes called the Little Kyoto of Izu {fact:shuzenji-onsen-little-kyoto}. The town is written 修善寺 and the temple at its heart 修禅寺, one character apart and both read Shuzenji. Folklore says the great monk Kobo Daishi struck the rocks of the Katsura River with his {ja:独鈷|tokko} and hot water gushed out {fact:s-tokko}; the spring, Tokko-no-yu, still sits in the river, though today it is for looking at only: no bathing, not even feet {fact:shuzenji-onsen-river-bath}. You have come to what is [said to be the oldest hot-spring town in Izu](https://media.jreast.co.jp/articles/2547) and, in the end, you do not take a single bath. You came, you saw, you stayed dry."
+        },
+        {
+          "type": "aside",
+          "about": "History",
+          "title": "A temple with a shogun's death mask",
+          "text": "Shuzen-ji was founded in 807 by Kobo Daishi, Kukai, founder of Shingon Buddhism, and the resort is named after it. History here is less gentle than legend: Minamoto no Yoriie, the second Kamakura shogun, was killed in Shuzenji at the age of 23 on his grandfather's orders, and the temple's small museum keeps his death mask. His uncle Noriyori had been confined in Shuzenji too.",
+          "ja": "修禅寺",
+          "romaji": "Shuzen-ji",
+          "source": {
+            "label": "JNTO: Shuzenji Temple",
+            "url": "https://www.japan.travel/spot/1287/"
+          }
+        },
+        {
+          "type": "photo",
+          "id": "P122",
+          "caption": "Hie Shrine's stone torii under red maples, its shimenawa rope hung with tassels and zigzag paper.",
+          "alt": "A stone torii with a thick twisted straw rope and hanging tassels and white paper zigzags, red maple leaves above, steps beyond."
+        },
+        {
+          "type": "p",
+          "text": "Next door, Hie Shrine is entered under a stone torii hung with a {ja:注連縄|shimenawa}, a thick twisted straw rope that marks the space beyond as sacred, with zigzag paper streamers and heavy tassels {fact:s-shimenawa}. Inside stands a cedar about 800 years old, prayed to by couples hoping for children {fact:s-hie-shrine}. Literature passed this way too. In August 1910 the novelist Natsume Soseki came here to recover from illness and nearly died {fact:s-soseki}."
+        },
+        {
+          "type": "photo",
+          "id": "P128",
+          "caption": "The red bridge over the Katsura River in Shuzenji, with the last maples of the year.",
+          "alt": "A red-railed bridge over a rocky river with a small waterfall in the foreground."
+        },
+        {
+          "type": "p",
+          "text": "As dusk falls, the street lamps flicker on and the town delivers its most surprising sight: a Korean restaurant, 어머니식당, Omoni Shokudo, Mother's Diner, its wooden signboard saying 'welcome' in Hangul, and next to it a grill under a glowing red awning reading 焼肉ホルモン, grilled meat and offal, with an 営業中, 'open for business', banner. In the road in front lies a decorated cover, the kind of municipal art Japanese towns lavish on what lies underfoot {fact:shuzenji-onsen-manhole}. An onsen town in Izu can smell of kimchi."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P135",
+            "P136"
+          ],
+          "caption": "Dusk in Shuzenji: Mother's Diner open, and a red awning over a decorated cover in the road.",
+          "alts": [
+            "A Korean restaurant front with a large orange sign in Hangul, an orange noren curtain, lattice doors and a wooden signboard.",
+            "A small building with a glowing red awning reading yakiniku horumon, green-carpeted steps, and a red decorative cover in the road in front."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Then night. Along the Katsura River the lights come on: the bamboo glows lime green, bare branches flare copper, the inns' windows turn amber and the red bridge lies on the black water in a long smear of colour. The bamboo path, some 300 metres of stone paving, is lit every evening after sunset {fact:chikurin-no-komichi-lit}, and you can sit on the big round bamboo bench in its middle and listen to the stems rub together in the wind. In Arashiyama the bamboo was a cathedral. Here it is a lantern."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P116",
+            "P142",
+            "P140"
+          ],
+          "caption": "Shuzenji at night: the Katsura River from the bridge, the lit bamboo path, and inns over the water.",
+          "alts": [
+            "A rocky river at night flanked by illuminated bamboo and trees, a red bridge and lit inn in the distance.",
+            "A stone-paved path through tall illuminated bamboo at night.",
+            "Lit bamboo on one bank and glowing inn windows on the other above a dark river."
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "If you go",
+          "items": [
+            "The Izuhakone Railway runs from Mishima to Shuzenji Station; buses take about 10 minutes from there to the onsen town.",
+            "The bamboo path is lit every evening after sunset; the Shuzenji branch of the Izu City tourism association can confirm the current hours."
+          ]
+        }
+      ],
+      "date": "19 December"
+    },
+    {
+      "id": "tokyo-again",
+      "spot": "akihabara",
+      "region": "tokyo",
+      "kicker": "Chapter 10 · Tokyo, Akihabara to Marunouchi",
+      "title": "Rain, Glasses and a Red Tower",
+      "titleJa": "雨の東京、赤い塔",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Shinkansen number four, Mishima to Tokyo on 20 December, completes the set, and Tokyo receives you back in the rain. The new base is near Asakusabashi, a room with its own small kitchen, and with it comes the comic set piece of the trip: Japanese appliances. Every button on the washing machine, the hob and the microwave is labelled in Japanese, and none of them behaves like its European cousin. You stand in front of the washer with the study app open on your phone, decoding kanji one character at a time like a codebreaker in a war film. The machine, meanwhile, weighs your laundry by itself and decides how much water you deserve: clearly the more intelligent party in the relationship."
+        },
+        {
+          "type": "aside",
+          "about": "Everyday Japan",
+          "title": "Laundry as a reading lesson",
+          "text": "The words on a Japanese washing machine are a compact vocabulary list: 洗い (arai), wash; すすぎ (susugi), rinse; 脱水 (dassui), spin, literally 'removing water'; 予約 (yoyaku), set the timer; 標準 (hyojun), the standard course; and スタート, start, with 一時停止 for pause. Learn these seven and you can do laundry anywhere in Japan, which is more than many visitors can say about their own homes.",
+          "ja": "洗濯機",
+          "romaji": "sentakuki",
+          "source": {
+            "label": "Go! Go! Nihon: learning kanji on a Japanese washing machine",
+            "url": "https://gogonihon.com/en/blog/learning-kanji-on-a-japanese-washing-machine/"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Akihabara in the wet is a film set. Umbrellas bob down a narrow lane of glowing signs; a long red banner on a lamp post announces a special crime-and-fire watch for the neighbourhood. On a utility pole the wiring has reached a complexity that would interest a neurosurgeon, beside a vertical sign for a shop called 日本電脳工房, using a lovely old word, {ja:電脳|denno}, electric brain, for computer. The district went from radios to washing machines to computers to anime {fact:akihabara-to-otaku}, and its name is older and stranger than any of them: it comes from a fire god, whose shrine stood on a firebreak cleared after the great fire of 1869 {fact:s-akihabara}."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P148",
+            "P149"
+          ],
+          "caption": "Akihabara: a rainy lane of umbrellas and signs, and, the next morning nearby, a utility pole wired like a nervous system beside a sign for the 'Japan Electric-Brain Workshop'.",
+          "alts": [
+            "A narrow wet street at dusk with umbrellas, glowing shop signs and a long red vertical banner.",
+            "A utility pole densely wrapped with cables and transformers beside a tall vertical shop sign with Japanese characters, an elevated railway behind."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Here the trip produces its most practical miracle: new glasses, eyes tested, lenses cut and frames fitted, in under an hour, while the watch shops across the street are inspected with the seriousness of a jury. You walk out seeing Tokyo in higher resolution, which, in Akihabara, is a great deal of resolution."
+        },
+        {
+          "type": "aside",
+          "about": "Craft",
+          "title": "Nine frames in ten",
+          "text": "Japanese eyewear has a quiet capital: Sabae, a small city in Fukui Prefecture, produces about 90 percent of the eyeglass frames made in Japan, and was the first in the world to turn titanium frames into a product. Somewhere behind many a Tokyo optician's window is a workshop in a snowy town on the Sea of Japan side.",
+          "ja": "鯖江のめがね",
+          "romaji": "Sabae no megane",
+          "source": {
+            "label": "Sabae City: eyewear technology",
+            "url": "https://www.city.sabae.fukui.jp/technology/en/index.html"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Evenings in Asakusabashi are for eating, and for the menu this trip has been building toward. Yakitori, chicken grilled on skewers over charcoal, from a counter with an English menu; a little bowl of {ja:たこわさ|tako-wasa}, chopped raw octopus dressed with wasabi, cold, chewy and sharp enough to clear your sinuses for the week; and, on other nights and in other places, octopus in every form, crab, and wagyu that dissolves before you have finished deciding whether you like it. Paying is easy: cards and phones work almost everywhere {fact:asakusabashi-cashless}."
+        },
+        {
+          "type": "aside",
+          "about": "Food",
+          "title": "Grilled bird, born of leftovers",
+          "text": "For more than a thousand years, edicts discouraged eating the meat of domestic animals, but wild birds were allowed as 'medicine'. Yakitori stalls appeared in the 1880s and 1890s, grilling the offcuts restaurants threw away; the skewers made basting easy and chopsticks unnecessary. Broiler chickens made it a national habit in the 1960s. The binchotan charcoal of a good counter burns at over 1,000 degrees, without flame or smell.",
+          "ja": "焼き鳥",
+          "romaji": "yakitori",
+          "source": {
+            "label": "MICHELIN Guide: yakitori",
+            "url": "https://guide.michelin.com/jp/en/article/features/yakitori_en-2"
+          }
+        },
+        {
+          "type": "aside",
+          "about": "Food",
+          "title": "Octopus and wasabi, by happy accident",
+          "text": "Tako-wasa, short for tako wasabi, is raw octopus seasoned with wasabi, a popular dish of the izakaya, the Japanese pub. Azuma Foods, which sells its version as 'The Original', says the pairing was a spontaneous experiment: the first version did not look very appealing, but customers loved the taste, and an izakaya classic was born.",
+          "ja": "たこわさび",
+          "romaji": "tako wasabi",
+          "source": {
+            "label": "Azuma Foods: Tako Wasabi",
+            "url": "https://www.azumafoods.co.jp/en/products/takowasabi"
+          }
+        },
+        {
+          "type": "aside",
+          "about": "Food",
+          "title": "Four breeds, one word",
+          "text": "Wagyu simply means 'Japanese cattle', and in Japan it refers to four breeds, Japanese Black, Japanese Brown, Japanese Shorthorn and Japanese Polled, and crosses between them. Japanese Black makes up over 90 percent of all wagyu and is the one famous for fine marbling, fat woven through the meat in an irregular mesh. Kobe and Matsusaka are regional brands of it.",
+          "ja": "和牛",
+          "romaji": "wagyu",
+          "source": {
+            "label": "JETRO: Wagyu",
+            "url": "https://www.jetro.go.jp/en/trends/foods/ingredients/wagyu.html"
+          }
+        },
+        {
+          "type": "aside",
+          "about": "Food",
+          "title": "Crab with a passport",
+          "text": "Snow crab, zuwai-gani, is one of Japan's four major crabs and a great winter delicacy, fished under strict rules on seasons, catches and minimum sizes. It even carries regional brand names: Echizen-gani for males landed in Fukui, Matsuba-gani from the San'in coast of Tottori and Shimane. A crab in Japan can arrive with a better-documented origin than the diner eating it.",
+          "ja": "ズワイガニ",
+          "romaji": "zuwai-gani",
+          "source": {
+            "label": "Kikkoman Food Forum: snow crab",
+            "url": "https://www.kikkoman.com/en/culture/foodforum/spirit-of-the-seasons/38-4_snow_crab.html"
+          }
+        },
+        {
+          "type": "aside",
+          "about": "Food",
+          "title": "Chinese noodles that became Japanese",
+          "text": "Chinese noodle dishes reached Japan after the ports reopened in the 1860s; by 1887 Yokohama had about twenty Chinese restaurants serving 'Nankin soba'. In 1910 a restaurant in Asakusa, Tokyo, served it as 'Shina soba', stalls spread after the 1923 earthquake, and in 1958 Momofuku Ando invented instant noodles. Today the big three are classified by soup: miso from Hokkaido, shoyu from the Kanto region around Tokyo, tonkotsu pork bone from Kyushu.",
+          "ja": "ラーメン",
+          "romaji": "ramen",
+          "source": {
+            "label": "Kikkoman Food Forum: the story of ramen",
+            "url": "https://www.kikkoman.com/en/foodforum/the-japanese-table/32-4.html"
+          }
+        },
+        {
+          "type": "p",
+          "text": "In Ginza the rain turns a crossing into a sheet of reflections, a single umbrella crossing it like a punctuation mark. On weekend afternoons the main street is handed over to pedestrians, a custom since 1970 {fact:ginza-pedestrian-paradise}. The name means silver mint: early in the 1600s the shogunate moved its silver-coin mint here {fact:s-ginza}."
+        },
+        {
+          "type": "photo",
+          "id": "P150",
+          "caption": "Ginza in the rain: a crossing, a lone umbrella and a red Namiki-dori street banner.",
+          "alt": "A wide panoramic view of a Ginza intersection on a rainy day, wet road surfaces reflecting buildings and a single pedestrian with an umbrella."
+        },
+        {
+          "type": "p",
+          "text": "That afternoon the clouds lift over Minato and Tokyo Tower appears above a blaze of maples. Around its feet, Shiba Park, one of Japan's oldest parks, hides Momiji-dani, the Autumn Leaf Valley, a man-made ravine of stone steps and maples still burning red, orange and gold in the third week of December {fact:s-shiba-park}."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P154",
+            "P157"
+          ],
+          "caption": "Tokyo Tower over the maples, and stone steps through Momiji-dani in Shiba Park.",
+          "alts": [
+            "Tokyo Tower's red and white lattice rising above bright red maple leaves against blue sky and clouds.",
+            "Stone steps climbing through red maples and dark rocks."
+          ]
+        },
+        {
+          "type": "aside",
+          "about": "Landmark",
+          "title": "Orange by law, born on 23 December",
+          "text": "Tokyo Tower opened on 23 December 1958 after about a year and a half of building. At 333 metres it was then the world's tallest free-standing tower, taller than the Eiffel Tower. Its red is officially 'international orange', and the red-and-white livery is required by the Civil Aeronautics Act for structures of its height. About a third of its steel, the story goes, came from US tanks damaged in the Korean War {fact:tokyo-tower-tank-steel}.",
+          "ja": "東京タワー",
+          "romaji": "Tokyo Tawa",
+          "source": {
+            "label": "nippon.com: Tokyo Tower",
+            "url": "https://www.nippon.com/en/japan-glances/jg00136/tokyo-tower.html"
+          }
+        },
+        {
+          "type": "p",
+          "text": "On 22 December the sky goes perfectly blue, and you return to the Imperial Palace to see it in its other mood. The moat that was a grey mirror ten days earlier now reflects the towers of Marunouchi, with gold ginkgo trees between. At the main gate an elegant stone bridge leads the eye up to a white watchtower; whatever the postcards say, it is not the Nijubashi, which is the iron bridge behind {fact:imperial-palace-nijubashi}. On the great lawn of the outer garden, some 2,000 black pines planted from 1888 on land that was a bay of the sea until 1593 cast long winter shadows {fact:s-kokyo-pines}."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P159",
+            "P163"
+          ],
+          "caption": "The palace in blue: Marunouchi in the moat, and the Main Gate Stone Bridge below a watchtower.",
+          "alts": [
+            "A palace moat reflecting modern glass office towers and golden ginkgo trees under a deep blue sky.",
+            "A stone arched bridge over a moat leading toward a white Japanese watchtower among pines."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In Otemachi the {ja:銀杏|icho} trees have dropped a yellow carpet across the zebra crossings. The ginkgo is Tokyo's official tree {fact:marunouchi-ginkgo-tree}, and the city's green emblem is three arcs that make both a ginkgo leaf and a T {fact:marunouchi-ginkgo-logo}. Later that morning, at a goldfish display, a fancy goldfish with a veil of a tail, by the look of it a ryukin, floats on white like a brushstroke {fact:ginza-ryukin}. Goldfish are said to have reached Japan in 1502, and they became an Edo craze {fact:s-goldfish}; without glass tanks, Edo admired them from above {fact:ginza-goldfish-uwami}."
+        },
+        {
+          "type": "gallery",
+          "ids": [
+            "P160",
+            "P161"
+          ],
+          "caption": "Gold in Otemachi: ginkgo leaves on the crossing, and a fancy goldfish, probably a ryukin, at a goldfish display.",
+          "alts": [
+            "A bright yellow ginkgo tree on a street corner with fallen yellow leaves covering the crossing.",
+            "An orange fancy goldfish with long flowing fins against a white background."
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "If you go",
+          "items": [
+            "Momiji-dani in Shiba Park is free and lies at the foot of Tokyo Tower; on this trip the maples were still red on 21 December.",
+            "For the palace moat reflections, choose a still, clear morning and walk the moat along Uchibori-dori."
+          ]
+        }
+      ],
+      "date": "20–22 December"
+    },
+    {
+      "id": "sumida-night",
+      "spot": "skytree",
+      "region": "tokyo",
+      "kicker": "Chapter 11 · Tokyo, Sumida and Asakusa",
+      "title": "Christmas Green, Temple Gold, and the Way Home",
+      "titleJa": "隅田川の夜",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Evening, and Tokyo Skytree is lit white over a street where a 7-Eleven glows on the corner. You have been inside one of these almost every morning of the trip, for onigiri, hot tea in a can, and once, after a long day of walking, a pair of socks. Seven-Eleven alone counts some 20 million customer visits a day {fact:s-konbini}; across all the big chains the monthly total runs past a billion {fact:skytree-konbini}."
+        },
+        {
+          "type": "photo",
+          "id": "P168",
+          "caption": "Skytree from the street, with the konbini that has fed you all week.",
+          "alt": "Tokyo Skytree lit white at night rising above a street, with a 7-Eleven sign on the left and a few pedestrians and cyclists."
+        },
+        {
+          "type": "p",
+          "text": "From its base, Skytree is dressed for the season in green, red and gold. At 634 metres it is the tallest tower in the world, and the number was chosen to be memorable: six, three, four can be read mu-sa-shi, Musashi, the old name of the province {fact:s-skytree-light}. At its foot the Christmas market fills the fourth-floor Sky Arena with lights and stalls {fact:skytree-christmas-market}: Tokyo has adopted Christmas the way it adopted bread and baseball, and then made it more punctual."
+        },
+        {
+          "type": "photo",
+          "id": "P170",
+          "caption": "Skytree in its Christmas lighting, seen from the foot of the tower.",
+          "alt": "Looking straight up at Tokyo Skytree's lattice lit green at the top and red below, with gold lights at its base."
+        },
+        {
+          "type": "aside",
+          "about": "Engineering",
+          "title": "A pagoda trick in steel",
+          "text": "Tokyo Skytree, 634 metres and opened in 2012, is recognised by Guinness World Records as the world's tallest tower. Inside it, a concrete core 8 metres across and 375 metres tall sways out of step with the steel frame and cuts earthquake sway by up to 50 percent; the designers named it shinbashira, after the central pillar of five-storied pagodas {fact:skytree-shinbashira}. It also holds 7,000 tons of water for heating and cooling, which can supply homes and firefighters after a disaster.",
+          "ja": "東京スカイツリー",
+          "romaji": "Tokyo Sukaitsuri",
+          "source": {
+            "label": "Tokyo Metropolitan Government, Tokyo Updates: Skytree's earthquake technology",
+            "url": "https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-1153"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Walk down to the Sumida River and the city puts on its night show. Sightseeing boats slide under the bridges trailing coloured reflections; the Tobu railway bridge glows with Christmas lights as a train rumbles across, a footbridge with a glass floor running alongside it {fact:sumida-river-river-walk}. On the far bank stands one of Tokyo's most discussed buildings, the Asahi brewery's headquarters, with a golden object on the black hall beside it."
+        },
+        {
+          "type": "photo",
+          "id": "P173",
+          "caption": "The lit Tobu railway bridge over the Sumida, decked out in Christmas green and red.",
+          "alt": "A railway bridge decorated with green and red lights over the river, a small boat passing below."
+        },
+        {
+          "type": "aside",
+          "about": "Architecture",
+          "title": "The golden flame, and what Tokyo calls it",
+          "text": "The Asahi Group Hall's rooftop sculpture, the Flamme d'Or, was designed by Philippe Starck and unveiled in 1989 for the brewer's centenary. It is 44 metres long and weighs 360 tons, and the headquarters beside it is shaped like a mug of beer, its white top floors the foam. Officially it represents a burning passion. Tokyo, being Tokyo, has a less reverent nickname {fact:sumida-river-golden-turd}.",
+          "ja": "フラムドール",
+          "romaji": "Furamu Doru",
+          "source": {
+            "label": "Asahi Group Holdings: headquarters",
+            "url": "https://www.asahigroup-holdings.com/en/company/headquarters/"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Across the river, in Asakusa, Senso-ji glows. Lit at night, every bracket and rafter of its five-storied pagoda picked out in gold, it looks less like a building than like an instrument waiting to be played. About 30 million people a year come here {fact:sensoji-thirty-million}."
+        },
+        {
+          "type": "photo",
+          "id": "P177",
+          "caption": "Senso-ji's five-storied pagoda at night, its golden spire against the dark.",
+          "alt": "Close view of the pagoda's upper storeys and its golden ringed spire against the night sky."
+        },
+        {
+          "type": "aside",
+          "about": "Legend",
+          "title": "A statue caught in a fishing net",
+          "text": "On 18 March 628 the brothers Hinokuma Hamanari and Takenari netted a statue of Kannon in the Sumida River. In 645 the priest Shokai hid it from view, and it has remained hidden ever since. The pagoda was first raised in 942, burned in the air raid of 10 March 1945 and was rebuilt in 1973; it holds relics of the Buddha given by a royal temple of Sri Lanka.",
+          "ja": "浅草寺",
+          "romaji": "Senso-ji",
+          "source": {
+            "label": "Senso-ji official site (English)",
+            "url": "https://senso-ji.jp/english/"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Denboin-dori, the street beside the temple, is dressed as old Edo. Its vermilion posts carry painted lanterns, {ja:地口行灯|jiguchi andon}, each illustrating a jiguchi, a pun of the kind Edo loved; a shopkeeper on the street reckoned in 2020 that they went up about thirty years earlier {fact:denboin-dori-edo-makeover}. After dark it feels like stepping into a woodblock print with the lights left on, and with the jokes still in it."
+        },
+        {
+          "type": "photo",
+          "id": "P178",
+          "caption": "Denboin-dori at night: painted pun lanterns on vermilion posts, and the street's name, 伝法院通, glowing ahead.",
+          "alt": "A pedestrian street at night lined with vermilion posts carrying illuminated painted signboards, a lit street sign reading 伝法院通 ahead, people walking."
+        },
+        {
+          "type": "p",
+          "text": "On the last morning you go back to Ochanomizu, because some views deserve a farewell, and the city performs its trick on cue: a red Marunouchi train crosses the river out of the hillside, a yellow Chuo-Sobu train runs on the viaduct above, and an orange Chuo Rapid slides along below it. Three trains, three colours, one moment, as if the timetable had been arranged for a photograph. In a sense it has. Everything here is."
+        },
+        {
+          "type": "p",
+          "text": "Then the walk to Ueno with the suitcase, past the same neon as the first night, now familiar, and onto the Keisei Skyliner to Narita."
+        },
+        {
+          "type": "aside",
+          "about": "Trains",
+          "title": "An airport train dressed by a fashion designer",
+          "text": "The Keisei Skyliner reaches 160 km/h, which makes it one of Japan's fastest trains outside the shinkansen, and runs from Ueno to Narita Airport Terminal 2-3 in 41 minutes. Its interior and aerodynamic exterior were designed by Kansai Yamamoto, the fashion designer. It is the only airport train you could reasonably call well dressed.",
+          "ja": "京成スカイライナー",
+          "romaji": "Keisei Sukairaina",
+          "source": {
+            "label": "Keisei Electric Railway: Skyliner",
+            "url": "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/ae_outline/index.html"
+          }
+        },
+        {
+          "type": "p",
+          "text": "At the airport there is one last ritual, newly invented: tax-free shopping now works as a refund. Even goodbye has a procedure, and the procedure works. On the day you leave, 23 December, Tokyo Tower turns 68."
+        },
+        {
+          "type": "aside",
+          "about": "Practical",
+          "title": "Tax-free, now as a refund",
+          "text": "For purchases from 1 November 2026, visitors pay the full tax-inclusive price in tax-free shops. Within 90 days of purchase, and before checking in their bags, they have the goods confirmed at a customs terminal in the departure lobby; only then is the consumption tax refunded. The minimum is still 5,000 yen before tax per store per day {fact:narita-tax-free-rules}, and every item on a receipt must be with you, or none of that receipt counts.",
+          "ja": "免税制度（リファンド方式）",
+          "romaji": "menzei seido (rifando hoshiki)",
+          "source": {
+            "label": "Japan Tourism Agency: what is the refund method?",
+            "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html"
+          }
+        },
+        {
+          "type": "p",
+          "text": "The night flight crosses the dark. Hours later the window turns from black to indigo, a wingtip light blinks, and below, in the first grey light, a range of snow-covered mountains rolls away to the horizon, the lights of small towns scattered in its valleys like embers. You do not know whose mountains they are, and it does not matter. After thirteen days, about 240,000 steps and four shinkansen, they look, to eyes recalibrated by Japan, very slightly imprecise."
+        },
+        {
+          "type": "photo",
+          "id": "P182",
+          "caption": "The long way west: about fifteen hours in the air, and almost all of them dark, because a plane flying west at night travels with the night instead of through it. Dawn only catches up at the very end, over snowy ranges and the first town lights.",
+          "alt": "View from an aircraft window at dawn showing a wingtip light against a dark sky and a range of snow-covered mountains above valleys dotted with town lights."
+        },
+        {
+          "type": "tip",
+          "title": "If you go",
+          "items": [
+            "Skytree's Christmas market ran daily from 5 November to 25 December in 2026.",
+            "Under the refund method, keep every item on a receipt with you at departure and allow time for the customs terminal before check-in."
+          ]
+        }
+      ],
+      "date": "22–23 December"
+    }
+  ],
+  "ui": {
+    "siteTitle": "The Precise Country · A winter journey through Japan",
+    "langLabel": "Language",
+    "langNames": {
+      "en": "English",
+      "ja": "日本語"
+    },
+    "backToApp": "Back to Yoi tabi o",
+    "contents": "Contents",
+    "chapter": "Chapter {n}",
+    "map": "Map",
+    "showMap": "Show map",
+    "hideMap": "Hide map",
+    "zoomOut": "Back to all of Japan",
+    "zoomIn": "Zoom in",
+    "route": "Route",
+    "shinkansen": "Shinkansen",
+    "onFoot": "On foot and by local train",
+    "fact": "Fact",
+    "facts": "Facts",
+    "aside": "Worth knowing",
+    "source": "Source",
+    "openSource": "Open the source in a new tab",
+    "close": "Close",
+    "photo": "Photo",
+    "photos": "Photos",
+    "viewFullPhoto": "View full photo",
+    "previous": "Previous",
+    "next": "Next",
+    "ifYouGo": "If you go",
+    "readingTime": "About 35 minutes to read",
+    "scrollHint": "Scroll to begin the journey",
+    "backToTop": "Back to the top",
+    "termHint": "Japanese term",
+    "photoCredit": "All photographs taken on the journey",
+    "end": "Want to arrive better prepared than our narrator, who lost two rounds to a washing machine? The rest of this site is a Japanese course built for exactly this trip: kana, the kanji you actually meet on signs, phrases for coffee, trains and toilets, and a pocket dictionary. The washing machine will still win, but only on points. [Start with lesson one](./)",
+    "endJa": "よい旅を · yoi tabi o, 'have a good trip', which is also this site's name"
+  }
+}

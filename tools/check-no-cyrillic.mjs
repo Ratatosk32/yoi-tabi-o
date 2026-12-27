@@ -4,6 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { dirname, join, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { cyrillicAllowed } from './cyrillic-allow.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BINARY = new Set(['.png', '.jpg', '.jpeg', '.gif', '.webp', '.ico', '.woff', '.woff2', '.ttf', '.otf', '.pdf', '.zip']);
@@ -13,7 +14,7 @@ const files = execFileSync('git', ['ls-files', '-z'], { cwd: ROOT, encoding: 'ut
 const hits = [];
 const perFile = new Map();
 for (const f of files) {
-  if (BINARY.has(extname(f).toLowerCase())) continue;
+  if (BINARY.has(extname(f).toLowerCase()) || cyrillicAllowed(f)) continue;
   let text;
   try { text = readFileSync(join(ROOT, f), 'utf8'); } catch { continue; }
   text.split('\n').forEach((line, i) => {

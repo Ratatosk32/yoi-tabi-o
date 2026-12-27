@@ -130,6 +130,10 @@ export function render(ctx, root, params) {
         h('input', { type: 'checkbox', checked: s.furigana, on: { change: (e) => { ctx.setSetting('furigana', e.target.checked); draw(); } } }),
         h('span', W.ruby)),
     ),
+    h('a.journey-link', { href: 'journey' },
+      h('span.seal', { lang: L.tag(), 'aria-hidden': 'true' }, '旅'),
+      h('span.journey-link-text', h('strong', 'The journey'), h('span', 'Thirteen winter days, in photos and maps')),
+      h('span.journey-link-go', { 'aria-hidden': 'true' }, '→')),
     input, bar, list,
   );
   draw();

@@ -1,0 +1,9 @@
+{
+  "why": "Global corrections per photo, applied by tools/build-journey-photos.py. level: degrees to rotate clockwise to make a tilted sea horizon or shoreline level; the frame is then cropped to the largest centred rectangle of the same aspect ratio, so no blank corners. Measured on the far shoreline against a level guide.",
+  "photos": {
+    "P076": { "level": 3.4 },
+    "P071": { "level": 2.4 },
+    "P107": { "level": 1.0 },
+    "P108": { "level": 1.2 }
+  }
+}

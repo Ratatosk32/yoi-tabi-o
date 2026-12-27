@@ -107,6 +107,19 @@ Open `https://yoi-tabi-o.noetx.com/diag.html` on each phone, run the tests, mark
 
 All colours, fonts, radii, spacing and shadows are CSS variables in `app/tokens.css`; component styles are in `app/components.css`. The design source and rationale live in `design/` ([design/DESIGN.md](design/DESIGN.md)). A theme can be changed by overriding these variables; the markup does not need to change.
 
+## Journey page (`/journey`)
+
+An illustrated long-read about the December 2026 trip: `app/journey.html` with everything else in `app/journey/`. It loads no build step and no libraries.
+
+- Data: `app/journey/data/` holds `places.json`, `facts.json` (merged with `facts-story.json`), and `story.en.json` / `story.ja.json` as defined in the journey brief. When a file is missing, the page falls back to `data/fixture/` and shows a placeholder banner. Optional fields are listed in the brief's `CONTRACT-NOTES.md`.
+- Photos: `python tools/build-journey-photos.py [--force] [P123 ...]` builds every photo the story references, plus the starter list `tools/content/journey-photos.json` while there is no story. For each photo it applies the EXIF orientation, converts to sRGB, makes a gentle global levels, contrast and saturation correction, strips all metadata, and writes two WebP sizes to `app/journey/photos/` together with `data/photo-index.json`. Photos that are not `usable` in the catalogue are refused.
+- Map: `node tools/build-journey-map.mjs` turns the downloaded MLIT N03 boundaries and OpenStreetMap rivers and parks into `data/map.json`; sources and licences are recorded in the brief's `MAP-DATA-REQUEST.md`. `data/route.json` is hand-made display geometry (approximate station positions for the brush-stroke legs, and the mountain glyphs).
+- Font: `design/tools/.venv/Scripts/python tools/build-journey-font.py` subsets the repo's Shippori Mincho source to the Japanese display strings of the journey (titles, map labels, terms). Re-run it after the story changes. Body text in Japanese uses the system Mincho.
+- Service worker: the page, its code and its data are network-first in their own `journey` cache, so they work offline after one visit. Photos bypass the service worker (browser HTTP cache only). Navigations to `/journey` never receive the app shell.
+- Photo fixes: `tools/content/journey-photo-fixes.json` lists per-photo horizon levelling (`level`: degrees clockwise). The pipeline rotates and then crops to the largest centred rectangle with the same aspect ratio.
+- Hidden language: `/journey?lang=ru` reads `app/journey/data/ru/`. It is not listed in the switch and never saved. That folder is the only place where Cyrillic is allowed (`tools/cyrillic-allow.mjs`).
+- Screenshots: `node --experimental-websocket tools/journey-shots.mjs [360 390 412 430 desktop]` writes light and dark captures and a report to `tools/out/journey/`.
+
 ## Known limitations
 
 - No Japanese speech recognition: for a dialogue use the "Conversation" mode in Google Translate.

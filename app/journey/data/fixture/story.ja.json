@@ -1,0 +1,599 @@
+{
+ "lang": "ja",
+ "placeholder": "FIXTURE ONLY: designer's layout text, never shown when app/journey/data/story.en.json exists.",
+ "title": "冬の十三日間",
+ "subtitle": "（仮）東京から京都、奈良、富士山、そして灯りの町・修善寺へ。",
+ "kicker": "日本・2026年12月",
+ "dates": "2026年12月11日〜23日",
+ "dek": "（仮）リード文がここに入ります。",
+ "chapters": [
+  {
+   "id": "tokyo-dawn",
+   "spot": "ueno",
+   "region": "tokyo",
+   "kicker": "東京",
+   "title": "蓮池の時差ぼけ",
+   "titleJa": "上野の夜明け",
+   "date": "",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P004",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "an empty Ueno shopping street before dawn"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。"
+    },
+    {
+     "type": "aside",
+     "about": "（仮）ちなみに",
+     "title": "（仮）余談の見出し",
+     "text": "（仮）前の段落に出てきたものの由来を短く説明する注記が入ります。",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "仮の出典",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。{fact:fx-ueno}"
+    },
+    {
+     "type": "photo",
+     "id": "P008",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "Bentendo hall behind dry winter lotus stalks"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。"
+    },
+    {
+     "type": "pull",
+     "text": "（仮）引用文がここに入ります。"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P001",
+      "P010",
+      "P020"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    },
+    {
+     "type": "tip",
+     "title": "旅のヒント",
+     "items": [
+      "（仮）ヒント一。",
+      "（仮）ヒント二。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "old-edo",
+   "spot": "imperial-palace",
+   "region": "tokyo",
+   "kicker": "東京",
+   "title": "お濠と橋と三本の電車",
+   "titleJa": "江戸の名残",
+   "date": "",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P003",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "the Imperial Palace moat and a watchtower"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。{fact:fx-palace}"
+    },
+    {
+     "type": "aside",
+     "about": "（仮）ちなみに",
+     "title": "（仮）余談の見出し",
+     "text": "（仮）前の段落に出てきたものの由来を短く説明する注記が入ります。",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "仮の出典",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "photo",
+     "id": "P014",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "Pond and pines in the East Gardens",
+     "spot": "imperial-palace"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。{fact:fx-ochanomizu}",
+     "spot": "ochanomizu"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P017",
+      "P018",
+      "P180"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。{fact:fx-crossing}",
+     "spot": "shinjuku"
+    },
+    {
+     "type": "photo",
+     "id": "P021",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "an Odakyu train behind a railroad crossing"
+    },
+    {
+     "type": "fact",
+     "id": "fx-crossing"
+    }
+   ]
+  },
+  {
+   "id": "kyoto-gates",
+   "spot": "fushimi-inari",
+   "region": "kyoto",
+   "kicker": "京都",
+   "title": "朝食前の千本鳥居",
+   "titleJa": "千本鳥居",
+   "date": "",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P025",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "the torii tunnel at Fushimi Inari"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。{fact:fx-inari}"
+    },
+    {
+     "type": "aside",
+     "about": "（仮）ちなみに",
+     "title": "（仮）余談の見出し",
+     "text": "（仮）前の段落に出てきたものの由来を短く説明する注記が入ります。",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "仮の出典",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P026",
+      "P024"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。",
+     "spot": "nishiki"
+    },
+    {
+     "type": "photo",
+     "id": "P032",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "Nishiki Market arcade"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P030",
+      "P031"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    },
+    {
+     "type": "photo",
+     "id": "P028",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "the gate of Bukko-ji"
+    }
+   ]
+  },
+  {
+   "id": "nara-deer",
+   "spot": "nara-park",
+   "region": "nara",
+   "kicker": "奈良",
+   "title": "お辞儀を返す鹿",
+   "titleJa": "奈良の鹿",
+   "date": "",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P034",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "a sika deer by a mossy wall"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。{fact:fx-deer}"
+    },
+    {
+     "type": "aside",
+     "about": "（仮）ちなみに",
+     "title": "（仮）余談の見出し",
+     "text": "（仮）前の段落に出てきたものの由来を短く説明する注記が入ります。",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "仮の出典",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P037",
+      "P039",
+      "P040",
+      "P041"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    },
+    {
+     "type": "photo",
+     "id": "P042",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "a deer in front of a temple hall"
+    },
+    {
+     "type": "photo",
+     "id": "P043",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "a wooden house reflected in a pond"
+    }
+   ]
+  },
+  {
+   "id": "arashiyama",
+   "spot": "arashiyama",
+   "region": "kyoto",
+   "kicker": "京都",
+   "title": "九時の竹林、十時の霧",
+   "titleJa": "嵐山",
+   "date": "",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P053",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "looking straight up into the bamboo canopy"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。{fact:fx-bamboo}"
+    },
+    {
+     "type": "aside",
+     "about": "（仮）ちなみに",
+     "title": "（仮）余談の見出し",
+     "text": "（仮）前の段落に出てきたものの由来を短く説明する注記が入ります。",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "仮の出典",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "photo",
+     "id": "P055",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "the bamboo path, a tall frame"
+    },
+    {
+     "type": "photo",
+     "id": "P057",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "fog over the river and moored boats"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P045",
+      "P059"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    }
+   ]
+  },
+  {
+   "id": "fuji",
+   "spot": "nihondaira",
+   "region": "shizuoka",
+   "kicker": "静岡",
+   "title": "止まらない山",
+   "titleJa": "紅富士",
+   "date": "",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P079",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "Fuji turns pink at dawn"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。{fact:fx-fuji}"
+    },
+    {
+     "type": "aside",
+     "about": "（仮）ちなみに",
+     "title": "（仮）余談の見出し",
+     "text": "（仮）前の段落に出てきたものの由来を短く説明する注記が入ります。",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "仮の出典",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P060",
+      "P061",
+      "P062",
+      "P080",
+      "P067",
+      "P087"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。",
+     "spot": "miho"
+    },
+    {
+     "type": "photo",
+     "id": "P092",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "a drive-thru sign with Fuji in the gap"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。{fact:fx-miho}",
+     "spot": "miho"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P094",
+      "P095",
+      "P076",
+      "P099"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P108",
+      "P109"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    },
+    {
+     "type": "photo",
+     "id": "P111",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "Suruga Bay mirror-calm"
+    }
+   ]
+  },
+  {
+   "id": "shuzenji",
+   "spot": "shuzenji",
+   "region": "izu",
+   "kicker": "伊豆",
+   "title": "桂川の灯り",
+   "titleJa": "修善寺",
+   "date": "",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P116",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "Shuzenji's river and bamboo lit at night"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。{fact:fx-shuzenji}"
+    },
+    {
+     "type": "aside",
+     "about": "（仮）ちなみに",
+     "title": "（仮）余談の見出し",
+     "text": "（仮）前の段落に出てきたものの由来を短く説明する注記が入ります。",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "仮の出典",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P120",
+      "P121",
+      "P147"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P122",
+      "P124",
+      "P128",
+      "P130"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    },
+    {
+     "type": "photo",
+     "id": "P135",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "a Korean diner in an onsen town"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P142",
+      "P137",
+      "P133"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    }
+   ]
+  },
+  {
+   "id": "neon-return",
+   "spot": "akihabara",
+   "region": "tokyo",
+   "kicker": "東京",
+   "title": "ネオンへ帰る",
+   "titleJa": "東京ふたたび",
+   "date": "",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P150",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "Ginza crossing in the rain"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。"
+    },
+    {
+     "type": "aside",
+     "about": "（仮）ちなみに",
+     "title": "（仮）余談の見出し",
+     "text": "（仮）前の段落に出てきたものの由来を短く説明する注記が入ります。",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "仮の出典",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。",
+     "spot": "tokyo-tower"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P151",
+      "P154"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。{fact:fx-ginkgo}",
+     "spot": "marunouchi"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P159",
+      "P160",
+      "P164"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。{fact:fx-skytree}",
+     "spot": "skytree"
+    },
+    {
+     "type": "photo",
+     "id": "P170",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "Skytree lit for Christmas"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。",
+     "spot": "asakusa"
+    },
+    {
+     "type": "gallery",
+     "ids": [
+      "P162",
+      "P175",
+      "P178"
+     ],
+     "caption": "（仮）写真のキャプション。"
+    }
+   ]
+  },
+  {
+   "id": "departure",
+   "spot": "narita",
+   "region": "japan",
+   "kicker": "帰路",
+   "title": "山々の夜明け",
+   "titleJa": "帰路",
+   "date": "",
+   "blocks": [
+    {
+     "type": "photo",
+     "id": "P149",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "utility pole spaghetti in Akihabara"
+    },
+    {
+     "type": "p",
+     "text": "（仮）本文の段落です。"
+    },
+    {
+     "type": "aside",
+     "about": "（仮）ちなみに",
+     "title": "（仮）余談の見出し",
+     "text": "（仮）前の段落に出てきたものの由来を短く説明する注記が入ります。",
+     "ja": "商店街",
+     "romaji": "shotengai",
+     "source": {
+      "label": "仮の出典",
+      "url": "https://example.com/"
+     }
+    },
+    {
+     "type": "photo",
+     "id": "P182",
+     "caption": "（仮）写真のキャプション。",
+     "alt": "snowy mountains at dawn from the plane window"
+    }
+   ]
+  }
+ ],
+ "ui": {}
+}

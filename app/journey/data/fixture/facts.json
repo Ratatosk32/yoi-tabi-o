@@ -1,0 +1,206 @@
+{
+ "fx-ueno": {
+  "spot": "ueno",
+  "title": {
+   "en": "Placeholder: Shinobazu Pond",
+   "ja": "（仮）不忍池"
+  },
+  "text": {
+   "en": "Placeholder fact card. The researcher's verified fact, with its source, replaces this text.",
+   "ja": "仮の豆知識です。出典付きの本物の情報に差し替わります。"
+  },
+  "ja": "不忍池",
+  "romaji": "Shinobazu-no-ike",
+  "source": {
+   "label": "Placeholder source",
+   "url": "https://example.com/"
+  }
+ },
+ "fx-palace": {
+  "spot": "imperial-palace",
+  "title": {
+   "en": "Placeholder: the palace moats",
+   "ja": "（仮）皇居"
+  },
+  "text": {
+   "en": "Placeholder fact card. The researcher's verified fact, with its source, replaces this text.",
+   "ja": "仮の豆知識です。出典付きの本物の情報に差し替わります。"
+  },
+  "ja": "皇居",
+  "romaji": "Kokyo",
+  "source": {
+   "label": "Placeholder source",
+   "url": "https://example.com/"
+  }
+ },
+ "fx-ochanomizu": {
+  "spot": "ochanomizu",
+  "title": {
+   "en": "Placeholder: trains over the Kanda River",
+   "ja": "（仮）御茶ノ水"
+  },
+  "text": {
+   "en": "Placeholder fact card. The researcher's verified fact, with its source, replaces this text.",
+   "ja": "仮の豆知識です。出典付きの本物の情報に差し替わります。"
+  },
+  "ja": "御茶ノ水",
+  "romaji": "Ochanomizu",
+  "source": {
+   "label": "Placeholder source",
+   "url": "https://example.com/"
+  }
+ },
+ "fx-crossing": {
+  "spot": "shinjuku",
+  "title": {
+   "en": "Placeholder: railroad crossings",
+   "ja": "（仮）踏切"
+  },
+  "text": {
+   "en": "Placeholder fact card. The researcher's verified fact, with its source, replaces this text.",
+   "ja": "仮の豆知識です。出典付きの本物の情報に差し替わります。"
+  },
+  "ja": "踏切",
+  "romaji": "fumikiri",
+  "source": {
+   "label": "Placeholder source",
+   "url": "https://example.com/"
+  }
+ },
+ "fx-inari": {
+  "spot": "fushimi-inari",
+  "title": {
+   "en": "Placeholder: the torii tunnel",
+   "ja": "（仮）千本鳥居"
+  },
+  "text": {
+   "en": "Placeholder fact card. The researcher's verified fact, with its source, replaces this text.",
+   "ja": "仮の豆知識です。出典付きの本物の情報に差し替わります。"
+  },
+  "ja": "千本鳥居",
+  "romaji": "Senbon Torii",
+  "source": {
+   "label": "Placeholder source",
+   "url": "https://example.com/"
+  }
+ },
+ "fx-deer": {
+  "spot": "nara-park",
+  "title": {
+   "en": "Placeholder: Nara's deer",
+   "ja": "（仮）鹿"
+  },
+  "text": {
+   "en": "Placeholder fact card. The researcher's verified fact, with its source, replaces this text.",
+   "ja": "仮の豆知識です。出典付きの本物の情報に差し替わります。"
+  },
+  "ja": "鹿",
+  "romaji": "shika",
+  "source": {
+   "label": "Placeholder source",
+   "url": "https://example.com/"
+  }
+ },
+ "fx-bamboo": {
+  "spot": "arashiyama",
+  "title": {
+   "en": "Placeholder: the bamboo grove",
+   "ja": "（仮）竹林"
+  },
+  "text": {
+   "en": "Placeholder fact card. The researcher's verified fact, with its source, replaces this text.",
+   "ja": "仮の豆知識です。出典付きの本物の情報に差し替わります。"
+  },
+  "ja": "竹林",
+  "romaji": "chikurin",
+  "source": {
+   "label": "Placeholder source",
+   "url": "https://example.com/"
+  }
+ },
+ "fx-fuji": {
+  "spot": "nihondaira",
+  "title": {
+   "en": "Placeholder: red Fuji at dawn",
+   "ja": "（仮）紅富士"
+  },
+  "text": {
+   "en": "Placeholder fact card. The researcher's verified fact, with its source, replaces this text.",
+   "ja": "仮の豆知識です。出典付きの本物の情報に差し替わります。"
+  },
+  "ja": "紅富士",
+  "romaji": "akafuji",
+  "source": {
+   "label": "Placeholder source",
+   "url": "https://example.com/"
+  }
+ },
+ "fx-miho": {
+  "spot": "miho",
+  "title": {
+   "en": "Placeholder: the pine beach",
+   "ja": "（仮）三保松原"
+  },
+  "text": {
+   "en": "Placeholder fact card. The researcher's verified fact, with its source, replaces this text.",
+   "ja": "仮の豆知識です。出典付きの本物の情報に差し替わります。"
+  },
+  "ja": "三保松原",
+  "romaji": "Miho no Matsubara",
+  "source": {
+   "label": "Placeholder source",
+   "url": "https://example.com/"
+  }
+ },
+ "fx-shuzenji": {
+  "spot": "shuzenji",
+  "title": {
+   "en": "Placeholder: the onsen town",
+   "ja": "（仮）修善寺温泉"
+  },
+  "text": {
+   "en": "Placeholder fact card. The researcher's verified fact, with its source, replaces this text.",
+   "ja": "仮の豆知識です。出典付きの本物の情報に差し替わります。"
+  },
+  "ja": "修善寺温泉",
+  "romaji": "Shuzenji Onsen",
+  "source": {
+   "label": "Placeholder source",
+   "url": "https://example.com/"
+  }
+ },
+ "fx-skytree": {
+  "spot": "skytree",
+  "title": {
+   "en": "Placeholder: Skytree's height",
+   "ja": "（仮）東京スカイツリー"
+  },
+  "text": {
+   "en": "Placeholder fact card. The researcher's verified fact, with its source, replaces this text.",
+   "ja": "仮の豆知識です。出典付きの本物の情報に差し替わります。"
+  },
+  "ja": "東京スカイツリー",
+  "romaji": "Tokyo Sukaitsuri",
+  "source": {
+   "label": "Placeholder source",
+   "url": "https://example.com/"
+  }
+ },
+ "fx-ginkgo": {
+  "spot": "marunouchi",
+  "title": {
+   "en": "Placeholder: Tokyo's ginkgo",
+   "ja": "（仮）銀杏"
+  },
+  "text": {
+   "en": "Placeholder fact card. The researcher's verified fact, with its source, replaces this text.",
+   "ja": "仮の豆知識です。出典付きの本物の情報に差し替わります。"
+  },
+  "ja": "銀杏",
+  "romaji": "icho",
+  "source": {
+   "label": "Placeholder source",
+   "url": "https://example.com/"
+  }
+ }
+}

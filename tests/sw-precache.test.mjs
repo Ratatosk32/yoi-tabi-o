@@ -17,6 +17,7 @@ const NOT_YET_WIRED = []; // curriculum.json is wired in and precached since SW 
 // filled on the first load after the first paint, so a shell update never re-downloads it.
 const DICT_DATA = ['data/dict-core.json', 'data/dict-rest.json'];
 const isLazyZhData = (p) => /^data\/zh\/[a-z-]+\.json$/.test(p);
+const isJourney = (p) => p === 'journey.html' || p.startsWith('journey/');
 
 function walk(dir) {
   return readdirSync(dir).flatMap((f) => {
@@ -32,7 +33,7 @@ test('SW: every PRECACHE file exists', () => {
 
 test('SW: every app resource is in PRECACHE (nothing missing offline)', () => {
   const need = walk(APP).filter((p) => /\.(html|js|css|json|woff2|png|svg|webmanifest)$/.test(p) && p !== 'sw.js');
-  const missing = need.filter((p) => !precacheFiles.includes(p) && !NOT_YET_WIRED.includes(p) && !DICT_DATA.includes(p) && !isLazyZhData(p));
+  const missing = need.filter((p) => !precacheFiles.includes(p) && !NOT_YET_WIRED.includes(p) && !DICT_DATA.includes(p) && !isLazyZhData(p) && !isJourney(p));
   assert.deepEqual(missing, []);
 });
 
@@ -83,4 +84,20 @@ test('SW: Chinese course data is lazy: never precached, own versioned cache, han
   assert.ok(branch.indexOf('caches.open(ZH_CACHE)') < branch.indexOf('cache.match(req'), 'cache lookup first');
   const appCode = ['app.js', 'modules/lang.js'].map((f) => readFileSync(join(APP, f), 'utf8')).join(' ');
   assert.ok(appCode.includes("'cacheZh'") && sw.includes("event.data === 'cacheZh'"), 'the page asks the SW to keep the zh files after the first switch');
+});
+
+test('SW: the journey page is network-first in its own cache, its photos are never cached by the SW, the shell is never served for it', () => {
+  assert.ok(!precache.some(isJourney), 'journey files are not in the shell precache');
+  const page = new RegExp(sw.split('const JOURNEY_PAGE = /')[1].split('/;')[0]);
+  const files = new RegExp(sw.split('const JOURNEY_FILES = /')[1].split('/;')[0]);
+  const photos = new RegExp(sw.split('const JOURNEY_PHOTOS = /')[1].split('/;')[0]);
+  assert.ok(page.test('/journey') && page.test('/journey.html') && !page.test('/journeys'));
+  assert.ok(files.test('/journey/data/story.en.json') && files.test('/journey/js/main.js') && !files.test('/data/phrases.json'));
+  assert.ok(photos.test('/journey/photos/P008-l.webp') && !photos.test('/journey/js/main.js'));
+  const fetchHandler = sw.slice(sw.indexOf("self.addEventListener('fetch'"));
+  const photoBranch = fetchHandler.indexOf('if (JOURNEY_PHOTOS.test(url.pathname)) return;');
+  assert.ok(photoBranch > 0, 'photo requests bypass the SW');
+  assert.ok(photoBranch < fetchHandler.indexOf("if (req.mode === 'navigate')"), 'the journey branches run before the shell navigation branch');
+  assert.ok(fetchHandler.indexOf('JOURNEY_PAGE.test(url.pathname)') < fetchHandler.indexOf("url.pathname.includes('/data/')"), 'journey data never lands in the shell cache');
+  assert.ok(existsSync(join(APP, 'journey.html')), 'journey.html exists');
 });

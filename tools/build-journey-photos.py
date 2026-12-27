@@ -1,0 +1,182 @@
+import io
+import json
+import math
+import re
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageCms, ImageEnhance, ImageOps
+
+ROOT = Path(__file__).resolve().parents[1]
+APP = ROOT / "app"
+DATA = APP / "journey" / "data"
+OUT = APP / "journey" / "photos"
+INDEX = DATA / "photo-index.json"
+STARTER = ROOT / "tools" / "content" / "journey-photos.json"
+CATALOGUE = Path("D:/japan-journey/brief/photos.json")
+FIXES = ROOT / "tools" / "content" / "journey-photo-fixes.json"
+
+DEFAULT_COVER = "P080"
+DEFAULT_COVER_TALL = "P079"
+LARGE_EDGE = 1500
+SMALL_EDGE = 640
+WIDE_RATIO = 2.4
+WIDE_LARGE_SHORT = 1000
+WIDE_SMALL_SHORT = 420
+LARGE_QUALITY = 66
+SMALL_QUALITY = 70
+SRGB = ImageCms.createProfile("sRGB")
+
+
+def story_ids():
+    ids = []
+    for path in sorted(DATA.glob("story.*.json")):
+        story = json.loads(path.read_text(encoding="utf-8"))
+        for chapter in story.get("chapters", []):
+            if chapter.get("cover"):
+                ids.append(chapter["cover"])
+            for block in chapter.get("blocks", []):
+                if block.get("type") == "photo":
+                    ids.append(block["id"])
+                if block.get("type") == "gallery":
+                    ids.extend(block.get("ids", []))
+        ids.append(story.get("cover") or DEFAULT_COVER)
+        ids.append(story.get("coverTall") or DEFAULT_COVER_TALL)
+    covers = DATA / "covers.json"
+    if ids and covers.exists():
+        ids += [c["id"] for c in json.loads(covers.read_text(encoding="utf-8")).get("chapters", {}).values()]
+    return ids
+
+
+def wanted_ids(extra):
+    from_story = story_ids()
+    base = from_story if from_story else json.loads(STARTER.read_text(encoding="utf-8"))["ids"]
+    seen = []
+    for pid in base + extra:
+        if pid not in seen:
+            seen.append(pid)
+    return seen, bool(from_story)
+
+
+def to_srgb(image):
+    icc = image.info.get("icc_profile")
+    if not icc:
+        return image.convert("RGB")
+    try:
+        source = ImageCms.ImageCmsProfile(io.BytesIO(icc))
+        return ImageCms.profileToProfile(image.convert("RGB"), source, SRGB, outputMode="RGB")
+    except (ImageCms.PyCMSError, OSError):
+        return image.convert("RGB")
+
+
+def percentile(histogram, fraction):
+    total = sum(histogram)
+    target = total * fraction
+    running = 0
+    for level, count in enumerate(histogram):
+        running += count
+        if running >= target:
+            return level
+    return 255
+
+
+def gentle_levels(image):
+    luminance = image.convert("L").histogram()
+    low = percentile(luminance, 0.004)
+    high = percentile(luminance, 0.996)
+    low = min(low, 18)
+    high = max(high, 236)
+    gain = min(255 / max(high - low, 1), 1.12)
+    table = [max(0, min(255, round((v - low) * gain))) for v in range(256)]
+    stretched = image.point(table * 3)
+    return Image.blend(image, stretched, 0.6)
+
+
+def level(image, degrees):
+    if not degrees:
+        return image
+    w, h = image.size
+    t = math.radians(abs(degrees))
+    scale = 1 / (math.cos(t) + max(w, h) / min(w, h) * math.sin(t))
+    turned = image.rotate(-degrees, resample=Image.Resampling.BICUBIC, expand=False)
+    cw, ch = round(w * scale), round(h * scale)
+    left, top = (w - cw) // 2, (h - ch) // 2
+    return turned.crop((left, top, left + cw, top + ch))
+
+
+def correct(image):
+    image = gentle_levels(image)
+    image = ImageEnhance.Contrast(image).enhance(1.03)
+    return ImageEnhance.Color(image).enhance(1.05)
+
+
+def target_size(w, h, long_edge, wide_short):
+    ratio = max(w, h) / min(w, h)
+    if ratio >= WIDE_RATIO:
+        short = min(wide_short, min(w, h))
+        scale = short / min(w, h)
+    else:
+        scale = min(1.0, long_edge / max(w, h))
+    return max(1, round(w * scale)), max(1, round(h * scale))
+
+
+def save_webp(image, size, path, quality):
+    resized = image.resize(size, Image.Resampling.LANCZOS)
+    resized.save(path, "WEBP", quality=quality, method=6)
+    return path.stat().st_size
+
+
+def build(entry, fix):
+    source = Path(entry["file"])
+    with Image.open(source) as raw:
+        upright = ImageOps.exif_transpose(raw)
+        upright.info["icc_profile"] = raw.info.get("icc_profile")
+        image = correct(level(to_srgb(upright), fix.get("level", 0)))
+    w, h = image.size
+    large = target_size(w, h, LARGE_EDGE, WIDE_LARGE_SHORT)
+    small = target_size(w, h, SMALL_EDGE, WIDE_SMALL_SHORT)
+    pid = entry["id"]
+    bytes_large = save_webp(image, large, OUT / f"{pid}-l.webp", LARGE_QUALITY)
+    bytes_small = save_webp(image, small, OUT / f"{pid}-s.webp", SMALL_QUALITY)
+    done = {"w": large[0], "h": large[1], "sw": small[0], "sh": small[1], "bytes": bytes_large + bytes_small}
+    if fix:
+        done["fix"] = fix
+    return done
+
+
+def main():
+    extra = [a for a in sys.argv[1:] if re.fullmatch(r"P\d{3}", a)]
+    force = "--force" in sys.argv
+    catalogue = {p["id"]: p for p in json.loads(CATALOGUE.read_text(encoding="utf-8"))}
+    ids, from_story = wanted_ids(extra)
+    refused = [pid for pid in ids if catalogue.get(pid, {}).get("status") != "usable"]
+    if refused:
+        print("refused (not usable or unknown): " + ", ".join(refused))
+        ids = [pid for pid in ids if pid not in refused]
+    OUT.mkdir(parents=True, exist_ok=True)
+    DATA.mkdir(parents=True, exist_ok=True)
+    previous = json.loads(INDEX.read_text(encoding="utf-8")).get("photos", {}) if INDEX.exists() else {}
+    fixes = json.loads(FIXES.read_text(encoding="utf-8")).get("photos", {}) if FIXES.exists() else {}
+    photos = {}
+    for pid in ids:
+        done = previous.get(pid)
+        if done and not force and done.get("fix") == (fixes.get(pid) or None) and (OUT / f"{pid}-l.webp").exists() and (OUT / f"{pid}-s.webp").exists():
+            photos[pid] = done
+            continue
+        photos[pid] = build(catalogue[pid], fixes.get(pid) or {})
+        print(pid, photos[pid]["w"], "x", photos[pid]["h"], round(photos[pid]["bytes"] / 1024), "KB")
+    keep = {f"{pid}-{size}.webp" for pid in photos for size in ("l", "s")}
+    for stale in OUT.glob("*.webp"):
+        if stale.name not in keep:
+            stale.unlink()
+    total = sum(p["bytes"] for p in photos.values())
+    INDEX.write_text(json.dumps({
+        "selection": "story" if from_story else "starter",
+        "totalBytes": total,
+        "photos": photos,
+    }, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"{len(photos)} photos, {total / 1048576:.1f} MB, selection from {'story' if from_story else 'starter list'}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1235,3 +1235,18 @@ header.top:has(label.toggle) .lang-opt { min-width: 30px; padding: 0 6px; font-s
 .kcell .kex { margin-top: var(--sp-1); font-size: var(--fs-small); color: var(--ink-3); line-height: 1.35; }
 .kcell .kex [lang="zh-CN"] { color: var(--ink-2); }
 .price-forms { margin-top: var(--sp-2); }
+.journey-link {
+  display: flex; align-items: center; gap: var(--sp-3);
+  min-height: var(--tap-lg);
+  margin: 0 0 var(--sp-3);
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--line); border-radius: var(--r-sheet);
+  background: var(--surface); color: var(--ink);
+  text-decoration: none;
+}
+.journey-link .seal { flex: none; font-size: 1rem; }
+.journey-link-text { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3; }
+.journey-link-text strong { font: 600 var(--fs-body)/1.3 var(--font-read); }
+.journey-link-text span { font-size: var(--fs-small); color: var(--ink-3); }
+.journey-link-go { flex: none; color: var(--shu-text); font-size: 1.2rem; }
+.journey-link:active { background: var(--fill); }

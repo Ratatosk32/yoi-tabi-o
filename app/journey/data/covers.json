@@ -1,0 +1,81 @@
+{
+  "about": "Designer-owned chapter openers. A chapter's own `cover` in story.*.json wins. When the id is also a photo block of that chapter, the block moves up and becomes the opener (its caption and alt are kept). Otherwise caption/alt come from here, per language.",
+  "chapters": {
+    "tokyo-dawn": {
+      "id": "P004",
+      "focus": "50% 42%"
+    },
+    "old-edo": {
+      "id": "P003",
+      "focus": "50% 55%"
+    },
+    "rails": {
+      "id": "P180",
+      "focus": "50% 55%"
+    },
+    "kyoto-gates": {
+      "id": "P025",
+      "focus": "50% 45%"
+    },
+    "nara-deer": {
+      "id": "P037",
+      "focus": "50% 22%"
+    },
+    "arashiyama": {
+      "id": "P057",
+      "focus": "50% 50%"
+    },
+    "nihondaira": {
+      "id": "P062",
+      "focus": "50% 45%",
+      "caption": {
+        "en": "Dawn from the Nihondaira plateau: Fuji, Suruga Bay and the lights of Shimizu going out one by one.",
+        "ja": "日本平の夜明け。富士山と駿河湾、そしてひとつ、またひとつと消えていく清水の街の灯り。"
+      },
+      "alt": {
+        "en": "Mount Fuji above Suruga Bay at dawn, an orange band on the horizon and city lights below",
+        "ja": "夜明けの駿河湾の上にそびえる富士山。地平線は橙色に染まり、眼下には街の灯り。"
+      }
+    },
+    "miho": {
+      "id": "P076",
+      "focus": "50% 50%",
+      "caption": {
+        "en": "The long curve of the Miho shore, turquoise water, and Fuji keeping an eye on all of it.",
+        "ja": "弧を描く三保の長い浜と、ターコイズ色の海。そのすべてを富士山が見張っている。"
+      },
+      "alt": {
+        "en": "Turquoise sea and a curving pebble shore with Mount Fuji on the horizon",
+        "ja": "ターコイズ色の海と弧を描く小石の浜。水平線に富士山。"
+      }
+    },
+    "shuzenji": {
+      "id": "P114",
+      "focus": "50% 50%",
+      "caption": {
+        "en": "Shuzenji after dark: the Katsura River, lit bamboo and a red bridge.",
+        "ja": "夜の修善寺。桂川、ライトアップされた竹、そして赤い橋。"
+      },
+      "alt": {
+        "en": "A river at night with illuminated bamboo groves and a red bridge in an onsen town",
+        "ja": "夜の温泉町を流れる川。ライトアップされた竹林と赤い橋。"
+      }
+    },
+    "tokyo-again": {
+      "id": "P150",
+      "focus": "50% 50%"
+    },
+    "sumida-night": {
+      "id": "P174",
+      "focus": "50% 50%",
+      "caption": {
+        "en": "The Sumida at night: Skytree in green and red, the beer-glass tower and the golden flame.",
+        "ja": "夜の隅田川。緑と赤のスカイツリー、ビールジョッキのビル、そして金色の炎。"
+      },
+      "alt": {
+        "en": "Night view across the Sumida River of Skytree in green and red, a blue-lit tower and a golden flame-shaped sculpture, a red bridge railing in the foreground.",
+        "ja": "隅田川越しの夜景。緑と赤のスカイツリー、青くライトアップされたビル、金色の炎形のオブジェ。手前に赤い橋の欄干。"
+      }
+    }
+  }
+}

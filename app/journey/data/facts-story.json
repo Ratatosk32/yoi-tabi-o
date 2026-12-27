@@ -1,0 +1,1022 @@
+{
+  "s-ameyoko": {
+    "spot": "ameyoko",
+    "title": {
+      "en": "A street named after candy",
+      "ja": "飴の名がついた通り"
+    },
+    "text": {
+      "en": "Ameyoko began as a post-war black market by Ueno Station. A few stalls selling hard candy grew into hundreds of candy shops, hence Ameya Yokocho, 'Candy Store Alley'. Shops selling American goods near Okachimachi earned a rival name, America Yokocho. The two alleys merged; a merchants' association followed in 1949.",
+      "ja": "アメ横は、上野駅のそばにできた戦後の闇市から始まった。飴を売る数軒の露店がやがて数百軒の飴屋に増え、「飴屋横丁」の名が生まれた。御徒町近くでアメリカの品を売る店々には「アメリカ横丁」という対抗馬の呼び名がつく。ふたつの横丁はひとつになり、1949年には商店街の組合ができた。"
+    },
+    "ja": "アメ横（飴屋横丁）",
+    "romaji": "Ameyoko (Ameya Yokocho)",
+    "source": {
+      "label": "Japan Tourism Agency multilingual database: Ameyoko history",
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R1-00098.html"
+    }
+  },
+  "s-bentendo": {
+    "spot": "shinobazu",
+    "title": {
+      "en": "A copy of a lake, with a goddess",
+      "ja": "湖の写しと女神"
+    },
+    "text": {
+      "en": "Tenkai, the priest who founded Kan'ei-ji, built an islet in Shinobazu Pond modelled on Chikubu Island in Lake Biwa and put the Bentendo hall on it. Its main image is an eight-armed Benzaiten that came from Hogonji Temple on Chikubu Island itself.",
+      "ja": "寛永寺を開いた天海僧正は、琵琶湖の竹生島になぞらえて不忍池に小島を築き、そこに弁天堂を建てた。本尊の八臂弁財天は、その竹生島の宝厳寺から迎えられたものだ。"
+    },
+    "ja": "不忍池弁天堂",
+    "romaji": "Shinobazu-no-ike Bentendo",
+    "source": {
+      "label": "LIVE JAPAN: Shinobazunoike Bentendo",
+      "url": "https://livejapan.com/en/in-tokyo/in-pref-tokyo/in-ueno/spot-lj0001940"
+    }
+  },
+  "s-ueno-park": {
+    "spot": "ueno",
+    "title": {
+      "en": "Japan's first park",
+      "ja": "日本初の公園"
+    },
+    "text": {
+      "en": "In January 1873 the Meiji government's Grand Council of State issued a notice on creating public parks, and in March the burnt-out grounds of Kan'ei-ji temple on Ueno Hill were designated park land. The local tourism association calls Ueno the first park in Japan.",
+      "ja": "1873年1月、明治政府の太政官が公園の設置についての布達を出し、同じ年の3月、上野の山で焼け野原になっていた寛永寺の境内が公園地に指定された。地元の観光連盟は、上野を日本で最初の公園と呼んでいる。"
+    },
+    "ja": "上野恩賜公園",
+    "romaji": "Ueno Onshi Koen",
+    "source": {
+      "label": "Ueno Tourism Federation: history of Ueno",
+      "url": "https://www.ueno.or.jp/en/rekishi1"
+    }
+  },
+  "s-kei-car": {
+    "spot": "ueno",
+    "title": {
+      "en": "The yellow-plate car",
+      "ja": "黄色いナンバーの車"
+    },
+    "text": {
+      "en": "A kei car must be under 3.4 m long, 1.48 m wide and 2 m tall, with an engine under 660 cc; the limits date from October 1998. Private kei cars wear yellow number plates, commercial ones black. In 2013 they took a record 40% of Japan's new-car sales.",
+      "ja": "軽自動車は長さ3.4m以下、幅1.48m以下、高さ2m未満、排気量660cc未満と決められている。この規格は1998年10月からのもの。自家用は黄色、事業用は黒のナンバープレートをつける。2013年には、新車販売の4割という過去最高のシェアを記録した。"
+    },
+    "ja": "軽自動車",
+    "romaji": "kei jidosha",
+    "source": {
+      "label": "Wikipedia: Kei car",
+      "url": "https://en.wikipedia.org/wiki/Kei_car"
+    }
+  },
+  "s-power-lines": {
+    "spot": "asakusabashi",
+    "title": {
+      "en": "Why Tokyo looks wired",
+      "ja": "東京が電線だらけに見える理由"
+    },
+    "text": {
+      "en": "By road length, only 9% of Tokyo's 23 wards had their overhead lines buried at the end of fiscal 2024, and 1% of Japan as a whole. London and Paris are listed at 100% (on a cable-length basis). A 2016 law and a new 2026 plan aim to speed undergrounding up.",
+      "ja": "道路延長で見ると、2024年度末に東京23区で電線が地中化されていたのはわずか9%、日本全体では1%。ロンドンとパリは（ケーブル延長ベースで）100%とされている。2016年の法律と2026年の新たな計画は、地中化を加速させることを目指している。"
+    },
+    "ja": "無電柱化",
+    "romaji": "mudenchuka",
+    "source": {
+      "label": "Ministry of Land, Infrastructure, Transport and Tourism: road statistics, undergrounding (PDF, Japanese)",
+      "url": "https://www.mlit.go.jp/road/toukei_chousa/road_db/pdf/2026/14-1-9.pdf"
+    }
+  },
+  "s-konbini": {
+    "spot": "skytree",
+    "title": {
+      "en": "Twenty million visits a day",
+      "ja": "1日2,000万人"
+    },
+    "text": {
+      "en": "Seven-Eleven Japan was founded in 1973 and says its stores in Japan welcome approximately 20 million customers every day.",
+      "ja": "セブン-イレブン・ジャパンの創業は1973年。同社によれば、国内の店舗には毎日約2,000万人の客が訪れる。"
+    },
+    "ja": "コンビニ",
+    "romaji": "konbini",
+    "source": {
+      "label": "Seven-Eleven Japan: company information",
+      "url": "https://www.sej.co.jp/company/en/"
+    }
+  },
+  "s-edo-castle": {
+    "spot": "imperial-palace",
+    "title": {
+      "en": "A shogun's castle, renamed",
+      "ja": "名を変えた将軍の城"
+    },
+    "text": {
+      "en": "The Imperial Palace stands on the former Edo Castle, seat of the Tokugawa shogunate. It became the emperor's residence in 1868, was officially called Kyujo, 'the palace castle', from 1888 to 1948, and has been called Kokyo ever since.",
+      "ja": "皇居は、徳川幕府の本拠だった江戸城の跡にある。1868年に天皇の住まいとなり、1888年から1948年までは正式に「宮城（きゅうじょう）」と呼ばれ、以後は「皇居」と呼ばれている。"
+    },
+    "ja": "皇居・江戸城",
+    "romaji": "Kokyo / Edo-jo",
+    "source": {
+      "label": "Imperial Household Agency: the Imperial Palace",
+      "url": "https://www.kunaicho.go.jp/e-about/shisetsu/kokyo.html"
+    }
+  },
+  "s-east-gardens": {
+    "spot": "imperial-palace",
+    "title": {
+      "en": "The castle's heart, open to all",
+      "ja": "誰にでも開かれた城の中枢"
+    },
+    "text": {
+      "en": "The East Gardens cover 210,000 square metres of the old castle's inner compounds and have been open to the public since 1 October 1968. The base of the vanished main keep still stands, the Ninomaru pond sits where Kobori Enshu's garden had it, and nearby grow trees from all 47 prefectures.",
+      "ja": "東御苑は旧江戸城の本丸・二の丸・三の丸の一部にあたる21万平方メートルを占め、1968年10月1日から一般に公開されている。失われた天守の土台は今も残り、二の丸の池は小堀遠州の庭があった場所にあり、近くには47都道府県すべての木が育っている。"
+    },
+    "ja": "皇居東御苑",
+    "romaji": "Kokyo Higashi Gyoen",
+    "source": {
+      "label": "Kikuyo Kai: East Garden of the Imperial Palace",
+      "url": "https://kikuyou.or.jp/higashigyoen/en.html"
+    }
+  },
+  "s-nihonbashi": {
+    "spot": "nihonbashi",
+    "title": {
+      "en": "Where every road begins",
+      "ja": "すべての道が始まる場所"
+    },
+    "text": {
+      "en": "Nihonbashi bridge was built in 1603 and became the hub of the Gokaido, the five great roads of the Edo period, including the Tokaido and the Nakasendo. The Japan National Road Origin Marker set into its centre still marks the start of the country's road network.",
+      "ja": "日本橋は1603年に架けられ、東海道や中山道を含む江戸時代の五街道の起点になった。橋の中央に埋め込まれた日本国道路元標は、今も国の道路網の起点を示している。"
+    },
+    "ja": "日本橋",
+    "romaji": "Nihonbashi",
+    "source": {
+      "label": "GO TOKYO: Edo walk around Nihonbashi",
+      "url": "https://www.gotokyo.org/en/story/walks-and-tours/edo_nihonbashi/index.html"
+    }
+  },
+  "s-ochanomizu": {
+    "spot": "ochanomizu",
+    "title": {
+      "en": "Water for the shogun's tea",
+      "ja": "将軍の茶のための水"
+    },
+    "text": {
+      "en": "Ochanomizu means 'water for tea'. In the Edo period the well of Korin-ji temple here gave water of such quality that it was presented to the shogun's household. The Kanda River below served as the castle's outer moat.",
+      "ja": "御茶ノ水とは「お茶の水」のこと。江戸時代、この地の高林寺の井戸から良質の水が湧き、将軍家に献上された。眼下の神田川は、江戸城の外堀の役目を果たしていた。"
+    },
+    "ja": "御茶ノ水",
+    "romaji": "Ochanomizu",
+    "source": {
+      "label": "National Diet Library: Japanese landmarks, Ochanomizu",
+      "url": "https://www.ndl.go.jp/en/landmarks/sights/ochanomizu"
+    }
+  },
+  "s-hijiribashi": {
+    "spot": "ochanomizu",
+    "title": {
+      "en": "The bridge between two saints",
+      "ja": "ふたつの聖堂を結ぶ橋"
+    },
+    "text": {
+      "en": "Hijiri-bashi, 'the bridge of saints', is a modern arch over the Kanda River. It joins the Confucian shrine at Yushima on the north bank to the Byzantine-style Holy Resurrection Cathedral on the south, an Important Cultural Property: two sanctuaries, hence the name.",
+      "ja": "聖橋は神田川にかかる近代的なアーチ橋だ。北岸の湯島聖堂と、南岸のビザンチン様式の東京復活大聖堂（ニコライ堂、国の重要文化財）を結んでいる。ふたつの聖堂を結ぶから「聖橋」なのだ。"
+    },
+    "ja": "聖橋",
+    "romaji": "Hijiri-bashi",
+    "source": {
+      "label": "GO TOKYO: Hijiri-bashi Bridge",
+      "url": "https://www.gotokyo.org/en/spot/503/index.html"
+    }
+  },
+  "s-shinjuku-station": {
+    "spot": "shinjuku",
+    "title": {
+      "en": "The world's busiest station",
+      "ja": "世界一忙しい駅"
+    },
+    "text": {
+      "en": "Guinness World Records lists Shinjuku Station as the busiest railway station on Earth, with an average daily throughput of 2,704,703 passengers in 2022. Its closest competitor, Paris Gare du Nord, handles around 600,000 a day.",
+      "ja": "ギネス世界記録は新宿駅を地球上でもっとも乗降客の多い駅と認定している。2022年の1日平均は270万4,703人。いちばん近いライバルのパリ北駅は、1日約60万人だ。"
+    },
+    "ja": "新宿駅",
+    "romaji": "Shinjuku-eki",
+    "source": {
+      "label": "Guinness World Records: busiest railway station",
+      "url": "https://www.guinnessworldrecords.com/world-records/busiest-station"
+    }
+  },
+  "s-docomo": {
+    "spot": "yoyogi-crossing",
+    "title": {
+      "en": "Tokyo's clock tower in disguise",
+      "ja": "時計塔に化けたビル"
+    },
+    "text": {
+      "en": "The NTT Docomo Yoyogi Building, finished in 2000, is 240 m to the roof and 272 m to the tip of its spire. A clock 15 m across was switched on in November 2002 for the company's tenth anniversary.",
+      "ja": "2000年に完成したNTTドコモ代々木ビルは、屋上まで240m、尖塔の先端まで272m。直径15mの時計は、同社の創立10周年を記念して2002年11月に動き始めた。"
+    },
+    "ja": "NTTドコモ代々木ビル",
+    "romaji": "NTT Dokomo Yoyogi Biru",
+    "source": {
+      "label": "Wikipedia: NTT Docomo Yoyogi Building",
+      "url": "https://en.wikipedia.org/wiki/NTT_Docomo_Yoyogi_Building"
+    }
+  },
+  "s-fumikiri": {
+    "spot": "yoyogi-crossing",
+    "title": {
+      "en": "Thirty-two thousand crossings",
+      "ja": "3万2,000の踏切"
+    },
+    "text": {
+      "en": "Japan has about 32,000 level crossings, down from 71,070 in 1960. Accidents at them fell from 5,482 a year in 1960 to a provisional 184 in fiscal 2025, the result of decades of barriers, lights, obstacle detectors and closures.",
+      "ja": "日本の踏切は約3万2,000か所で、1960年の7万1,070か所から減った。踏切事故は1960年の年間5,482件から、2025年度には速報値で184件まで減少した。遮断機、警報灯、障害物検知装置、そして廃止を何十年も積み重ねてきた結果だ。"
+    },
+    "ja": "踏切",
+    "romaji": "fumikiri",
+    "source": {
+      "label": "MLIT road statistics: level-crossing data (PDF, Japanese)",
+      "url": "https://www.mlit.go.jp/road/toukei_chousa/road_db/pdf/2026/14-1-11.pdf"
+    }
+  },
+  "s-akazu": {
+    "spot": "yoyogi-crossing",
+    "title": {
+      "en": "The crossing that never opens",
+      "ja": "開かずの踏切"
+    },
+    "text": {
+      "en": "Japan has an official term, akazu no fumikiri, 'the crossing that does not open': a crossing whose barriers stay down 40 minutes or more per hour at peak times. The transport ministry counted more than 500 of them at the end of fiscal 2021.",
+      "ja": "日本には「開かずの踏切」という公式の用語がある。ピーク時に1時間のうち40分以上遮断機が下りたままになる踏切のことだ。国土交通省の数えでは、2021年度末で500か所を超えていた。"
+    },
+    "ja": "開かずの踏切",
+    "romaji": "akazu no fumikiri",
+    "source": {
+      "label": "MLIT: level-crossing policy (Japanese)",
+      "url": "https://www.mlit.go.jp/road/sisaku/fumikiri/fu_02.html"
+    }
+  },
+  "s-hachiko": {
+    "spot": "shibuya",
+    "title": {
+      "en": "The dog who waited",
+      "ja": "待ち続けた犬"
+    },
+    "text": {
+      "en": "Hachiko, an Akita, met his owner, a Tokyo University professor, at Shibuya Station every afternoon. The professor died suddenly in 1925; the dog kept coming to the station for nearly ten years. His bronze statue outside the station is a popular meeting spot.",
+      "ja": "秋田犬のハチ公は、毎日午後、渋谷駅で飼い主の東京帝国大学の教授を出迎えていた。1925年、教授は急死する。それでも犬は10年近く駅に通い続けた。駅前の銅像は、人気の待ち合わせ場所になっている。"
+    },
+    "ja": "忠犬ハチ公",
+    "romaji": "Chuken Hachiko",
+    "source": {
+      "label": "JNTO: Shibuya Crossing",
+      "url": "https://www.japan.travel/en/spot/2177/"
+    }
+  },
+  "s-shinkansen": {
+    "spot": "tokyo-station",
+    "title": {
+      "en": "Sixty years, no passenger casualties",
+      "ja": "60年間、乗客の死傷者ゼロ"
+    },
+    "text": {
+      "en": "The Tokaido Shinkansen opened in 1964. JR Central reports no passenger deaths or injuries since service began, an average delay of 1.6 minutes per train in fiscal 2023 (natural disasters included), 372 trains and about 432,000 passengers a day, and a top speed of 285 km/h.",
+      "ja": "東海道新幹線は1964年に開業した。JR東海によれば、開業以来、乗客の死亡・負傷はゼロ。2023年度の1列車あたりの平均遅延は（自然災害を含めて）1.6分、1日372本、約43万2,000人を運び、最高速度は時速285キロだ。"
+    },
+    "ja": "東海道新幹線",
+    "romaji": "Tokaido Shinkansen",
+    "source": {
+      "label": "JR Central: about the Shinkansen",
+      "url": "https://global.jr-central.co.jp/en/company/about_shinkansen/"
+    }
+  },
+  "s-fuji-seat": {
+    "spot": "tokyo-station",
+    "title": {
+      "en": "Seat E, please",
+      "ja": "E席でお願いします"
+    },
+    "text": {
+      "en": "On the Tokaido Shinkansen, Mount Fuji is on the side of the E seats: on the right when heading west towards Kyoto and on the left when heading back to Tokyo. The best stretch is between Mishima and Shin-Fuji, where the whole mountain appears from behind Mount Ashitaka.",
+      "ja": "東海道新幹線では、富士山はE席の側に見える。京都方面へ西に向かうときは右側、東京へ戻るときは左側だ。いちばんの見どころは三島と新富士のあいだで、愛鷹山の陰から山の全体が姿を現す。"
+    },
+    "ja": "E席",
+    "romaji": "E-seki",
+    "source": {
+      "label": "Norimono News (trafficnews.jp): A seats versus E seats on the Tokaido Shinkansen (Japanese)",
+      "url": "https://trafficnews.jp/post/93280/5"
+    }
+  },
+  "s-inari": {
+    "spot": "fushimi-inari",
+    "title": {
+      "en": "Head of thirty thousand shrines",
+      "ja": "3万社の総本宮"
+    },
+    "text": {
+      "en": "Fushimi Inari Taisha dates its enshrinement to 711 and celebrated its 1,300th anniversary in 2011. It is the head of an estimated thirty thousand Inari shrines across Japan. Mount Inari behind it is 233 m high.",
+      "ja": "伏見稲荷大社は711年の鎮座とされ、2011年に鎮座1300年を迎えた。全国に約3万社あるといわれる稲荷神社の総本宮だ。背後の稲荷山の標高は233m。"
+    },
+    "ja": "伏見稲荷大社",
+    "romaji": "Fushimi Inari Taisha",
+    "source": {
+      "label": "Fushimi Inari Taisha official site",
+      "url": "https://inari.jp/en/"
+    }
+  },
+  "s-torii": {
+    "spot": "fushimi-inari",
+    "title": {
+      "en": "Gates paid for by business",
+      "ja": "商売で建った鳥居"
+    },
+    "text": {
+      "en": "Thousands of vermilion torii wind through the hills behind the shrine; the Kyoto City guide says more than 5,000, the shrine itself around 10,000 of all sizes. Inari began as the god of rice and sake; as farming declined, worshippers came to pray for prosperity in business as well.",
+      "ja": "何千もの朱色の鳥居が神社の背後の山々を縫うように続いている。京都市の観光ガイドは5,000基以上、神社自身は大小合わせて約1万基としている。稲荷はもともと稲と酒の神だったが、農業が衰えるにつれ、商売繁盛を祈る人々も参拝するようになった。"
+    },
+    "ja": "千本鳥居",
+    "romaji": "Senbon Torii",
+    "source": {
+      "label": "Kyoto City Official Travel Guide: Fushimi Inari Taisha",
+      "url": "https://kyoto.travel/en/destinations/fushimi-inaritaisha-shrine/"
+    }
+  },
+  "s-jinpo": {
+    "spot": "fushimi-inari",
+    "title": {
+      "en": "The shrine of ten treasures",
+      "ja": "十種の神宝の社"
+    },
+    "text": {
+      "en": "Fushimi Jinpo Shrine, a short walk past the Senbon Torii, enshrines Amaterasu and Inari and keeps ten sacred treasures, mirrors and swords among them. Locals call it Shinpo-san, and its bamboo approach is linked to The Tale of the Bamboo Cutter.",
+      "ja": "千本鳥居を少し過ぎたところにある伏見神寳神社は、天照大神と稲荷大神を祀り、鏡や剣などの十種の神宝を伝えている。地元では「しんぽうさん」と呼ばれ、竹林の参道は『竹取物語』とゆかりがあるとされる。"
+    },
+    "ja": "伏見神寶神社",
+    "romaji": "Fushimi Jinpo Jinja",
+    "source": {
+      "label": "Leaf Kyoto: Fushimi Jinpo Shrine",
+      "url": "https://www.leafkyoto.net/en/newstore/230804-kyoto-kandakarajinjya/"
+    }
+  },
+  "s-bukkoji": {
+    "spot": "bukkoji",
+    "title": {
+      "en": "The temple named by a dream",
+      "ja": "夢が名づけた寺"
+    },
+    "text": {
+      "en": "Rivals once stole Bukko-ji's principal image and dumped it in a bamboo grove. Emperor Go-Daigo dreamed of a ray of light rising from south-east Kyoto; his men found the wooden Amida there and he named the temple for 'the light of Amida'. Hideyoshi moved it to its present site in 1586.",
+      "ja": "かつて佛光寺の本尊が敵対する者たちに盗まれ、竹やぶに捨てられた。後醍醐天皇は京都の東南から立ちのぼる一筋の光を夢に見た。家臣たちがそこで木造の阿弥陀如来像を見つけ、天皇は「阿弥陀の光」にちなんで寺を名づけた。1586年、秀吉が寺を現在地に移している。"
+    },
+    "ja": "佛光寺",
+    "romaji": "Bukko-ji",
+    "source": {
+      "label": "Bukko-ji: English guide",
+      "url": "https://bukkoji.or.jp/?p=243"
+    }
+  },
+  "s-nishiki": {
+    "spot": "nishiki",
+    "title": {
+      "en": "Kyoto's kitchen",
+      "ja": "京の台所"
+    },
+    "text": {
+      "en": "Nishiki Market runs for about 390 metres and its association speaks of some 400 years of history. Kyoto calls it Kyo no Daidokoro, 'Kyoto's kitchen'.",
+      "ja": "錦市場は約390メートル続き、商店街の振興組合は400年ほどの歴史を語っている。京都の人々はここを「京の台所」と呼ぶ。"
+    },
+    "ja": "錦市場",
+    "romaji": "Nishiki Ichiba",
+    "source": {
+      "label": "Nishiki Market Shopping Street Association (Japanese)",
+      "url": "https://www.kyoto-nishiki.or.jp/"
+    }
+  },
+  "s-nara-deer": {
+    "spot": "nara-park",
+    "title": {
+      "en": "Messengers of the gods",
+      "ja": "神の使い"
+    },
+    "text": {
+      "en": "Legend says the thunder god Takemikazuchi arrived in Nara riding a white deer, so deer became messengers of Kasuga Taisha. Today they are designated natural monuments. Shika senbei, the only food visitors may give them, are made of wheat flour and rice bran with no sugar; part of the price funds deer protection.",
+      "ja": "伝説によれば、雷の神とされる武甕槌命が白い鹿に乗って奈良に降り立ち、鹿は春日大社の神の使いとなった。今では天然記念物に指定されている。観光客が与えてよい唯一の食べ物、鹿せんべいは小麦粉と米ぬかでできていて砂糖は入っておらず、代金の一部は鹿の保護に充てられる。"
+    },
+    "ja": "奈良の鹿・鹿せんべい",
+    "romaji": "Nara no shika, shika senbei",
+    "source": {
+      "label": "Nara City Tourism Association: Nara deer",
+      "url": "https://narashikanko.or.jp/en/deer"
+    }
+  },
+  "s-kasuga-lanterns": {
+    "spot": "kasuga",
+    "title": {
+      "en": "Three thousand lanterns",
+      "ja": "3,000基の灯籠"
+    },
+    "text": {
+      "en": "Kasuga Taisha has nearly 3,000 stone and metal lanterns, and more than 70% of Japan's surviving lanterns older than the Muromachi period are here. All are lit only twice a year, at the Setsubun and Chugen Mantoro festivals in February and on 14-15 August. The shrine is rebuilt or refurbished every 20 years.",
+      "ja": "春日大社には石と金属の灯籠が3,000基近くあり、日本に残る室町時代以前の灯籠の7割以上がここにある。すべてに火が入るのは年に2回、2月の節分万燈籠と、8月14・15日の中元万燈籠だけだ。社殿は20年ごとに建て替えや修繕が行われる。"
+    },
+    "ja": "春日大社・万燈籠",
+    "romaji": "Kasuga Taisha, Mantoro",
+    "source": {
+      "label": "nippon.com: Kasuga Taisha",
+      "url": "https://www.nippon.com/en/guide-to-japan/gu900252/"
+    }
+  },
+  "s-nanendo": {
+    "spot": "kofukuji",
+    "title": {
+      "en": "Stop number nine",
+      "ja": "第九番札所"
+    },
+    "text": {
+      "en": "Kofuku-ji, the Fujiwara clan temple, traces its founding to 669. Its South Octagonal Hall, the Nan'endo, dates from 1741 and is site no. 9 of the Saigoku 33 Kannon pilgrimage, which is why pilgrimage banners flutter by the door.",
+      "ja": "藤原氏の氏寺・興福寺は、669年の創建にさかのぼるとされる。八角形の南円堂は1741年の建立で、西国三十三所観音巡礼の第九番札所。扉の脇で巡礼ののぼりがはためいているのはそのためだ。"
+    },
+    "ja": "興福寺南円堂",
+    "romaji": "Kofuku-ji Nan'endo",
+    "source": {
+      "label": "Wikipedia: Kofuku-ji",
+      "url": "https://en.wikipedia.org/wiki/K%C5%8Dfuku-ji"
+    }
+  },
+  "s-togetsukyo": {
+    "spot": "arashiyama",
+    "title": {
+      "en": "The moon-crossing bridge",
+      "ja": "月が渡る橋"
+    },
+    "text": {
+      "en": "Togetsukyo means 'moon-crossing bridge': Emperor Kameyama, boating under a full moon, thought the moon seemed to be crossing it. A bridge stood here in 836; the present 155 m one of 1934 looks wooden but is reinforced concrete, with only the parapets in cypress.",
+      "ja": "渡月橋は「月が渡る橋」の意味。満月の夜に舟遊びをしていた亀山天皇が、月が橋を渡っていくように見えたことによる。836年にはここに橋があった。1934年に架けられた現在の長さ155mの橋は木造に見えるが鉄筋コンクリート造で、欄干だけがヒノキだ。"
+    },
+    "ja": "渡月橋",
+    "romaji": "Togetsukyo",
+    "source": {
+      "label": "JNTO: Togetsukyo Bridge",
+      "url": "https://www.japan.travel/en/spot/72/"
+    }
+  },
+  "s-monkeys": {
+    "spot": "monkey-park",
+    "title": {
+      "en": "Where the humans are caged",
+      "ja": "人間が檻に入る場所"
+    },
+    "text": {
+      "en": "About 120 wild Japanese macaques live on Iwatayama, 160 m up. There is no fence; at night they sleep in the forest. Kyoto University researchers began studying them in 1954, the park opened in 1957, and staff have named every monkey since. Visitors feed them through a wire mesh, from inside the hut.",
+      "ja": "岩田山の標高160mには約120頭の野生のニホンザルが暮らしている。柵はなく、夜は森で眠る。京都大学の研究者が1954年に研究を始め、公園は1957年に開園し、以来スタッフはすべての猿に名前をつけてきた。来園者は小屋の中から、金網越しに餌を手渡す。"
+    },
+    "ja": "嵐山モンキーパークいわたやま",
+    "romaji": "Arashiyama Monkey Park Iwatayama",
+    "source": {
+      "label": "Japan Tourism Agency multilingual database: Monkey Park Iwatayama",
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R2-01466.html"
+    }
+  },
+  "s-nihondaira": {
+    "spot": "nihondaira",
+    "title": {
+      "en": "A plateau named after a hero",
+      "ja": "英雄の名を冠した台地"
+    },
+    "text": {
+      "en": "Nihondaira takes its name from the legendary prince Yamato Takeru, said to have climbed it; Kusanagi Shrine on its slopes keeps his story. It is a designated National Scenic Spot, famous for views of Fuji and Shimizu Port over tea fields, and a ropeway links it to Kunozan Toshogu shrine.",
+      "ja": "日本平の名は、この丘に登ったと伝わる伝説の皇子・日本武尊に由来する。山腹の草薙神社がその物語を伝えている。国の名勝に指定され、茶畑越しの富士山と清水港の眺めで知られ、ロープウェイで久能山東照宮と結ばれている。"
+    },
+    "ja": "日本平",
+    "romaji": "Nihondaira",
+    "source": {
+      "label": "Visit Shizuoka: Nihondaira",
+      "url": "https://www.visit-shizuoka.com/en/feature/detail_32.html"
+    }
+  },
+  "s-beni-fuji": {
+    "spot": "nihondaira",
+    "title": {
+      "en": "Beni-Fuji, the blushing mountain",
+      "ja": "紅富士、頬を染める山"
+    },
+    "text": {
+      "en": "When freshly fallen snow on Fuji catches the first sun and turns pink or red just after sunrise, the sight is called beni-Fuji, 'crimson Fuji'. Weathernews reported exactly this in November 2026 as the season's snow cap spread down the mountain.",
+      "ja": "新雪をかぶった富士山が日の出直後の光を受け、ピンクや赤に染まる姿を「紅富士」と呼ぶ。ウェザーニュースは2026年11月、雪化粧が山を下りてくるなかで、まさにこの紅富士を伝えた。"
+    },
+    "ja": "紅富士",
+    "romaji": "beni-Fuji",
+    "source": {
+      "label": "Weathernews (Japanese), November 2026",
+      "url": "https://weathernews.jp/news/202611/110061/"
+    }
+  },
+  "s-red-fuji": {
+    "spot": "nihondaira",
+    "title": {
+      "en": "Hokusai's Red Fuji is a summer view",
+      "ja": "北斎の赤富士は夏の景色"
+    },
+    "text": {
+      "en": "Hokusai's print 'Fine Wind, Clear Morning' (about 1830-32), nicknamed Red Fuji, shows the snowless mountain glowing red. The Tokyo Fuji Art Museum notes the scene can be seen only in the early morning from summer to autumn; a winter dawn gives the snow-capped pink instead.",
+      "ja": "「赤富士」の愛称で知られる北斎の『凱風快晴』（1830〜32年ごろ）は、雪のない山が赤く輝く姿を描いている。東京富士美術館によれば、この景色が見られるのは夏から秋にかけての早朝だけ。冬の夜明けに見られるのは、雪をかぶったピンクの富士のほうだ。"
+    },
+    "ja": "凱風快晴（赤富士）",
+    "romaji": "Gaifu Kaisei (Aka-Fuji)",
+    "source": {
+      "label": "Tokyo Fuji Art Museum: Hokusai, Fine Breezy Day",
+      "url": "https://www.fujibi.or.jp/en/collection/artwork/03769/"
+    }
+  },
+  "s-shimizu-port": {
+    "spot": "shimizu",
+    "title": {
+      "en": "A beautiful port that counts tuna",
+      "ja": "マグロも数える美しい港"
+    },
+    "text": {
+      "en": "Shimizu is considered one of Japan's three most beautiful ports, with Fuji soaring above it, and it also boasts the highest tuna catch in Japan.",
+      "ja": "清水港は、富士山を仰ぐ日本三大美港のひとつに数えられ、同時にマグロの水揚げ量日本一を誇る港でもある。"
+    },
+    "ja": "清水港",
+    "romaji": "Shimizu-ko",
+    "source": {
+      "label": "Japan Tourism Agency: Port of Shimizu",
+      "url": "https://www.mlit.go.jp/kankocho/cruise/detail/025/index.html"
+    }
+  },
+  "s-maruko": {
+    "spot": "shimizu",
+    "title": {
+      "en": "Maruko-chan's town",
+      "ja": "まる子のふるさと"
+    },
+    "text": {
+      "en": "Shimizu Ward is the setting of the beloved anime Chibi Maruko-chan, and it houses Chibi Maruko-chan Land, the only permanent museum devoted to it, together with a museum of its creator, Momoko Sakura.",
+      "ja": "清水区は人気アニメ『ちびまる子ちゃん』の舞台で、作品専門の唯一の常設施設「ちびまる子ちゃんランド」と、作者・さくらももこの記念館がある。"
+    },
+    "ja": "ちびまる子ちゃん",
+    "romaji": "Chibi Maruko-chan",
+    "source": {
+      "label": "Visit Shizuoka: Chibi Maruko-chan Land",
+      "url": "https://www.visit-shizuoka.com/en/spot/detail_4.html"
+    }
+  },
+  "s-fujisan-whs": {
+    "spot": "miho",
+    "title": {
+      "en": "The beach that fought for its place",
+      "ja": "居場所を勝ち取った浜"
+    },
+    "text": {
+      "en": "Fujisan was inscribed as a World Heritage Site in June 2013 as 'sacred place and source of artistic inspiration', with 25 component sites. UNESCO's advisers had recommended leaving out Miho no Matsubara, 45 km from the summit; Japan argued its cultural value and the pine beach stayed in.",
+      "ja": "富士山は2013年6月、「信仰の対象と芸術の源泉」として、25の構成資産とともに世界遺産に登録された。ユネスコの諮問機関は山頂から45km離れた三保松原の除外を勧告したが、日本はその文化的価値を主張し、松の浜は登録に残った。"
+    },
+    "ja": "富士山・三保松原",
+    "romaji": "Fujisan, Miho no Matsubara",
+    "source": {
+      "label": "nippon.com: Fuji's World Heritage registration",
+      "url": "https://www.nippon.com/en/articles/-/17124"
+    }
+  },
+  "s-hagoromo": {
+    "spot": "miho",
+    "title": {
+      "en": "The angel's robe",
+      "ja": "天女の羽衣"
+    },
+    "text": {
+      "en": "In the Hagoromo legend a celestial maiden hangs her hagoromo, a robe of heaven, on a pine at Miho and goes for a swim. A fisherman finds it and holds it to ransom; the price is a dance.",
+      "ja": "羽衣伝説では、天女が天の衣である羽衣を三保の松に掛けて水浴びをする。それを見つけた漁師は、衣を返す代わりに条件を出す。代価は舞だ。"
+    },
+    "ja": "羽衣伝説",
+    "romaji": "Hagoromo densetsu",
+    "source": {
+      "label": "JNTO: Miho no Matsubara",
+      "url": "https://www.japan.travel/en/spot/1303/"
+    }
+  },
+  "s-kasagumo": {
+    "spot": "fuji-city",
+    "title": {
+      "en": "Fuji wears a hat, take an umbrella",
+      "ja": "富士山が笠をかぶったら、傘を持て"
+    },
+    "text": {
+      "en": "Weather lore around Fuji says that when the mountain puts on a kasagumo, a cap cloud, rain will come soon: one cap means rain, a double cap wind and rain. Yamanashi's tourism site adds that rain has followed a cap cloud within 24 hours about 70 percent of the time.",
+      "ja": "富士山まわりの言い伝えでは、山が笠雲をかぶると間もなく雨になる。笠ひとつなら雨、ふたつ重なれば風雨。山梨県の観光サイトによれば、笠雲が出てから24時間以内に雨が降ったのはおよそ70%だという。"
+    },
+    "ja": "笠雲",
+    "romaji": "kasagumo",
+    "source": {
+      "label": "Yamanashi Prefecture official tourism site: Fuji's clouds (Japanese)",
+      "url": "https://www.yamanashi-kankou.jp/kankou/spot/p_9641.html"
+    }
+  },
+  "s-fuji-paper": {
+    "spot": "fuji-city",
+    "title": {
+      "en": "Paper made with Fuji's water",
+      "ja": "富士山の水でつくる紙"
+    },
+    "text": {
+      "en": "The smoking chimneys at Fuji's feet belong to Fuji City's paper mills. A Marubeni feature describes the city as the centre of Japan's paper industry, where companies using Mount Fuji's abundant underground water converge.",
+      "ja": "富士山の裾野で煙を上げる煙突は、富士市の製紙工場のものだ。丸紅の特集記事は、富士市を、富士山の豊富な地下水を使う企業が集まる日本の製紙業の中心地と紹介している。"
+    },
+    "ja": "富士市の製紙業",
+    "romaji": "Fuji-shi no seishigyo",
+    "source": {
+      "label": "Marubeni: Koa Kogyo, Fuji City",
+      "url": "https://www.marubeni.com/en/brand_media/scope/koa-kogyo/"
+    }
+  },
+  "s-izu-geology": {
+    "spot": "izu-peninsula",
+    "title": {
+      "en": "A peninsula that sailed in from the south",
+      "ja": "南から航海してきた半島"
+    },
+    "text": {
+      "en": "About 20 million years ago Izu was a cluster of submarine volcanoes several hundred kilometres south, near the latitude of Iwo-jima. The Philippine Sea Plate carried it north until it rammed into Honshu around a million years ago, becoming a peninsula about 600,000 years ago. It is still pushing.",
+      "ja": "約2000万年前、伊豆は数百キロ南、硫黄島に近い緯度にあった海底火山の集まりだった。フィリピン海プレートに乗って北上し、約100万年前に本州に衝突、約60万年前に半島になった。今も押し続けている。"
+    },
+    "ja": "伊豆半島ジオパーク",
+    "romaji": "Izu Hanto Jiopaku",
+    "source": {
+      "label": "Izu Peninsula Geopark: how Izu was formed (Japanese)",
+      "url": "https://izugeopark.org/intro/intro2/"
+    }
+  },
+  "s-mishima-water": {
+    "spot": "mishima",
+    "title": {
+      "en": "The city of water",
+      "ja": "水の都"
+    },
+    "text": {
+      "en": "Rain and snow that soak into Fuji and the Hakone foothills resurface across Mishima decades later, which is why it is called the 'city of water'. Next door, the Kakitagawa springs, a national natural monument, pour out about 1.2 million tons a day at around 15 degrees C and supply drinking water to Mishima, Numazu and Atami.",
+      "ja": "富士山や箱根の山麓にしみ込んだ雨や雪は、何十年もたってから三島のあちこちで湧き出す。三島が「水の都」と呼ばれるゆえんだ。隣町の柿田川湧水群は国の天然記念物で、約15度の水を1日約120万トン湧き出し、三島、沼津、熱海の飲み水をまかなっている。"
+    },
+    "ja": "水の都・三島、柿田川湧水",
+    "romaji": "Mizu no miyako Mishima, Kakitagawa",
+    "source": {
+      "label": "Shizuoka Prefecture: water journeys, east and Izu (Japanese)",
+      "url": "https://www.pref.shizuoka.jp/kurashikankyo/shizenkankyo/mizu_miyako/1002388/1012425.html"
+    }
+  },
+  "s-izuhakone": {
+    "spot": "izuhakone-railway",
+    "title": {
+      "en": "A railway older than the twentieth century",
+      "ja": "20世紀より古い鉄道"
+    },
+    "text": {
+      "en": "The Izuhakone Railway Sunzu Line runs 19.8 km from Mishima to Shuzenji with 13 stations. Its first section opened on 20 May 1898; the line reached Shuzenji on 1 August 1924.",
+      "ja": "伊豆箱根鉄道駿豆線は、三島から修善寺まで13駅、19.8kmを走る。最初の区間が開業したのは1898年5月20日、修善寺まで延びたのは1924年8月1日だ。"
+    },
+    "ja": "伊豆箱根鉄道駿豆線",
+    "romaji": "Izuhakone Tetsudo Sunzu-sen",
+    "source": {
+      "label": "Wikipedia: Izuhakone Railway Sunzu Line",
+      "url": "https://en.wikipedia.org/wiki/Izuhakone_Railway_Sunzu_Line"
+    }
+  },
+  "s-shuzenji-temple": {
+    "spot": "shuzenji-temple",
+    "title": {
+      "en": "A temple with a shogun's death mask",
+      "ja": "将軍のデスマスクがある寺"
+    },
+    "text": {
+      "en": "Shuzen-ji was founded in 807 by Kobo Daishi (Kukai), founder of Shingon Buddhism, and the town is named after it. Its small museum keeps the death mask of Minamoto no Yoriie, the second Kamakura shogun, killed here at 23 on his grandfather's orders. Yoriie's uncle Noriyori was also imprisoned in Shuzenji.",
+      "ja": "修禅寺は807年、真言宗の開祖・弘法大師空海によって開かれ、町の名もこの寺に由来する。小さな宝物殿には、この地で23歳のとき祖父の命により殺された鎌倉幕府2代将軍・源頼家のデスマスクが伝わる。頼家の叔父・範頼もまた、修善寺に幽閉された。"
+    },
+    "ja": "修禅寺",
+    "romaji": "Shuzen-ji",
+    "source": {
+      "label": "JNTO: Shuzenji Temple",
+      "url": "https://www.japan.travel/spot/1287/"
+    }
+  },
+  "s-tokko": {
+    "spot": "shuzenji",
+    "title": {
+      "en": "The spring struck from a rock",
+      "ja": "岩から打ち出した湯"
+    },
+    "text": {
+      "en": "Folklore credits the monk Kobo Daishi (774-835) with finding Shuzenji's hot water: he probed the rocks of the Katsura River with his tokko and the spring burst out. Tokko-no-yu sits between the banks of the river, in the middle of town.",
+      "ja": "言い伝えでは、修善寺の湯を見つけたのは弘法大師（774〜835）だ。桂川の岩を独鈷で突くと、湯がほとばしり出たという。独鈷の湯は、町の真ん中を流れる川の両岸のあいだにある。"
+    },
+    "ja": "独鈷の湯",
+    "romaji": "Tokko-no-yu",
+    "source": {
+      "label": "Wikipedia: Shuzenji Onsen",
+      "url": "https://en.wikipedia.org/wiki/Shuzenji_Onsen"
+    }
+  },
+  "s-soseki": {
+    "spot": "shuzenji",
+    "title": {
+      "en": "The novelist who nearly died here",
+      "ja": "ここで死にかけた文豪"
+    },
+    "text": {
+      "en": "In August 1910 Natsume Soseki, one of Japan's best-loved novelists, went to the Shuzenji hot springs to recover from illness. There he coughed up blood and fell critically ill; Japanese literary history remembers the episode as the 'great illness of Shuzenji'.",
+      "ja": "1910年8月、日本でもっとも愛される作家のひとり、夏目漱石は病気療養のため修善寺温泉を訪れた。そこで吐血して危篤に陥る。日本の文学史はこの出来事を「修善寺の大患」として記憶している。"
+    },
+    "ja": "修善寺の大患",
+    "romaji": "Shuzenji no taikan",
+    "source": {
+      "label": "Tohoku University Library: Natsume Soseki chronology",
+      "url": "https://www.library.tohoku.ac.jp/en/collections/soseki/chronology.html"
+    }
+  },
+  "s-hie-shrine": {
+    "spot": "hie-shrine",
+    "title": {
+      "en": "The child-blessing cedar",
+      "ja": "子宝の杉"
+    },
+    "text": {
+      "en": "Hie Shrine, beside Shuzen-ji, is where Minamoto no Noriyori is said to have been confined. It is known for prayers for children: its 'child-blessing cedar' is about 800 years old, and an ichiigashi oak in its grounds is a prefectural natural monument.",
+      "ja": "修禅寺の隣の日枝神社は、源範頼が幽閉されたと伝わる場所だ。子宝祈願で知られ、「子宝の杉」は樹齢約800年。境内のイチイガシは静岡県の天然記念物である。"
+    },
+    "ja": "日枝神社",
+    "romaji": "Hie Jinja",
+    "source": {
+      "label": "JR East media: Shuzenji walk (Japanese)",
+      "url": "https://media.jreast.co.jp/articles/2547"
+    }
+  },
+  "s-bamboo-path": {
+    "spot": "chikurin-no-komichi",
+    "title": {
+      "en": "Three hundred metres of bamboo",
+      "ja": "300メートルの竹林"
+    },
+    "text": {
+      "en": "Shuzenji's Chikurin-no-komichi is a stone-paved path of about 300 m along the Katsura River, starting by Tokko-no-yu, with bamboo on both sides and a large round bamboo bench in the middle. It is lit up after sunset.",
+      "ja": "修善寺の竹林の小径は、独鈷の湯のそばから桂川沿いに続く約300mの石畳の道だ。両側に竹が茂り、中ほどには大きな丸い竹のベンチがある。日没後にはライトアップされる。"
+    },
+    "ja": "竹林の小径",
+    "romaji": "Chikurin-no-komichi",
+    "source": {
+      "label": "JR East media: Shuzenji walk (Japanese)",
+      "url": "https://media.jreast.co.jp/articles/2547"
+    }
+  },
+  "s-shimenawa": {
+    "spot": "hie-shrine",
+    "title": {
+      "en": "The rope that marks the sacred",
+      "ja": "聖域を示す縄"
+    },
+    "text": {
+      "en": "A shimenawa is tied around or across a space or object to mark it as sacred and pure. It was woven from hemp, now usually rice or wheat straw; zigzag washi streamers called shide hang from it, often with tassels at intervals.",
+      "ja": "注連縄は、ある場所やものが神聖で清浄であることを示すために、その周りや前に張られる。もとは麻で編まれ、今はふつう稲や麦の藁を使う。紙垂と呼ばれるジグザグの和紙が下がり、ところどころに房がつくことも多い。"
+    },
+    "ja": "注連縄",
+    "romaji": "shimenawa",
+    "source": {
+      "label": "nippon.com: Shimenawa, the sacred rope",
+      "url": "https://www.nippon.com/en/views/b05204/shimenawa-the-sacred-rope.html"
+    }
+  },
+  "s-akihabara": {
+    "spot": "akihabara",
+    "title": {
+      "en": "Named after a fire god",
+      "ja": "火の神の名をもらった町"
+    },
+    "text": {
+      "en": "After a great fire in 1869, Tokyo cleared a 30,000 m2 firebreak here and in 1870 installed a fire-prevention shrine to Akiba Daigongen from what is now Shizuoka. People called the field Akibappara, later Akihabara. A station opened in 1890; after the war a black market nearby specialised in radio parts.",
+      "ja": "1869年の大火のあと、東京はここに3万平方メートルの火除け地を設け、1870年に今の静岡から秋葉大権現を勧請して火防の社を置いた。人々はこの原っぱを「秋葉っ原」と呼び、それがのちに「秋葉原」になった。駅の開業は1890年。戦後、近くの闇市はラジオ部品の専門街になった。"
+    },
+    "ja": "秋葉原",
+    "romaji": "Akihabara",
+    "source": {
+      "label": "Akihabara Electric Town Organization: origin of Akihabara",
+      "url": "https://akiba.or.jp/wp_en/archives/history00"
+    }
+  },
+  "s-sabae": {
+    "spot": "akihabara",
+    "title": {
+      "en": "Nine frames in ten",
+      "ja": "10本に9本"
+    },
+    "text": {
+      "en": "Sabae, a small city in Fukui Prefecture, produces about 90% of the eyeglass frames made in Japan, and was the first in the world to turn titanium into eyeglass frames as a product.",
+      "ja": "福井県の小さな市・鯖江は、日本製の眼鏡フレームの約9割を生産し、チタンを眼鏡フレームとして製品化することに世界で初めて成功した。"
+    },
+    "ja": "鯖江のめがね",
+    "romaji": "Sabae no megane",
+    "source": {
+      "label": "Sabae City: eyewear technology",
+      "url": "https://www.city.sabae.fukui.jp/technology/en/index.html"
+    }
+  },
+  "s-ginza": {
+    "spot": "ginza",
+    "title": {
+      "en": "Silver Mint Street",
+      "ja": "銀座という通り"
+    },
+    "text": {
+      "en": "Ginza means 'silver mint'. Early in the 1600s the Tokugawa shogunate moved its silver-coin mint here from Sunpu (the Ginza association gives 1603, other accounts 1612), and the nickname outlived the official name, Shin-ryogae-cho, 'new money-exchange town'. After a fire in 1872 the Meiji government rebuilt the district as a Western 'Bricktown' with gas lamps, designed by the British architect Thomas Waters.",
+      "ja": "銀座とは銀貨の鋳造所のこと。1600年代の初め、徳川幕府は銀貨の鋳造所を駿府からここへ移した（銀座の通り会は1603年、別の記録は1612年としている）。正式な町名は「新両替町」だったが、通称のほうが生き残った。1872年の大火のあと、明治政府はこの一帯を、英国人建築家トーマス・ウォートルスの設計で、ガス灯の灯る西洋風の「銀座煉瓦街」として再建した。"
+    },
+    "ja": "銀座",
+    "romaji": "Ginza",
+    "source": {
+      "label": "Ginza official site: history",
+      "url": "https://www.ginza.jp/en/?p=399"
+    }
+  },
+  "s-tokyo-tower": {
+    "spot": "tokyo-tower",
+    "title": {
+      "en": "Orange by law, born on 23 December",
+      "ja": "法律でオレンジ、12月23日生まれ"
+    },
+    "text": {
+      "en": "Tokyo Tower opened on 23 December 1958 after about a year and a half of construction. At 333 m it was the world's tallest free-standing tower, taller than the Eiffel Tower. Its red is 'international orange', and the red-and-white scheme is required by the Civil Aeronautics Act. Visitors passed 180 million in 2018.",
+      "ja": "東京タワーは約1年半の工期を経て、1958年12月23日に開業した。高さ333mは当時、自立式鉄塔として世界一で、エッフェル塔をしのいだ。あの赤は「インターナショナルオレンジ」で、紅白の塗り分けは航空法で義務づけられている。来場者は2018年に1億8,000万人を超えた。"
+    },
+    "ja": "東京タワー",
+    "romaji": "Tokyo Tawa",
+    "source": {
+      "label": "nippon.com: Tokyo Tower",
+      "url": "https://www.nippon.com/en/japan-glances/jg00136/tokyo-tower.html"
+    }
+  },
+  "s-shiba-park": {
+    "spot": "shiba-park",
+    "title": {
+      "en": "A park with a tomb and a valley",
+      "ja": "古墳と谷のある公園"
+    },
+    "text": {
+      "en": "Shiba Park, established in 1873, is one of Japan's oldest parks. Its man-made Momiji-dani, 'Autumn Leaf Valley', turns red and gold in late autumn, and the park also holds Shiba Maruyama, one of the larger ancient keyhole-shaped tombs.",
+      "ja": "1873年に開設された芝公園は、日本でもっとも古い公園のひとつだ。人工の渓谷「もみじ谷」は晩秋に赤と金色に染まり、園内にはかなり大きな前方後円墳、芝丸山古墳もある。"
+    },
+    "ja": "芝公園・もみじ谷",
+    "romaji": "Shiba Koen, Momiji-dani",
+    "source": {
+      "label": "GO TOKYO: Shiba Park",
+      "url": "https://www.gotokyo.org/en/spot/423/index.html"
+    }
+  },
+  "s-kokyo-pines": {
+    "spot": "imperial-palace",
+    "title": {
+      "en": "Two thousand pines on an old bay",
+      "ja": "かつての入り江に2,000本の松"
+    },
+    "text": {
+      "en": "About 2,000 Japanese black pines stand on the Garden Plaza in front of the Imperial Palace, planted from 1888 and kept by painstaking pruning. The ground was an inlet of Edo Bay, filled in in 1593, whose shore would once have been lined with the same black pines.",
+      "ja": "皇居前広場には約2,000本のクロマツが立っている。1888年から植えられ、丹念な剪定で姿を保ってきた。この土地は1593年に埋め立てられた江戸湾の入り江で、その岸辺にもかつては同じクロマツが並んでいたはずだ。"
+    },
+    "ja": "皇居外苑のクロマツ",
+    "romaji": "Kokyo Gaien no kuromatsu",
+    "source": {
+      "label": "Ministry of the Environment: Kokyo Gaien black pines",
+      "url": "https://www.env.go.jp/garden/kokyogaien/english/japanese_black_pine_pinus_thunbergii.html"
+    }
+  },
+  "s-ginkgo": {
+    "spot": "marunouchi",
+    "title": {
+      "en": "Tokyo's own tree",
+      "ja": "東京の木"
+    },
+    "text": {
+      "en": "The ginkgo is Tokyo's metropolitan tree, and the metropolitan symbol mark in use today was adopted on 1 June 1989.",
+      "ja": "イチョウは東京都の木で、現在使われている都のシンボルマークは1989年6月1日に制定された。"
+    },
+    "ja": "イチョウ",
+    "romaji": "icho",
+    "source": {
+      "label": "Wikipedia: Symbols of Tokyo",
+      "url": "https://en.wikipedia.org/wiki/Symbols_of_Tokyo"
+    }
+  },
+  "s-goldfish": {
+    "spot": "ginza",
+    "title": {
+      "en": "A fish that arrived in 1502",
+      "ja": "1502年にやって来た魚"
+    },
+    "text": {
+      "en": "Goldfish, bred in China from a red crucian carp, are said to have reached Japan in 1502 at Sakai. At first only the rich kept them; breeding in the mid-Edo period made them cheap, and by 1804-1830 goldfish sellers and goldfish scooping were a summer tradition on Edo's streets.",
+      "ja": "金魚は中国で赤いフナから生み出され、1502年に堺へ伝わったといわれる。はじめは富裕層だけが飼っていたが、江戸中期の養殖で値段が下がり、1804〜1830年ごろには金魚売りと金魚すくいが江戸の街の夏の風物詩になった。"
+    },
+    "ja": "金魚",
+    "romaji": "kingyo",
+    "source": {
+      "label": "National Diet Library: the boom of kingyo",
+      "url": "https://www.ndl.go.jp/en/imagebank/column/kingyo"
+    }
+  },
+  "s-skytree": {
+    "spot": "skytree",
+    "title": {
+      "en": "A pagoda trick in steel",
+      "ja": "鉄でつくった五重塔の知恵"
+    },
+    "text": {
+      "en": "Tokyo Skytree, 634 m and opened in 2012, is recognised by Guinness World Records as the world's tallest tower. Inside, a concrete core 8 m wide and 375 m tall sways out of step with the steel frame, cutting earthquake sway by up to 50 percent. It also holds 7,000 tons of water for heating and cooling that can supply homes and firefighting after a disaster.",
+      "ja": "2012年開業、高さ634mの東京スカイツリーは、ギネス世界記録に世界一高いタワーとして認定されている。内部には直径8m、高さ375mのコンクリートの芯柱があり、鉄骨とずれて揺れることで地震の揺れを最大5割抑える。冷暖房用に7,000トンの水も蓄えていて、災害時には生活用水や消防用水として使える。"
+    },
+    "ja": "東京スカイツリー・心柱",
+    "romaji": "Tokyo Sukaitsuri, shinbashira",
+    "source": {
+      "label": "Tokyo Metropolitan Government, Tokyo Updates: Skytree's earthquake technology",
+      "url": "https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-1153"
+    }
+  },
+  "s-skytree-light": {
+    "spot": "skytree",
+    "title": {
+      "en": "Musashi, Iki and Miyabi",
+      "ja": "武蔵、粋、雅"
+    },
+    "text": {
+      "en": "The height of 634 m was chosen to be easy to remember: 6-3-4 reads mu-sa-shi, Musashi, the old name of the region. Skytree's two standard lighting schemes are the sky-blue Iki, 'chic', and the purple Miyabi, 'elegance'; the evening of these photographs it wore Christmas green, red and gold instead.",
+      "ja": "高さ634mは、覚えやすさで選ばれた。6・3・4で「む・さ・し」、この地方の旧国名・武蔵だ。スカイツリーの通常のライティングは、空色の「粋」と紫の「雅」の2種類。これらの写真を撮った夜は、代わりにクリスマスの緑と赤と金をまとっていた。"
+    },
+    "ja": "武蔵・粋・雅",
+    "romaji": "Musashi, Iki, Miyabi",
+    "source": {
+      "label": "Wikipedia: Tokyo Skytree",
+      "url": "https://en.wikipedia.org/wiki/Tokyo_Skytree"
+    }
+  },
+  "s-asahi-flame": {
+    "spot": "sumida",
+    "title": {
+      "en": "The golden flame",
+      "ja": "金色の炎"
+    },
+    "text": {
+      "en": "The gold sculpture on the Asahi Group Hall, the Flamme d'Or, was designed by Philippe Starck and unveiled in 1989 for the brewer's centenary. It is 44 m long and weighs 360 tons. The headquarters beside it is shaped like a mug of beer, with a white 'head' of foam on top.",
+      "ja": "アサヒグループホールの上の金色のオブジェ「フラムドール」はフィリップ・スタルクのデザインで、同社の創業100周年を記念して1989年にお披露目された。長さ44m、重さ360トン。隣の本社ビルはビールジョッキの形で、てっぺんには白い泡がのっている。"
+    },
+    "ja": "フラムドール",
+    "romaji": "Furamu Doru",
+    "source": {
+      "label": "Asahi Group Holdings: headquarters",
+      "url": "https://www.asahigroup-holdings.com/en/company/headquarters/"
+    }
+  },
+  "s-sensoji": {
+    "spot": "sensoji",
+    "title": {
+      "en": "A statue in a fishing net",
+      "ja": "漁網にかかった観音さま"
+    },
+    "text": {
+      "en": "On 18 March 628 the brothers Hinokuma Hamanari and Takenari netted a Kannon statue in the Sumida River; in 645 the priest Shokai hid it from view, where it remains. The five-storied pagoda, first built in 942, burned in the 1945 air raid, was rebuilt in 1973 and holds Buddha relics given by a royal temple of Sri Lanka.",
+      "ja": "628年3月18日、檜前浜成・竹成の兄弟が隅田川で網に観音像をかけた。645年、勝海上人が像を秘仏とし、今もそのままだ。942年に初めて建てられた五重塔は1945年の空襲で焼失し、1973年に再建された。塔にはスリランカの王立寺院から贈られた仏舎利が納められている。"
+    },
+    "ja": "浅草寺・五重塔",
+    "romaji": "Senso-ji, Goju-no-to",
+    "source": {
+      "label": "Senso-ji official site (English)",
+      "url": "https://senso-ji.jp/english/"
+    }
+  },
+  "s-skyliner": {
+    "spot": "narita",
+    "title": {
+      "en": "A train dressed by a fashion designer",
+      "ja": "ファッションデザイナーが仕立てた列車"
+    },
+    "text": {
+      "en": "The Keisei Skyliner reaches 160 km/h, one of Japan's fastest trains outside the shinkansen, and runs from Ueno to Narita Airport Terminal 2-3 in 41 minutes. Its interior and aerodynamic exterior were designed by Kansai Yamamoto.",
+      "ja": "京成スカイライナーの最高速度は時速160キロで、新幹線を除けば日本最速クラス。上野から成田空港第2・第3ターミナルまでを41分で結ぶ。車内と空力を考えた外観をデザインしたのは山本寛斎だ。"
+    },
+    "ja": "京成スカイライナー",
+    "romaji": "Keisei Sukairaina",
+    "source": {
+      "label": "Keisei Electric Railway: Skyliner",
+      "url": "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/ae_outline/index.html"
+    }
+  },
+  "s-tax-free": {
+    "spot": "narita",
+    "title": {
+      "en": "Tax-free, now as a refund",
+      "ja": "免税は、払い戻し方式に"
+    },
+    "text": {
+      "en": "For purchases from 1 November 2026, visitors pay the tax-inclusive price in tax-free shops and get the consumption tax back afterwards: within 90 days of purchase, before checking in their bags, they have the goods confirmed at a customs terminal in the departure lobby, and only then is the tax refunded.",
+      "ja": "2026年11月1日以降の購入分から、訪日客は免税店で消費税込みの価格を支払い、あとで税金を払い戻してもらう。購入から90日以内、手荷物を預ける前に出発ロビーの税関の端末で品物の確認を受け、そこで初めて消費税が払い戻される。"
+    },
+    "ja": "免税制度（リファンド方式）",
+    "romaji": "menzei seido (rifando hoshiki)",
+    "source": {
+      "label": "Japan Tourism Agency: what is the refund method?",
+      "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html"
+    }
+  }
+}

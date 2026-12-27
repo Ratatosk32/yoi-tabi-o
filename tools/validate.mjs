@@ -6,6 +6,7 @@ import { dirname, join, relative, extname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseRuby, rubyToJa, rubyToKana, kanjiWithoutReading, romajiComparable, kanaComparable, romajiMatchesKana } from '../app/modules/text.js';
 import { ROMAJI_REVIEWED } from './content/phrases.src.mjs';
+import { cyrillicAllowed } from './cyrillic-allow.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const APP = join(root, 'app');
@@ -55,6 +56,7 @@ export function cyrillicInApp() {
   const hits = [];
   for (const p of walk(APP)) {
     if (!TEXT_EXT.has(extname(p).toLowerCase()) && !p.endsWith('_headers')) continue;
+    if (cyrillicAllowed(relative(root, p))) continue;
     const lines = readFileSync(p, 'utf8').split('\n');
     lines.forEach((l, i) => { if (CYRILLIC.test(l)) hits.push(`${relative(root, p).replace(/\\/g, '/')}:${i + 1}: ${l.trim().slice(0, 80)}`); });
   }

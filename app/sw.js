@@ -1,7 +1,7 @@
 // Service Worker (same-origin separate file — Blob SWs are not allowed, PLAN.md 2d).
 // Bump VERSION whenever app files change — the browser sees a new sw.js
 // and the app offers "Update" (no silent reloads).
-const VERSION = 'v19';
+const VERSION = 'v20';
 const CACHE = `jt-${VERSION}`;
 // Dictionary (JMdict) files: their own cache, cache-first, NOT part of the shell precache. Bump with the data
 // (dictDate) only: a shell update does not re-download the dictionary, a dictionary update does not touch the shell.
@@ -10,6 +10,10 @@ const DICT_FILES = /\/data\/dict-(core|rest)\.json$/;
 const ZH_CACHE = 'zh-2026-11-21';
 const ZH_FILES = /\/data\/zh\/[a-z-]+\.json$/;
 const ZH_DICT_FILES = /\/data\/zh\/dict-(core|rest)\.json$/;
+const JOURNEY_CACHE = 'journey';
+const JOURNEY_PAGE = /\/journey(\.html)?$/;
+const JOURNEY_FILES = /\/journey\//;
+const JOURNEY_PHOTOS = /\/journey\/photos\//;
 const ZH_DATA = ['data/zh/curriculum.json', 'data/zh/pinyin.json', 'data/zh/hanzi.json', 'data/zh/dict-core.json', 'data/zh/dict-rest.json'];
 
 const PRECACHE = [
@@ -100,11 +104,30 @@ async function fillCache(name, files) {
   }
 }
 
+async function networkFirst(req, key) {
+  const cache = await caches.open(JOURNEY_CACHE);
+  try {
+    const res = await fetch(req);
+    if (res.ok && !res.redirected) await cache.put(key, res.clone());
+    return res;
+  } catch {
+    const cached = await cache.match(key, { ignoreSearch: true });
+    return cached || Response.error();
+  }
+}
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // external requests — network only
+
+  if (JOURNEY_PHOTOS.test(url.pathname)) return;
+
+  if (JOURNEY_PAGE.test(url.pathname) || JOURNEY_FILES.test(url.pathname)) {
+    event.respondWith(networkFirst(req, JOURNEY_PAGE.test(url.pathname) ? 'journey' : req));
+    return;
+  }
 
   // Navigation: app shell from cache (offline), else network
   if (req.mode === 'navigate') {

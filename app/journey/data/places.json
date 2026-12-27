@@ -1,0 +1,654 @@
+{
+ "regions": [
+  {
+   "id": "japan",
+   "bbox": [
+    128.0,
+    30.0,
+    146.2,
+    45.8
+   ],
+   "name": {
+    "en": "Japan",
+    "ja": "日本",
+    "kana": "にほん"
+   }
+  },
+  {
+   "id": "tokyo",
+   "bbox": [
+    139.68,
+    35.645,
+    139.83,
+    35.725
+   ],
+   "name": {
+    "en": "Tokyo",
+    "ja": "東京",
+    "kana": "とうきょう"
+   }
+  },
+  {
+   "id": "kyoto",
+   "bbox": [
+    135.65,
+    34.955,
+    135.79,
+    35.03
+   ],
+   "name": {
+    "en": "Kyoto",
+    "ja": "京都",
+    "kana": "きょうと"
+   }
+  },
+  {
+   "id": "nara",
+   "bbox": [
+    135.815,
+    34.672,
+    135.86,
+    34.695
+   ],
+   "name": {
+    "en": "Nara",
+    "ja": "奈良",
+    "kana": "なら"
+   }
+  },
+  {
+   "id": "shizuoka",
+   "bbox": [
+    138.35,
+    34.95,
+    138.95,
+    35.4
+   ],
+   "name": {
+    "en": "Shizuoka and Mount Fuji",
+    "ja": "静岡・富士山",
+    "kana": "しずおか・ふじさん"
+   }
+  },
+  {
+   "id": "izu",
+   "bbox": [
+    138.88,
+    34.85,
+    139.0,
+    35.14
+   ],
+   "name": {
+    "en": "Izu",
+    "ja": "伊豆",
+    "kana": "いず"
+   }
+  }
+ ],
+ "spots": [
+  {
+   "id": "ueno",
+   "region": "tokyo",
+   "lat": 35.71222,
+   "lon": 139.77111,
+   "name": {
+    "en": "Ueno Park",
+    "ja": "上野恩賜公園",
+    "kana": "うえのおんしこうえん"
+   },
+   "chapter": "tokyo-dawn"
+  },
+  {
+   "id": "ameyoko",
+   "region": "tokyo",
+   "lat": 35.71031,
+   "lon": 139.77456,
+   "name": {
+    "en": "Ameyoko",
+    "ja": "アメヤ横丁",
+    "kana": "あめやよこちょう"
+   },
+   "chapter": "tokyo-dawn"
+  },
+  {
+   "id": "shinobazu",
+   "region": "tokyo",
+   "lat": 35.71139,
+   "lon": 139.77,
+   "name": {
+    "en": "Shinobazu Pond",
+    "ja": "不忍池",
+    "kana": "しのばずのいけ"
+   },
+   "chapter": "tokyo-dawn"
+  },
+  {
+   "id": "imperial-palace",
+   "region": "tokyo",
+   "lat": 35.6824,
+   "lon": 139.7527,
+   "name": {
+    "en": "Imperial Palace",
+    "ja": "皇居",
+    "kana": "こうきょ"
+   },
+   "chapter": "old-edo"
+  },
+  {
+   "id": "nihonbashi",
+   "region": "tokyo",
+   "lat": 35.68389,
+   "lon": 139.77444,
+   "name": {
+    "en": "Nihonbashi",
+    "ja": "日本橋",
+    "kana": "にほんばし"
+   },
+   "chapter": "old-edo"
+  },
+  {
+   "id": "pokemon-cafe",
+   "region": "tokyo",
+   "lat": 35.68167,
+   "lon": 139.77283,
+   "name": {
+    "en": "Pokemon Cafe (Nihombashi Takashimaya S.C.)",
+    "ja": "ポケモンカフェ",
+    "kana": "ぽけもんかふぇ"
+   },
+   "chapter": "old-edo"
+  },
+  {
+   "id": "ochanomizu",
+   "region": "tokyo",
+   "lat": 35.69972,
+   "lon": 139.76389,
+   "name": {
+    "en": "Ochanomizu",
+    "ja": "御茶ノ水",
+    "kana": "おちゃのみず"
+   },
+   "chapter": "old-edo"
+  },
+  {
+   "id": "yoyogi-crossing",
+   "region": "tokyo",
+   "lat": 35.68436,
+   "lon": 139.70325,
+   "name": {
+    "en": "NTT Docomo Yoyogi Building and the Odakyu crossing",
+    "ja": "NTTドコモ代々木ビル",
+    "kana": "えぬてぃーてぃーどこもよよぎびる"
+   },
+   "chapter": "old-edo"
+  },
+  {
+   "id": "shinjuku",
+   "region": "tokyo",
+   "lat": 35.69056,
+   "lon": 139.69944,
+   "name": {
+    "en": "Shinjuku Station",
+    "ja": "新宿駅",
+    "kana": "しんじゅくえき"
+   },
+   "chapter": "old-edo"
+  },
+  {
+   "id": "shinjuku-gyoen",
+   "region": "tokyo",
+   "lat": 35.685,
+   "lon": 139.71,
+   "name": {
+    "en": "Shinjuku Gyoen",
+    "ja": "新宿御苑",
+    "kana": "しんじゅくぎょえん"
+   },
+   "chapter": "old-edo"
+  },
+  {
+   "id": "shibuya",
+   "region": "tokyo",
+   "lat": 35.6595,
+   "lon": 139.70056,
+   "name": {
+    "en": "Shibuya Crossing",
+    "ja": "渋谷スクランブル交差点",
+    "kana": "しぶやすくらんぶるこうさてん"
+   },
+   "chapter": "old-edo"
+  },
+  {
+   "id": "tokyo-station",
+   "region": "tokyo",
+   "lat": 35.68083,
+   "lon": 139.76694,
+   "name": {
+    "en": "Tokyo Station",
+    "ja": "東京駅",
+    "kana": "とうきょうえき"
+   },
+   "chapter": "kyoto-gates"
+  },
+  {
+   "id": "fushimi-inari",
+   "region": "kyoto",
+   "lat": 34.96722,
+   "lon": 135.77278,
+   "name": {
+    "en": "Fushimi Inari Taisha",
+    "ja": "伏見稲荷大社",
+    "kana": "ふしみいなりたいしゃ"
+   },
+   "chapter": "kyoto-gates"
+  },
+  {
+   "id": "bukkoji",
+   "region": "kyoto",
+   "lat": 35.0007,
+   "lon": 135.7623,
+   "name": {
+    "en": "Bukko-ji Temple",
+    "ja": "佛光寺",
+    "kana": "ぶっこうじ"
+   },
+   "chapter": "kyoto-gates"
+  },
+  {
+   "id": "nishiki",
+   "region": "kyoto",
+   "lat": 35.00503,
+   "lon": 135.76614,
+   "name": {
+    "en": "Nishiki Market",
+    "ja": "錦市場",
+    "kana": "にしきいちば"
+   },
+   "chapter": "kyoto-gates"
+  },
+  {
+   "id": "nara-park",
+   "region": "nara",
+   "lat": 34.685,
+   "lon": 135.85,
+   "name": {
+    "en": "Nara Park",
+    "ja": "奈良公園",
+    "kana": "ならこうえん"
+   },
+   "chapter": "nara-deer"
+  },
+  {
+   "id": "kasuga",
+   "region": "nara",
+   "lat": 34.68139,
+   "lon": 135.84833,
+   "name": {
+    "en": "Kasuga Taisha",
+    "ja": "春日大社",
+    "kana": "かすがたいしゃ"
+   },
+   "chapter": "nara-deer"
+  },
+  {
+   "id": "kofukuji",
+   "region": "nara",
+   "lat": 34.68325,
+   "lon": 135.83117,
+   "name": {
+    "en": "Kofuku-ji Temple",
+    "ja": "興福寺",
+    "kana": "こうふくじ"
+   },
+   "chapter": "nara-deer"
+  },
+  {
+   "id": "sarusawa",
+   "region": "nara",
+   "lat": 34.68139,
+   "lon": 135.83083,
+   "name": {
+    "en": "Sarusawa Pond",
+    "ja": "猿沢池",
+    "kana": "さるさわいけ"
+   },
+   "chapter": "nara-deer"
+  },
+  {
+   "id": "arashiyama-bamboo",
+   "region": "kyoto",
+   "lat": 35.01667,
+   "lon": 135.67167,
+   "name": {
+    "en": "Arashiyama Bamboo Grove",
+    "ja": "嵐山 竹林の小径",
+    "kana": "あらしやま ちくりんのこみち"
+   },
+   "chapter": "arashiyama"
+  },
+  {
+   "id": "arashiyama",
+   "region": "kyoto",
+   "lat": 35.01286,
+   "lon": 135.67775,
+   "name": {
+    "en": "Arashiyama and Togetsukyo Bridge",
+    "ja": "嵐山・渡月橋",
+    "kana": "あらしやま・とげつきょう"
+   },
+   "chapter": "arashiyama"
+  },
+  {
+   "id": "monkey-park",
+   "region": "kyoto",
+   "lat": 35.00894,
+   "lon": 135.67468,
+   "name": {
+    "en": "Arashiyama Monkey Park Iwatayama",
+    "ja": "嵐山モンキーパークいわたやま",
+    "kana": "あらしやまもんきーぱーくいわたやま"
+   },
+   "chapter": "arashiyama"
+  },
+  {
+   "id": "nihondaira",
+   "region": "shizuoka",
+   "lat": 34.97556,
+   "lon": 138.46694,
+   "name": {
+    "en": "Nihondaira",
+    "ja": "日本平",
+    "kana": "にほんだいら"
+   },
+   "chapter": "fuji"
+  },
+  {
+   "id": "fuji",
+   "region": "shizuoka",
+   "lat": 35.36083,
+   "lon": 138.7275,
+   "name": {
+    "en": "Mount Fuji",
+    "ja": "富士山",
+    "kana": "ふじさん"
+   },
+   "chapter": "fuji"
+  },
+  {
+   "id": "miho",
+   "region": "shizuoka",
+   "lat": 34.995,
+   "lon": 138.52278,
+   "name": {
+    "en": "Miho no Matsubara",
+    "ja": "三保松原",
+    "kana": "みほのまつばら"
+   },
+   "chapter": "fuji"
+  },
+  {
+   "id": "shimizu",
+   "region": "shizuoka",
+   "lat": 35.0092,
+   "lon": 138.4961,
+   "name": {
+    "en": "Shimizu Port",
+    "ja": "清水港",
+    "kana": "しみずこう"
+   },
+   "chapter": "fuji"
+  },
+  {
+   "id": "shizuoka-station",
+   "region": "shizuoka",
+   "lat": 34.97167,
+   "lon": 138.38889,
+   "name": {
+    "en": "Shizuoka Station",
+    "ja": "静岡駅",
+    "kana": "しずおかえき"
+   },
+   "chapter": "shuzenji"
+  },
+  {
+   "id": "fuji-city",
+   "region": "shizuoka",
+   "lat": 35.16133,
+   "lon": 138.67628,
+   "name": {
+    "en": "Fuji City",
+    "ja": "富士市",
+    "kana": "ふじし"
+   },
+   "chapter": "shuzenji"
+  },
+  {
+   "id": "mishima",
+   "region": "shizuoka",
+   "lat": 35.12722,
+   "lon": 138.91056,
+   "name": {
+    "en": "Mishima",
+    "ja": "三島",
+    "kana": "みしま"
+   },
+   "chapter": "shuzenji"
+  },
+  {
+   "id": "izu-peninsula",
+   "region": "izu",
+   "lat": 34.9,
+   "lon": 138.95,
+   "name": {
+    "en": "Izu Peninsula",
+    "ja": "伊豆半島",
+    "kana": "いずはんとう"
+   },
+   "chapter": "shuzenji"
+  },
+  {
+   "id": "izuhakone-railway",
+   "region": "izu",
+   "lat": 34.97909,
+   "lon": 138.95054,
+   "name": {
+    "en": "Izuhakone Railway Sunzu Line (Shuzenji Station)",
+    "ja": "伊豆箱根鉄道駿豆線",
+    "kana": "いずはこねてつどうすんずせん"
+   },
+   "chapter": "shuzenji"
+  },
+  {
+   "id": "shuzenji",
+   "region": "izu",
+   "lat": 34.97047,
+   "lon": 138.92753,
+   "name": {
+    "en": "Shuzenji Onsen",
+    "ja": "修善寺温泉",
+    "kana": "しゅぜんじおんせん"
+   },
+   "chapter": "shuzenji"
+  },
+  {
+   "id": "shuzenji-temple",
+   "region": "izu",
+   "lat": 34.9715,
+   "lon": 138.92756,
+   "name": {
+    "en": "Shuzen-ji Temple",
+    "ja": "修禅寺",
+    "kana": "しゅぜんじ"
+   },
+   "chapter": "shuzenji"
+  },
+  {
+   "id": "hie-shrine",
+   "region": "izu",
+   "lat": 34.97167,
+   "lon": 138.92836,
+   "name": {
+    "en": "Hie Shrine, Shuzenji",
+    "ja": "日枝神社",
+    "kana": "ひえじんじゃ"
+   },
+   "chapter": "shuzenji"
+  },
+  {
+   "id": "chikurin-no-komichi",
+   "region": "izu",
+   "lat": 34.97047,
+   "lon": 138.92753,
+   "name": {
+    "en": "Bamboo Grove Path",
+    "ja": "竹林の小径",
+    "kana": "ちくりんのこみち"
+   },
+   "chapter": "shuzenji"
+  },
+  {
+   "id": "katsura-river",
+   "region": "izu",
+   "lat": 34.97047,
+   "lon": 138.92753,
+   "name": {
+    "en": "Katsura River",
+    "ja": "桂川",
+    "kana": "かつらがわ"
+   },
+   "chapter": "shuzenji"
+  },
+  {
+   "id": "marunouchi",
+   "region": "tokyo",
+   "lat": 35.6814,
+   "lon": 139.7658,
+   "name": {
+    "en": "Marunouchi and Gyoko-dori",
+    "ja": "丸の内",
+    "kana": "まるのうち"
+   },
+   "chapter": "neon-return"
+  },
+  {
+   "id": "akihabara",
+   "region": "tokyo",
+   "lat": 35.69833,
+   "lon": 139.77306,
+   "name": {
+    "en": "Akihabara",
+    "ja": "秋葉原",
+    "kana": "あきはばら"
+   },
+   "chapter": "neon-return"
+  },
+  {
+   "id": "asakusabashi",
+   "region": "tokyo",
+   "lat": 35.69579,
+   "lon": 139.78546,
+   "name": {
+    "en": "Asakusabashi",
+    "ja": "浅草橋",
+    "kana": "あさくさばし"
+   },
+   "chapter": "neon-return"
+  },
+  {
+   "id": "ginza",
+   "region": "tokyo",
+   "lat": 35.67122,
+   "lon": 139.76501,
+   "name": {
+    "en": "Ginza",
+    "ja": "銀座",
+    "kana": "ぎんざ"
+   },
+   "chapter": "neon-return"
+  },
+  {
+   "id": "tokyo-tower",
+   "region": "tokyo",
+   "lat": 35.65861,
+   "lon": 139.74556,
+   "name": {
+    "en": "Tokyo Tower",
+    "ja": "東京タワー",
+    "kana": "とうきょうたわー"
+   },
+   "chapter": "neon-return"
+  },
+  {
+   "id": "shiba-park",
+   "region": "tokyo",
+   "lat": 35.65639,
+   "lon": 139.74833,
+   "name": {
+    "en": "Shiba Park",
+    "ja": "芝公園",
+    "kana": "しばこうえん"
+   },
+   "chapter": "neon-return"
+  },
+  {
+   "id": "skytree",
+   "region": "tokyo",
+   "lat": 35.7101,
+   "lon": 139.8107,
+   "name": {
+    "en": "Tokyo Skytree",
+    "ja": "東京スカイツリー",
+    "kana": "とうきょうすかいつりー"
+   },
+   "chapter": "neon-return"
+  },
+  {
+   "id": "sumida",
+   "region": "tokyo",
+   "lat": 35.70972,
+   "lon": 139.80028,
+   "name": {
+    "en": "Sumida River (Asahi building, Azuma-bashi)",
+    "ja": "隅田川",
+    "kana": "すみだがわ"
+   },
+   "chapter": "neon-return"
+  },
+  {
+   "id": "sensoji",
+   "region": "tokyo",
+   "lat": 35.71472,
+   "lon": 139.79675,
+   "name": {
+    "en": "Senso-ji",
+    "ja": "浅草寺",
+    "kana": "せんそうじ"
+   },
+   "chapter": "neon-return"
+  },
+  {
+   "id": "denboin-dori",
+   "region": "tokyo",
+   "lat": 35.71284,
+   "lon": 139.79545,
+   "name": {
+    "en": "Denboin-dori",
+    "ja": "伝法院通り",
+    "kana": "でんぼういんどおり"
+   },
+   "chapter": "neon-return"
+  },
+  {
+   "id": "narita",
+   "region": "japan",
+   "lat": 35.76528,
+   "lon": 140.38556,
+   "name": {
+    "en": "Narita Airport",
+    "ja": "成田空港",
+    "kana": "なりたくうこう"
+   },
+   "chapter": "departure"
+  }
+ ]
+}
