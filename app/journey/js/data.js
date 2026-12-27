@@ -25,7 +25,7 @@ const shared = {};
 
 export async function loadShared() {
   if (shared.ready) return shared;
-  const [places, facts, factsStory, photos, route, map, covers] = await Promise.all([
+  const [places, facts, factsStory, photos, route, map, covers, quotes] = await Promise.all([
     realOrFixture('places.json'),
     realOrFixture('facts.json'),
     optional('facts-story.json'),
@@ -33,6 +33,7 @@ export async function loadShared() {
     optional('route.json'),
     optional('map.json'),
     optional('covers.json'),
+    FORCE_FIXTURE ? null : optional('quotes.json'),
   ]);
   Object.assign(shared, {
     ready: true,
@@ -42,6 +43,7 @@ export async function loadShared() {
     route: route || { legs: [], peaks: [], tokaido: [] },
     map,
     covers: covers?.chapters || {},
+    quotes: quotes || null,
     fixture: { places: places.fixture, facts: facts.fixture },
   });
   return shared;
@@ -74,11 +76,23 @@ export async function loadLangExtras(lang) {
   }
 }
 
+const langFile = (name, lang) => (HIDDEN_DIRS[lang] ? `${HIDDEN_DIRS[lang]}/${name}.${lang}.json` : `${name}.${lang}.json`);
+
+const verifications = {};
+
+export async function loadVerification(lang) {
+  if (lang in verifications) return verifications[lang];
+  const own = FORCE_FIXTURE ? null : await optional(langFile('verification', lang));
+  if (own) verifications[lang] = { data: own, lang };
+  else verifications[lang] = lang === 'en' || FORCE_FIXTURE ? null : await loadVerification('en');
+  return verifications[lang];
+}
+
 const stories = {};
 
 export async function loadStory(lang) {
   if (stories[lang]) return stories[lang];
-  const real = FORCE_FIXTURE ? null : await optional(HIDDEN_DIRS[lang] ? `${HIDDEN_DIRS[lang]}/story.${lang}.json` : `story.${lang}.json`);
+  const real = FORCE_FIXTURE ? null : await optional(langFile('story', lang));
   const realEn = FORCE_FIXTURE || real || lang === 'en' ? null : await optional('story.en.json');
   if (real) stories[lang] = { story: real, fixture: false };
   else if (realEn) stories[lang] = { story: realEn, fixture: false, fallback: 'en' };

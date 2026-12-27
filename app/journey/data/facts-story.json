@@ -295,8 +295,8 @@
       "ja": "E席でお願いします"
     },
     "text": {
-      "en": "On the Tokaido Shinkansen, Mount Fuji is on the side of the E seats: on the right when heading west towards Kyoto and on the left when heading back to Tokyo. The best stretch is between Mishima and Shin-Fuji, where the whole mountain appears from behind Mount Ashitaka.",
-      "ja": "東海道新幹線では、富士山はE席の側に見える。京都方面へ西に向かうときは右側、東京へ戻るときは左側だ。いちばんの見どころは三島と新富士のあいだで、愛鷹山の陰から山の全体が姿を現す。"
+      "en": "On the Tokaido Shinkansen, Mount Fuji is seen from the E-seat side. The best stretch is between Mishima and Shin-Fuji, where the whole mountain appears from behind Mount Ashitaka.",
+      "ja": "東海道新幹線では、富士山はE席の側に見える。いちばんの見どころは三島と新富士のあいだで、愛鷹山の陰から山の全体が姿を現す。"
     },
     "ja": "E席",
     "romaji": "E-seki",
@@ -567,8 +567,8 @@
       "ja": "居場所を勝ち取った浜"
     },
     "text": {
-      "en": "Fujisan was inscribed as a World Heritage Site in June 2013 as 'sacred place and source of artistic inspiration', with 25 component sites. UNESCO's advisers had recommended leaving out Miho no Matsubara, 45 km from the summit; Japan argued its cultural value and the pine beach stayed in.",
-      "ja": "富士山は2013年6月、「信仰の対象と芸術の源泉」として、25の構成資産とともに世界遺産に登録された。ユネスコの諮問機関は山頂から45km離れた三保松原の除外を勧告したが、日本はその文化的価値を主張し、松の浜は登録に残った。"
+      "en": "Fujisan was inscribed as a World Heritage Site in June 2013 as 'sacred place and source of artistic inspiration'; the bid named 25 locations in the Fuji area, the summit among them. UNESCO's advisers had recommended leaving out Miho no Matsubara, 45 km from the mountain; Japan argued its cultural value and the pine beach stayed in.",
+      "ja": "富士山は2013年6月、「信仰の対象と芸術の源泉」として世界遺産に登録された。推薦には、山頂を含む富士山一帯の25か所が挙げられていた。ユネスコの諮問機関は富士山から45km離れた三保松原の除外を勧告したが、日本はその文化的価値を主張し、松の浜は登録に残った。"
     },
     "ja": "富士山・三保松原",
     "romaji": "Fujisan, Miho no Matsubara",
@@ -693,7 +693,7 @@
     "romaji": "Shuzen-ji",
     "source": {
       "label": "JNTO: Shuzenji Temple",
-      "url": "https://www.japan.travel/spot/1287/"
+      "url": "https://www.japan.travel/en/spot/1287/"
     }
   },
   "s-tokko": {
@@ -720,11 +720,11 @@
       "ja": "ここで死にかけた文豪"
     },
     "text": {
-      "en": "In August 1910 Natsume Soseki, one of Japan's best-loved novelists, went to the Shuzenji hot springs to recover from illness. There he coughed up blood and fell critically ill; Japanese literary history remembers the episode as the 'great illness of Shuzenji'.",
-      "ja": "1910年8月、日本でもっとも愛される作家のひとり、夏目漱石は病気療養のため修善寺温泉を訪れた。そこで吐血して危篤に陥る。日本の文学史はこの出来事を「修善寺の大患」として記憶している。"
+      "en": "In August 1910 Natsume Soseki, one of Japan's best-loved novelists, went to the Shuzenji hot springs to recover from illness. There he coughed up blood and fell critically ill.",
+      "ja": "1910年8月、日本でもっとも愛される作家のひとり、夏目漱石は病気療養のため修善寺温泉を訪れた。そこで吐血し、危篤に陥った。"
     },
-    "ja": "修善寺の大患",
-    "romaji": "Shuzenji no taikan",
+    "ja": "夏目漱石",
+    "romaji": "Natsume Soseki",
     "source": {
       "label": "Tohoku University Library: Natsume Soseki chronology",
       "url": "https://www.library.tohoku.ac.jp/en/collections/soseki/chronology.html"
@@ -937,15 +937,15 @@
   "s-skytree-light": {
     "spot": "skytree",
     "title": {
-      "en": "Musashi, Iki and Miyabi",
-      "ja": "武蔵、粋、雅"
+      "en": "Six, three, four: Musashi",
+      "ja": "六・三・四で武蔵"
     },
     "text": {
-      "en": "The height of 634 m was chosen to be easy to remember: 6-3-4 reads mu-sa-shi, Musashi, the old name of the province. Skytree's standard lighting schemes are the sky-blue Iki, 'chic', the purple Miyabi, 'elegance', and since 2017 Nobori; the evening of these photographs it wore Christmas green, red and gold instead.",
-      "ja": "高さ634mは、覚えやすさで選ばれた。6・3・4で「む・さ・し」、この地方の旧国名・武蔵だ。スカイツリーの通常のライティングは、空色の「粋」、紫の「雅」、そして2017年からの「幟（のぼり）」。これらの写真を撮った夜は、代わりにクリスマスの緑と赤と金をまとっていた。"
+      "en": "The height of 634 m was chosen to be easy to remember: 6-3-4 reads mu-sa-shi, Musashi, the old name of the province.",
+      "ja": "高さ634mは、覚えやすさで選ばれた。6・3・4で「む・さ・し」、この地方の旧国名・武蔵だ。"
     },
-    "ja": "武蔵・粋・雅",
-    "romaji": "Musashi, Iki, Miyabi",
+    "ja": "武蔵",
+    "romaji": "Musashi",
     "source": {
       "label": "Tokyo Skytree official site: specifications",
       "url": "https://en.tokyo-skytree.jp/about/spec/"

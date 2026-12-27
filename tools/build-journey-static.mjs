@@ -168,6 +168,8 @@ export function loadData() {
     photoIndex: readJson('photo-index.json'),
     map: optionalJson('map.json'),
     covers: optionalJson('covers.json')?.chapters || {},
+    quotes: optionalJson('quotes.json'),
+    verification: optionalJson('verification.en.json'),
   };
 }
 
@@ -177,21 +179,23 @@ export async function renderStatic(overrides = {}) {
   const { setPhotoBase } = await import('../app/journey/js/data.js');
   const { uiStrings } = await import('../app/journey/js/i18n.js');
   const { plain } = await import('../app/journey/js/markup.js');
+  const { AUTHOR } = await import('../app/journey/js/article.js');
   const data = { ...loadData(), ...overrides };
   const ui = uiStrings('en', data.story.ui);
-  const shared = { places: data.places, facts: data.facts, photos: data.photoIndex.photos, map: data.map, covers: data.covers };
+  const shared = { places: data.places, facts: data.facts, photos: data.photoIndex.photos, map: data.map, covers: data.covers, quotes: data.quotes };
+  const verification = data.verification ? { data: data.verification, lang: 'en' } : null;
   const heroEl = new MiniElement('section');
   const storyEl = new MiniElement('main');
   setPhotoBase(PHOTO_BASE);
   try {
-    renderArticle({ story: data.story, shared, lang: 'en', ui, notice: null, heroEl, storyEl, staticHtml: true });
+    renderArticle({ story: data.story, shared, lang: 'en', ui, notice: null, heroEl, storyEl, staticHtml: true, verification });
   } finally {
     setPhotoBase(null);
   }
   return {
     hero: childrenHtml(heroEl, 1).slice(1),
     story: childrenHtml(storyEl, 3).slice(1),
-    meta: metaHtml(data, plain),
+    meta: metaHtml(data, plain, AUTHOR),
   };
 }
 
@@ -206,7 +210,7 @@ function shareAlt(story, id) {
   return '';
 }
 
-function metaHtml({ story, photoIndex }, plain) {
+function metaHtml({ story, photoIndex }, plain, author) {
   const share = photoIndex.share;
   if (!share) throw new Error('photo-index.json has no share image: run python tools/build-journey-photos.py');
   const title = plain(story.title);
@@ -223,6 +227,7 @@ function metaHtml({ story, photoIndex }, plain) {
     datePublished: PUBLISHED,
     inLanguage: 'en',
     mainEntityOfPage: PAGE_URL,
+    author: { '@type': 'Person', name: author.name, url: author.url },
     publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE + '/', logo: { '@type': 'ImageObject', url: `${SITE}/icons/icon-512.png` } },
   };
   return [

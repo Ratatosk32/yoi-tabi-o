@@ -1,23 +1,25 @@
 import { h, clear } from './dom.js';
 import { fill } from './i18n.js';
+import { quoteFigure } from './verify.js';
 
 const pop = () => document.getElementById('popover');
 let opener = null;
 
-export function factBody(fact, n, ui, lang) {
+export function factBody(fact, n, ui, lang, quote = null) {
   const t = (field) => (fact[field] && (fact[field][lang] || fact[field].en)) || '';
   return [
     h('p.fc-title', { id: 'pop-title' }, t('title')),
     h('p.fc-text', t('text')),
     fact.ja ? h('p.fc-term', h('span.k', { lang: 'ja' }, fact.ja), fact.romaji && lang !== 'ja' ? h('span.r', fact.romaji) : null) : null,
+    quoteFigure(quote, ui, lang),
     fact.source?.url ? h('p.fc-source', h('a', { href: fact.source.url, target: '_blank', rel: 'noopener' }, `${ui.source}: ${fact.source.label || new URL(fact.source.url).hostname}`)) : null,
   ];
 }
 
-export function openFact(btn, fact, n, ui, lang) {
+export function openFact(btn, fact, n, ui, lang, quote = null) {
   show(btn, 'fact', ui, [
     h('span.fc-num.seal-mini', { 'aria-hidden': 'true', style: { fontSize: '1.4rem' } }, String(n)),
-    ...factBody(fact, n, ui, lang),
+    ...factBody(fact, n, ui, lang, quote),
   ], fill(ui.fact, { n }));
 }
 

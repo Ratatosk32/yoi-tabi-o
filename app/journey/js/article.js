@@ -4,6 +4,9 @@ import { fill } from './i18n.js';
 import { figure, gallery, image, resetPhotos } from './photos.js';
 import { factBody, openFact, openTerm } from './popover.js';
 import { photoUrl } from './data.js';
+import { quoteIndex, quoteFigure, verificationSection } from './verify.js';
+
+export const AUTHOR = { name: 'Oleksii Stavriianov', url: 'https://www.linkedin.com/in/oleksiistavriianov/' };
 
 const DIGITS = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九'];
 
@@ -14,7 +17,7 @@ export function kanjiNumber(n) {
   return (tens > 1 ? DIGITS[tens] : '') + '十' + DIGITS[n % 10];
 }
 
-export function renderArticle({ story, shared, lang, ui, notice, heroEl, storyEl, staticHtml = false }) {
+export function renderArticle({ story, shared, lang, ui, notice, heroEl, storyEl, staticHtml = false, verification = null }) {
   const facts = shared.facts;
   const photos = shared.photos;
   const order = [];
@@ -25,9 +28,10 @@ export function renderArticle({ story, shared, lang, ui, notice, heroEl, storyEl
   };
   const spotByJa = new Map(shared.places.spots.map((s) => [s.name?.ja, s.id]));
   const referenced = new Set();
+  const quotes = quoteIndex(shared.quotes);
 
   const ctx = {
-    lang, ui, photos, facts,
+    lang, ui, photos, facts, quotes,
     static: staticHtml,
     eager: true,
     factNumber: numberOf,
@@ -42,7 +46,7 @@ export function renderArticle({ story, shared, lang, ui, notice, heroEl, storyEl
         return h('a.fm', { href: '#fn-' + n, id: first ? 'fnref-' + n : null, 'aria-label': `${fill(ui.fact, { n })}: ${title}`, dataset: { fact: id } }, String(n));
       }
       const btn = h('button.fm', { type: 'button', 'aria-label': `${fill(ui.fact, { n })}: ${title}`, 'aria-haspopup': 'dialog', 'aria-expanded': 'false', dataset: { fact: id } }, String(n));
-      btn.addEventListener('click', () => openFact(btn, fact, n, ui, lang));
+      btn.addEventListener('click', () => openFact(btn, fact, n, ui, lang, quotes.fact(id)));
       return btn;
     },
     openTerm: (btn, data) => openTerm(btn, data, ui, lang),
@@ -94,7 +98,9 @@ export function renderArticle({ story, shared, lang, ui, notice, heroEl, storyEl
     chapters.push({ id: ch.id, el: section, region: ch.region, spot: ch.spot, title: plain(ch.title), kicker: kickerText(ch, ci, ui), index: ci });
   });
 
-  storyEl.append(colophon(order, facts, shared, ui, lang, ctx.inline, staticHtml));
+  const checked = verificationSection(verification, ctx);
+  if (checked) storyEl.append(checked);
+  storyEl.append(colophon(order, facts, shared, ui, lang, ctx.inline, staticHtml, quotes));
   return { chapters };
 }
 
@@ -127,6 +133,7 @@ function menuBoard(group, ctx) {
               b.title ? h('span.menu-title', ctx.inline(b.title)) : null))),
         h('div.menu-body',
           b.text ? h('p.note-text', ctx.inline(b.text)) : null,
+          quoteFigure(ctx.quotes.source(b.source?.url), ctx.ui, ctx.lang),
           source(b)))))));
 }
 
@@ -159,7 +166,7 @@ function renderBlock(block, ctx, lead) {
       const n = ctx.factNumber(block.id);
       return h('aside.fact-card', { dataset: { label: ctx.ui.factLabel, fact: block.id }, 'aria-label': fill(ctx.ui.fact, { n }) },
         h('span.fc-num.seal-mini', { 'aria-hidden': 'true', style: { fontSize: '1.4rem' } }, String(n)),
-        ...factBody(fact, n, ctx.ui, ctx.lang).map((el) => { if (el && el.id === 'pop-title') el.removeAttribute('id'); return el; }));
+        ...factBody(fact, n, ctx.ui, ctx.lang, ctx.quotes.fact(block.id)).map((el) => { if (el && el.id === 'pop-title') el.removeAttribute('id'); return el; }));
     }
     case 'tip': return h('aside.tip', { 'aria-label': block.title || ctx.ui.ifYouGo },
       h('p.tip-title', h('span.seal-mini', { 'aria-hidden': 'true', lang: 'ja' }, '旅'), block.title || ctx.ui.ifYouGo),
@@ -171,6 +178,7 @@ function renderBlock(block, ctx, lead) {
         block.about ? h('span.note-about', plain(block.about)) : null),
       block.title ? h('p.note-title', ctx.inline(block.title)) : null,
       block.text ? h('p.note-text', ctx.inline(block.text)) : null,
+      quoteFigure(ctx.quotes.source(block.source?.url), ctx.ui, ctx.lang),
       block.source?.url ? h('p.note-source', h('a', { href: block.source.url, target: '_blank', rel: 'noopener' }, `${ctx.ui.source}: ${block.source.label || new URL(block.source.url).hostname}`)) : null);
     case 'h3': return h('h3.para-head', ctx.inline(block.text));
     default: return null;
@@ -203,23 +211,26 @@ function hero(story, photos, ui, lang, words) {
       story.kicker ? h('p.hero-kicker', story.kicker) : null,
       h('h1.hero-title', plain(story.title)),
       story.subtitle ? h('p.hero-sub', plain(story.subtitle)) : null,
-      h('p.hero-meta', story.dates ? h('span', story.dates) : null, ui.readTimeFixed ? h('span', ui.readTimeFixed) : words > 200 ? h('span', fill(ui.readTime, { n: minutes })) : null)),
+      h('p.hero-meta',
+        story.dates ? h('span', story.dates) : null,
+        ui.readTimeFixed ? h('span', ui.readTimeFixed) : words > 200 ? h('span', fill(ui.readTime, { n: minutes })) : null)),
     h('a.hero-scroll', { href: '#story', 'aria-label': ui.scrollHint }, '↓'),
   ];
 }
 
-function colophon(order, facts, shared, ui, lang, inlineText, staticHtml) {
+function colophon(order, facts, shared, ui, lang, inlineText, staticHtml, quotes) {
   const t = (f, k) => (f[k] && (f[k][lang] || f[k].en)) || '';
   const sources = order.map((id, i) => ({ fact: facts[id], n: i + 1 })).filter(({ fact }) => fact?.source?.url);
   const link = (f) => h('a', { href: f.source.url, target: '_blank', rel: 'noopener' }, f.source.label || f.source.url);
   const entry = ({ fact: f, n }) => (staticHtml
-    ? h('li', { id: 'fn-' + n, value: String(n) }, h('strong', t(f, 'title')), '. ', t(f, 'text'), ' ', ui.source, ': ', link(f), ' ', h('a.fn-back', { href: '#fnref-' + n, 'aria-label': ui.backToText }, '↩'))
+    ? h('li', { id: 'fn-' + n, value: String(n) }, h('strong', t(f, 'title')), '. ', t(f, 'text'), ' ', ui.source, ': ', link(f), ' ', h('a.fn-back', { href: '#fnref-' + n, 'aria-label': ui.backToText }, '↩'), quoteFigure(quotes.fact(order[n - 1]), ui, lang))
     : h('li', t(f, 'title'), ' — ', link(f)));
   const mapCredits = shared.map?.attribution || [];
   return h('footer.colophon',
     sources.length ? [h('h2', ui.sources), h('ol', sources.map(entry))] : null,
     h('h2', ui.credits),
     h('p', ui.photoCredit),
+    h('p.credit-author', `${ui.creditPhotos}: `, h('a', { href: AUTHOR.url, target: '_blank', rel: 'noopener' }, AUTHOR.name)),
     mapCredits.map((c) => h('p', c.url ? h('a', { href: c.url, target: '_blank', rel: 'noopener' }, c.label) : c.label)),
     ui.end ? h('div.end-line', h('p.end-text', inlineText(ui.end)), ui.endJa ? h('p.end-ja', { lang: 'ja' }, ui.endJa) : null) : null,
     h('div.end-seal', { 'aria-hidden': 'true' }, h('span.seal-mini', { lang: 'ja' }, '終')),

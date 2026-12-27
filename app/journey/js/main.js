@@ -214,6 +214,7 @@ function toggleLarge() {
 async function render(lang, keep) {
   app.rendering = true;
   const { story, fixture, fallback } = await loadStory(lang);
+  const verification = null;
   app.lang = lang;
   app.story = story;
   app.ui = uiStrings(lang, fallback ? null : story.ui);
@@ -224,7 +225,7 @@ async function render(lang, keep) {
   const anchor = app.prerendered ? readAnchor() : null;
   const heroEl = document.createElement('section');
   const storyEl = document.createElement('main');
-  const { chapters } = renderArticle({ story, shared: app.shared, lang: fallback || lang, ui: app.ui, notice: fixture || app.shared.fixture.facts || app.shared.fixture.places ? app.ui.placeholder : fallback ? app.ui.translationPending : null, heroEl, storyEl });
+  const { chapters } = renderArticle({ story, shared: app.shared, lang: fallback || lang, ui: app.ui, notice: fixture || app.shared.fixture.facts || app.shared.fixture.places ? app.ui.placeholder : fallback ? app.ui.translationPending : null, heroEl, storyEl, verification });
   if (app.prerendered) adoptImages([heroEl, storyEl], [els.hero, els.story]);
   els.hero.replaceChildren(...heroEl.childNodes);
   els.story.replaceChildren(...storyEl.childNodes);

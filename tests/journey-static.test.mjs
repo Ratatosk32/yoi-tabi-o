@@ -48,7 +48,14 @@ test('journey static: sharing metadata and JSON-LD Article', () => {
   assert.equal(ld.datePublished, '2026-12-27');
   assert.equal(ld.inLanguage, 'en');
   assert.ok(ld.headline && ld.description && ld.image[0].endsWith(share.file));
-  assert.ok(ld.publisher.name && !ld.author);
+  assert.equal(ld.publisher['@type'], 'Organization');
+  assert.ok(ld.publisher.name && ld.publisher.url);
+  assert.deepEqual(ld.author, { '@type': 'Person', name: 'Oleksii Stavriianov', url: 'https://www.linkedin.com/in/oleksiistavriianov/' });
+});
+
+test('journey static: the colophon credits the photographs with a link that opens in a new tab', () => {
+  const colophon = between(page, 'story').split('<footer class="colophon">')[1];
+  assert.match(colophon, /<p class="credit-author">Photographs and direction: <a href="https:\/\/www\.linkedin\.com\/in\/oleksiistavriianov\/" target="_blank" rel="noopener">Oleksii Stavriianov<\/a><\/p>/);
 });
 
 test('journey static: a menu board is one article per dish, not a numbered list', () => {
@@ -82,4 +89,38 @@ test('journey static: an added chapter id renders with its own seal, spot and co
   const uncovered = bare.story.split('<section class="chapter" id="ch-tokyo-again-late"')[1].split('</section>')[0];
   if (opener) assert.match(uncovered, new RegExp(`<figure class="ph ch-cover[^"]*" data-photo="${opener}">`));
   else assert.doesNotMatch(uncovered, /ch-cover/);
+});
+
+test('journey static: source quotes and the "how it was checked" box render when their files exist, and nothing renders without them', async () => {
+  const firstFact = [...JSON.stringify(data.story).matchAll(/\{fact:([\w-]+)\}/g)].map((m) => m[1]).find((id) => data.facts[id]);
+  const aside = data.story.chapters.flatMap((c) => c.blocks).find((b) => b.type === 'aside' && b.source?.url);
+  const quotes = {
+    checked: '2026-12-27',
+    facts: { [firstFact]: { text: '池の名は不忍池', lang: 'ja', en: 'The pond is called Shinobazu', url: data.facts[firstFact].source.url } },
+    asides: { [aside.source.url]: { text: 'A short verbatim line from the page', lang: 'en', url: aside.source.url } },
+  };
+  const verification = {
+    title: 'How this story was checked', intro: 'Every claim was opened at its source.',
+    stats: [{ value: '249', label: 'claims checked' }, { value: '12', label: 'corrected' }],
+    steps: [{ role: 'Researcher', text: 'Opened each source.' }, { role: 'Editor', text: 'Read it again.' }],
+    caught: [{ claim: 'The pond is a lake', verdict: 'It is a pond', detail: 'The city site says pond.' }],
+    limits: 'Sources can be wrong too.',
+  };
+  const rendered = await renderStatic({ quotes, verification });
+  const story = rendered.story.replace(/>\s+</g, '><');
+  const { hero } = rendered;
+  assert.match(story, /<figure class="quote"><blockquote cite="[^"]+"><p class="quote-text" lang="ja">池の名は不忍池<\/p><p class="quote-en" lang="en">The pond is called Shinobazu<\/p><\/blockquote><figcaption class="quote-meta">Quoted from the source · checked 27 Dec 2026<\/figcaption><\/figure>/);
+  const footnote = story.split('<li id="fn-1"')[1].split('</li>')[0];
+  assert.match(footnote, /class="quote-text" lang="ja">池の名は不忍池/, 'the static sources list carries the quote');
+  assert.ok(story.includes('<p class="quote-text" lang="en">A short verbatim line from the page</p>'), 'aside quote');
+  const box = story.split('<section class="checked" id="how-checked"')[1]?.split('</section>')[0] || '';
+  assert.ok(box, 'how-checked section');
+  assert.ok(story.indexOf('id="how-checked"') < story.indexOf('<footer class="colophon">'), 'the box sits before the sources');
+  assert.match(box, /<span class="hc-num">249<\/span>/);
+  assert.equal(box.split('<span class="hc-seal">').length - 1, 2);
+  assert.match(box, /<p class="hc-claim"><s>The pond is a lake<\/s><\/p>/);
+  assert.match(box, /Sources can be wrong too\./);
+  assert.doesNotMatch(hero, /how-checked/);
+  const bare = await renderStatic({ quotes: null, verification: null });
+  assert.doesNotMatch(bare.story + bare.hero, /how-checked|class="quote"/);
 });

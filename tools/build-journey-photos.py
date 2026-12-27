@@ -120,6 +120,25 @@ def correct(image):
     return ImageEnhance.Color(image).enhance(1.05)
 
 
+def balance(image, fix):
+    gain = 2 ** fix.get("exposure", 0)
+    warmth = fix.get("warmth", 0)
+    tint = fix.get("tint", 0)
+    if gain == 1 and not warmth and not tint:
+        return image
+    gains = (gain * (1 + warmth), gain * (1 - tint), gain * (1 - warmth))
+    return image.point([max(0, min(255, round(v * g))) for g in gains for v in range(256)])
+
+
+def tone(image, fix):
+    image = balance(image, fix)
+    if fix.get("contrast"):
+        image = ImageEnhance.Contrast(image).enhance(fix["contrast"])
+    if fix.get("saturation"):
+        image = ImageEnhance.Color(image).enhance(fix["saturation"])
+    return image
+
+
 def target_size(w, h, long_edge, wide_short):
     ratio = max(w, h) / min(w, h)
     if ratio >= WIDE_RATIO:
@@ -140,7 +159,7 @@ def prepared(entry, fix):
     with Image.open(Path(entry["file"])) as raw:
         upright = ImageOps.exif_transpose(raw)
         upright.info["icc_profile"] = raw.info.get("icc_profile")
-        return correct(trim(level(to_srgb(upright), fix.get("level", 0)), fix.get("crop")))
+        return tone(correct(trim(level(to_srgb(upright), fix.get("level", 0)), fix.get("crop"))), fix)
 
 
 def build(entry, fix):

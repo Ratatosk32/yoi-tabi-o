@@ -7,15 +7,15 @@
     },
     "old-edo": {
       "id": "P003",
-      "focus": "50% 55%"
+      "focus": "40% 50%"
     },
     "rails": {
       "id": "P180",
-      "focus": "50% 55%"
+      "focus": "50% 80%"
     },
     "kyoto-gates": {
       "id": "P025",
-      "focus": "50% 45%"
+      "focus": "50% 30%"
     },
     "nara-deer": {
       "id": "P037",
@@ -23,7 +23,7 @@
     },
     "arashiyama": {
       "id": "P057",
-      "focus": "50% 50%"
+      "focus": "50% 80%"
     },
     "nihondaira": {
       "id": "P062",

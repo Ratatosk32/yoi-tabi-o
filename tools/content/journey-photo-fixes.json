@@ -1,17 +1,87 @@
 {
-  "why": "Global corrections per photo, applied by tools/build-journey-photos.py. level: degrees to rotate clockwise to make a tilted sea horizon or shoreline level; the frame is then cropped to the largest centred rectangle of the same aspect ratio, so no blank corners. Measured on the far shoreline against a level guide. crop: [left, top, right, bottom] as fractions of the levelled frame to keep (framing only, content unchanged).",
+  "why": "Per-photo classic, non-generative corrections applied by tools/build-journey-photos.py to the whole frame; content is never altered, only framed and toned. level: degrees to rotate clockwise to make a tilted sea horizon or shoreline level; the frame is then cropped to the largest centred rectangle of the same aspect ratio, so no blank corners. Measured on the far shoreline against a level guide. crop: [left, top, right, bottom] as fractions of the levelled frame to keep (framing only: dead foreground, blown or empty sky, edge fragments). Global tone, applied uniformly to every pixel after the pipeline's standard gentle correction: exposure in EV stops (gain 2^exposure); warmth w scales red by 1+w and blue by 1-w (white balance towards amber); tint t scales green by 1-t (white balance towards magenta, to neutralise a green or cyan cast); contrast and saturation are PIL ImageEnhance factors (1 = unchanged). The reason for each photo's entry is listed in D:/japan-journey/brief/PHOTO-EDIT-REPORT.md.",
   "photos": {
-    "P076": {
-      "level": 3.4
+    "P001": {
+      "crop": [
+        0,
+        0,
+        1,
+        0.87
+      ]
+    },
+    "P003": {
+      "crop": [
+        0,
+        0.18,
+        1,
+        1
+      ]
+    },
+    "P008": {
+      "warmth": 0.04,
+      "tint": 0.04
+    },
+    "P027": {
+      "crop": [
+        0,
+        0,
+        1,
+        0.86
+      ]
+    },
+    "P060": {
+      "crop": [
+        0,
+        0,
+        1,
+        0.86
+      ]
+    },
+    "P061": {
+      "crop": [
+        0,
+        0,
+        1,
+        0.76
+      ]
     },
     "P071": {
       "level": 2.4
     },
+    "P076": {
+      "level": 3.4
+    },
+    "P092": {
+      "crop": [
+        0,
+        0,
+        1,
+        0.88
+      ]
+    },
     "P107": {
-      "level": 1.0
+      "level": 1.0,
+      "warmth": 0.02,
+      "tint": 0.03
     },
     "P108": {
       "level": 1.2
+    },
+    "P173": {
+      "crop": [
+        0,
+        0.06,
+        1,
+        0.91
+      ]
+    },
+    "P174": {
+      "crop": [
+        0,
+        0.15,
+        1,
+        1
+      ]
     },
     "P178": {
       "crop": [

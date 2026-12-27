@@ -94,3 +94,80 @@ test('hidden Russian story, when present, mirrors the English chapters', () => {
   if (!ru || !en) return;
   assert.deepEqual(ru.chapters.map((c) => c.id), en.chapters.map((c) => c.id));
 });
+
+const CHAR_COUNTED = new Set(['ja', 'zh']);
+
+function quoteLength(text, lang) {
+  const clean = String(text || '').trim();
+  if (CHAR_COUNTED.has(String(lang || '').split('-')[0])) return { count: Array.from(clean.replace(/\s+/g, '')).length, limit: 45, unit: 'characters' };
+  return { count: clean ? clean.split(/\s+/).length : 0, limit: 15, unit: 'words' };
+}
+
+function quoteProblems(where, q) {
+  const out = [];
+  if (!q || typeof q !== 'object') return [`${where}: not an object`];
+  if (typeof q.text !== 'string' || !q.text.trim()) out.push(`${where}: empty text`);
+  if (typeof q.lang !== 'string' || !/^[a-z]{2,3}(-[A-Za-z0-9]+)*$/.test(q.lang)) out.push(`${where}: lang "${q.lang}"`);
+  const { count, limit, unit } = quoteLength(q.text, q.lang);
+  if (count > limit) out.push(`${where}: ${count} ${unit}, limit ${limit}`);
+  if (q.lang && !q.lang.startsWith('en') && !(typeof q.en === 'string' && q.en.trim())) out.push(`${where}: a ${q.lang} quote needs an English rendering`);
+  if ('en' in q && typeof q.en !== 'string') out.push(`${where}: en is not text`);
+  if (!/^https?:\/\//.test(q.url || '')) out.push(`${where}: url`);
+  return out;
+}
+
+test('journey quotes: the length rule counts words in spaced languages and characters in Japanese', () => {
+  assert.deepEqual(quoteLength('one two three', 'en'), { count: 3, limit: 15, unit: 'words' });
+  assert.ok(quoteLength(Array(16).fill('w').join(' '), 'en').count > 15);
+  assert.ok(quoteLength(Array(15).fill('w').join(' '), 'fr').count <= 15);
+  assert.deepEqual(quoteLength('不忍池は上野恩賜公園の南にある池', 'ja'), { count: 16, limit: 45, unit: 'characters' });
+  assert.ok(quoteLength('あ'.repeat(46), 'ja').count > 45);
+  assert.deepEqual(quoteProblems('x', { text: 'a b', lang: 'ja', url: 'https://example.org' }), ['x: a ja quote needs an English rendering']);
+});
+
+test('journey quotes: quotes.json, when present, quotes known facts and aside sources within the length limits', () => {
+  const quotes = optional('quotes.json');
+  if (!quotes) return;
+  assert.match(quotes.checked || '', /^\d{4}-\d{2}-\d{2}$/, 'checked is an ISO date');
+  assert.ok(!Number.isNaN(Date.parse(quotes.checked)), 'checked is a real date');
+  const asideUrls = new Set(stories.flatMap((s) => s.chapters.flatMap((c) => c.blocks.filter((b) => b.type === 'aside' && b.source?.url).map((b) => b.source.url))));
+  const problems = [];
+  for (const [id, q] of Object.entries(quotes.facts || {})) {
+    if (!facts[id]) problems.push(`facts.${id}: unknown fact id`);
+    problems.push(...quoteProblems(`facts.${id}`, q));
+  }
+  for (const [url, q] of Object.entries(quotes.asides || {})) {
+    if (!asideUrls.has(url)) problems.push(`asides[${url}]: no aside cites this url`);
+    problems.push(...quoteProblems(`asides[${url}]`, q));
+  }
+  assert.deepEqual(problems, []);
+});
+
+const VERIFICATION_FILES = { en: 'verification.en.json', ja: 'verification.ja.json', ru: 'ru/verification.ru.json' };
+
+function verificationProblems(lang, v) {
+  const out = [];
+  const text = (where, value) => { if (typeof value !== 'string' || !value.trim()) out.push(`${lang}: ${where} is not text`); };
+  text('title', v.title);
+  text('intro', v.intro);
+  text('limits', v.limits);
+  const rows = { stats: ['value', 'label'], steps: ['role', 'text'], caught: ['claim', 'verdict', 'detail'] };
+  for (const [key, fields] of Object.entries(rows)) {
+    if (!Array.isArray(v[key]) || !v[key].length) { out.push(`${lang}: ${key} is not a non-empty list`); continue; }
+    v[key].forEach((row, i) => fields.forEach((f) => text(`${key}[${i}].${f}`, row?.[f])));
+  }
+  return out;
+}
+
+test('journey verification: each language file has the methods-box shape and matches the English one row for row', () => {
+  const files = Object.fromEntries(Object.entries(VERIFICATION_FILES).map(([lang, f]) => [lang, optional(f)]).filter(([, v]) => v));
+  const problems = Object.entries(files).flatMap(([lang, v]) => verificationProblems(lang, v));
+  assert.deepEqual(problems, []);
+  if (!files.en) {
+    assert.equal(Object.keys(files).length, 0, 'translations of the verification box need the English file');
+    return;
+  }
+  for (const [lang, v] of Object.entries(files)) {
+    for (const key of ['stats', 'steps', 'caught']) assert.equal(v[key].length, files.en[key].length, `${lang}: ${key} rows match English`);
+  }
+});
