@@ -35,6 +35,7 @@ const DEFAULT_UI = {
     nextPhoto: 'Next photo',
     ifYouGo: 'If you go',
     sources: 'Sources',
+    backToText: 'Back to the text',
     credits: 'Credits',
     photoCredit: 'All photographs were taken on the journey. Colour and exposure corrected only; nothing added or removed.',
     scrollHint: 'Begin the story',
@@ -75,6 +76,7 @@ const DEFAULT_UI = {
     nextPhoto: '次の写真',
     ifYouGo: '旅のヒント',
     sources: '出典一覧',
+    backToText: '本文に戻る',
     credits: 'クレジット',
     photoCredit: '写真はすべて旅の途中で撮影したものです。明るさと色の補正のみで、何も加えたり消したりしていません。',
     scrollHint: '読み始める',
@@ -95,6 +97,11 @@ export const HIDDEN_LANGS = [
 export function hiddenLang() {
   const wanted = new URLSearchParams(location.search).get('lang');
   return HIDDEN_LANGS.some((l) => l.id === wanted) ? wanted : null;
+}
+
+export function urlLang() {
+  const wanted = new URLSearchParams(location.search).get('lang');
+  return LANGS.some((l) => l.id === wanted) ? wanted : null;
 }
 
 export function savedLang() {

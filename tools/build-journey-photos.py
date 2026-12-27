@@ -25,6 +25,8 @@ WIDE_LARGE_SHORT = 1000
 WIDE_SMALL_SHORT = 420
 LARGE_QUALITY = 66
 SMALL_QUALITY = 70
+SHARE_SIZE = (1200, 630)
+SHARE_QUALITY = 84
 SRGB = ImageCms.createProfile("sRGB")
 
 
@@ -104,6 +106,14 @@ def level(image, degrees):
     return turned.crop((left, top, left + cw, top + ch))
 
 
+def trim(image, box):
+    if not box:
+        return image
+    w, h = image.size
+    left, top, right, bottom = box
+    return image.crop((round(w * left), round(h * top), round(w * right), round(h * bottom)))
+
+
 def correct(image):
     image = gentle_levels(image)
     image = ImageEnhance.Contrast(image).enhance(1.03)
@@ -126,12 +136,15 @@ def save_webp(image, size, path, quality):
     return path.stat().st_size
 
 
-def build(entry, fix):
-    source = Path(entry["file"])
-    with Image.open(source) as raw:
+def prepared(entry, fix):
+    with Image.open(Path(entry["file"])) as raw:
         upright = ImageOps.exif_transpose(raw)
         upright.info["icc_profile"] = raw.info.get("icc_profile")
-        image = correct(level(to_srgb(upright), fix.get("level", 0)))
+        return correct(trim(level(to_srgb(upright), fix.get("level", 0)), fix.get("crop")))
+
+
+def build(entry, fix):
+    image = prepared(entry, fix)
     w, h = image.size
     large = target_size(w, h, LARGE_EDGE, WIDE_LARGE_SHORT)
     small = target_size(w, h, SMALL_EDGE, WIDE_SMALL_SHORT)
@@ -142,6 +155,28 @@ def build(entry, fix):
     if fix:
         done["fix"] = fix
     return done
+
+
+def share_id():
+    path = DATA / "story.en.json"
+    story = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    return story.get("cover") or DEFAULT_COVER
+
+
+def build_share(entry, fix):
+    image = prepared(entry, fix)
+    w, h = image.size
+    tw, th = SHARE_SIZE
+    scale = max(tw / w, th / h)
+    rw, rh = max(tw, round(w * scale)), max(th, round(h * scale))
+    resized = image.resize((rw, rh), Image.Resampling.LANCZOS)
+    focus = fix.get("shareFocus", 0.5)
+    left = (rw - tw) // 2
+    top = round((rh - th) * focus)
+    name = f"{entry['id']}-share.jpg"
+    path = OUT / name
+    resized.crop((left, top, left + tw, top + th)).save(path, "JPEG", quality=SHARE_QUALITY, optimize=True, progressive=True)
+    return {"id": entry["id"], "file": name, "w": tw, "h": th, "bytes": path.stat().st_size}
 
 
 def main():
@@ -155,7 +190,8 @@ def main():
         ids = [pid for pid in ids if pid not in refused]
     OUT.mkdir(parents=True, exist_ok=True)
     DATA.mkdir(parents=True, exist_ok=True)
-    previous = json.loads(INDEX.read_text(encoding="utf-8")).get("photos", {}) if INDEX.exists() else {}
+    previous_index = json.loads(INDEX.read_text(encoding="utf-8")) if INDEX.exists() else {}
+    previous = previous_index.get("photos", {})
     fixes = json.loads(FIXES.read_text(encoding="utf-8")).get("photos", {}) if FIXES.exists() else {}
     photos = {}
     for pid in ids:
@@ -169,12 +205,30 @@ def main():
     for stale in OUT.glob("*.webp"):
         if stale.name not in keep:
             stale.unlink()
+    share = None
+    sid = share_id()
+    if catalogue.get(sid, {}).get("status") == "usable":
+        done = previous_index.get("share")
+        fix = fixes.get(sid) or {}
+        if done and not force and done.get("id") == sid and done.get("fix") == (fix or None) and (OUT / done["file"]).exists():
+            share = done
+        else:
+            share = build_share(catalogue[sid], fix)
+            if fix:
+                share["fix"] = fix
+            print("share", share["file"], share["w"], "x", share["h"], round(share["bytes"] / 1024), "KB")
+    for stale in OUT.glob("*-share.jpg"):
+        if not share or stale.name != share["file"]:
+            stale.unlink()
     total = sum(p["bytes"] for p in photos.values())
-    INDEX.write_text(json.dumps({
+    index = {
         "selection": "story" if from_story else "starter",
         "totalBytes": total,
         "photos": photos,
-    }, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    }
+    if share:
+        index["share"] = share
+    INDEX.write_text(json.dumps(index, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(photos)} photos, {total / 1048576:.1f} MB, selection from {'story' if from_story else 'starter list'}")
 
 

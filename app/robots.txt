@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /diag
+Sitemap: https://yoi-tabi-o.noetx.com/sitemap.xml

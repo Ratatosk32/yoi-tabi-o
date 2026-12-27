@@ -50,7 +50,9 @@ export function figure(block, ctx, { cover = false } = {}) {
   const sizes = kind === 'tall' || kind === 'scroll' ? '(min-width: 760px) 30rem, 100vw' : '(min-width: 1400px) 52rem, (min-width: 1100px) 56vw, 100vw';
   const img = image(block.id, meta, { sizes, alt, eager: cover && ctx.eager });
   const frame = h('div.ph-frame', block.focus ? { style: { '--focus': block.focus } } : null, img);
-  const open = h('button.ph-open', { type: 'button', 'aria-label': fill(ctx.ui.openPhoto, { alt: alt || block.id }), on: { click: () => openLightbox(index) } }, frame);
+  const open = ctx.static
+    ? h('a.ph-open', { href: photoUrl(block.id, 'l') }, frame)
+    : h('button.ph-open', { type: 'button', 'aria-label': fill(ctx.ui.openPhoto, { alt: alt || block.id }), on: { click: () => openLightbox(index) } }, frame);
   const coverShape = !cover || !meta ? '' : meta.w / meta.h > 2 ? '.is-pano' : meta.h > meta.w ? '.is-tall' : '';
   return h('figure.ph' + (cover ? '.ch-cover' + coverShape : '.ph-' + kind), { dataset: { photo: block.id } },
     open,
@@ -68,12 +70,11 @@ export function gallery(block, ctx) {
   ids.forEach((id, i) => {
     const alt = alts[i] || plain(captions[i] || block.caption || '');
     const index = register(id, captions[i] || block.caption || '', alt);
-    grid.append(h('button', {
-      type: 'button',
-      'aria-label': fill(ctx.ui.openPhoto, { alt: alt || id }),
-      style: block.focus?.[i] ? { '--focus': block.focus[i] } : null,
-      on: { click: () => openLightbox(index) },
-    }, image(id, metas[i], { sizes: '(min-width: 600px) 33vw, 50vw', alt })));
+    const style = block.focus?.[i] ? { '--focus': block.focus[i] } : null;
+    const picture = image(id, metas[i], { sizes: '(min-width: 600px) 33vw, 50vw', alt });
+    grid.append(ctx.static
+      ? h('a', { href: photoUrl(id, 'l'), style }, picture)
+      : h('button', { type: 'button', 'aria-label': fill(ctx.ui.openPhoto, { alt: alt || id }), style, on: { click: () => openLightbox(index) } }, picture));
   });
   return h('figure.gallery', { dataset: { photos: ids.join(' ') } }, grid, block.caption ? h('figcaption', ctx.inline(block.caption)) : null);
 }

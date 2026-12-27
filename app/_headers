@@ -6,7 +6,10 @@
   Cache-Control: no-cache
 /data/*
   Cache-Control: no-cache
-/*
+/diag
   X-Robots-Tag: noindex
+/diag.html
+  X-Robots-Tag: noindex
+/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer

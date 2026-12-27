@@ -62,8 +62,28 @@
       }
     },
     "tokyo-again": {
-      "id": "P150",
-      "focus": "50% 50%"
+      "id": "P148",
+      "focus": "50% 55%",
+      "caption": {
+        "en": "Akihabara on a rainy evening: umbrellas in a narrow lane of glowing signs.",
+        "ja": "雨の夕暮れの秋葉原。光る看板の並ぶ細い路地に、傘が揺れる。"
+      },
+      "alt": {
+        "en": "A narrow wet street at dusk with umbrellas, glowing shop signs and a long red vertical banner.",
+        "ja": "夕暮れの濡れた細い通り。傘をさした人々、光る店の看板、長く赤い垂れ幕。"
+      }
+    },
+    "tokyo-blue": {
+      "id": "P154",
+      "focus": "50% 40%",
+      "caption": {
+        "en": "Tokyo Tower above the maples of Shiba Park, the sky clearing after the rain.",
+        "ja": "芝公園のモミジの上にそびえる東京タワー。雨のあと、空が晴れていく。"
+      },
+      "alt": {
+        "en": "Tokyo Tower's red and white lattice rising above bright red maple leaves against a blue sky with clouds.",
+        "ja": "青空と雲を背に、真っ赤なモミジの上にそびえる東京タワーの紅白の鉄骨。"
+      }
     },
     "sumida-night": {
       "id": "P174",

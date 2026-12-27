@@ -86,6 +86,13 @@ export async function loadStory(lang) {
   return stories[lang];
 }
 
+let photoBase = null;
+
+export function setPhotoBase(base) {
+  photoBase = base;
+}
+
 export function photoUrl(id, size) {
-  return new URL(`../photos/${id}-${size}.webp`, import.meta.url).href;
+  const file = `${id}-${size}.webp`;
+  return photoBase === null ? new URL(`../photos/${file}`, import.meta.url).href : photoBase + file;
 }

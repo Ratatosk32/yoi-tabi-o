@@ -35,6 +35,7 @@ function term(kanji, romaji, gloss, ctx) {
   const body = isJa
     ? h('span', { lang: 'ja' }, kanji)
     : h('ruby', h('i', romaji), h('rp', '('), h('rt', { lang: 'ja' }, kanji), h('rp', ')'));
+  if (ctx.static) return h('span.term', { title: gloss || null }, body);
   const btn = h('button.term', { type: 'button', 'aria-label': label, 'aria-haspopup': 'dialog', 'aria-expanded': 'false' }, body);
   btn.addEventListener('click', () => ctx.openTerm(btn, { kanji, romaji, gloss }));
   return btn;

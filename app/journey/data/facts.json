@@ -12,8 +12,8 @@
   "ja": "赤提灯",
   "romaji": "akachochin",
   "source": {
-   "label": "Wikipedia: Izakaya",
-   "url": "https://en.wikipedia.org/wiki/Izakaya"
+   "label": "Kotobank: Digital Daijisen, 'izakaya' (Japanese)",
+   "url": "https://kotobank.jp/word/%E5%B1%85%E9%85%92%E5%B1%8B-30377"
   }
  },
  "ueno-ao-shingo": {
@@ -227,14 +227,14 @@
    "ja": "かつて海だった池"
   },
   "text": {
-   "en": "In the Jomon period the site of Shinobazu Pond was a cove of Tokyo Bay. The sea retreated, leaving marshes, and the pond is what remains of them.",
-   "ja": "縄文時代、不忍池のあたりは東京湾の入り江だった。海が退いて湿地が残り、その名残が今の池である。"
+   "en": "The site of Shinobazu Pond was once an inlet of Tokyo Bay. When the inlet retreated, around the Heian period, the water left behind became the pond.",
+   "ja": "不忍池のあたりは、かつて東京湾の入り江だった。平安時代ごろにその入り江が退き、あとに残された水が池になった。"
   },
   "ja": "不忍池",
   "romaji": "Shinobazu-no-ike",
   "source": {
-   "label": "Wikipedia: Shinobazu Pond",
-   "url": "https://en.wikipedia.org/wiki/Shinobazu_Pond"
+   "label": "National Diet Library: Ueno, Japanese Landmarks in Nishiki-e and Photographs (Japanese)",
+   "url": "https://www.ndl.go.jp/landmarks/sights/ueno"
   }
  },
  "shinobazu-drain": {
@@ -329,14 +329,14 @@
    "ja": "日本一の天守、1657年に消ゆ"
   },
   "text": {
-   "en": "Edo Castle's five-storey keep stood about 51 metres tall, the highest castle tower in Japan. It burned in the Meireki fire of 1657 and was never rebuilt. Its stone base, about 41 by 45 metres and 11 metres high, still stands in the East Gardens.",
-   "ja": "江戸城の五層の天守は高さ約51メートル、日本一高い天守だった。1657年の明暦の大火で焼け落ち、二度と再建されなかった。約41×45メートル、高さ11メートルの石造りの天守台は、今も東御苑に残っている。"
+   "en": "Edo Castle's keep was the tallest castle tower ever built in Japan. It burned in the Meireki fire of 1657 and was never rebuilt. The stone base laid in 1658 for its replacement, 46 by 42 metres and 10 metres high, still stands in the East Gardens.",
+   "ja": "江戸城の天守は、日本でこれまでに築かれた城の天守のなかでもっとも高かった。1657年の明暦の大火で焼け落ち、二度と再建されなかった。再建のために1658年に築かれた天守台は、46×42メートル、高さ10メートル。今も東御苑に残っている。"
   },
   "ja": "天守台",
   "romaji": "tenshudai",
   "source": {
-   "label": "Wikipedia: Edo Castle",
-   "url": "https://en.wikipedia.org/wiki/Edo_Castle"
+   "label": "Japan Tourism Agency multilingual database: Tenshudai",
+   "url": "https://www.mlit.go.jp/tagengo-db/H30-00468.html"
   }
  },
  "imperial-palace-moats": {
@@ -550,14 +550,14 @@
    "ja": "オレンジの線"
   },
   "text": {
-   "en": "The Chuo Line (Rapid) is coloured orange vermilion on railway maps, and its E233 trains, in service since 26 December 2006, wear stripes of that colour. In the post-war years its trains ran at about 300% of capacity.",
-   "ja": "中央線快速は路線図でオレンジバーミリオンに塗られ、2006年12月26日から走るE233系もその色の帯をまとっている。戦後まもない頃、この線の電車は乗車率およそ300%で走っていた。"
+   "en": "The orange-striped E233 trains of the Chuo Line (Rapid) are JR East's breakdown-resistant commuter design, with backup sets of main equipment, and began running on the line in December 2006.",
+   "ja": "中央線快速を走るオレンジ帯のE233系は、主要な機器を二重にして故障に強くしたJR東日本の通勤電車で、2006年12月からこの線を走りはじめた。"
   },
   "ja": "中央線快速",
   "romaji": "Chuo-sen Kaisoku",
   "source": {
-   "label": "Wikipedia: Chuo Line (Rapid)",
-   "url": "https://en.wikipedia.org/wiki/Ch%C5%AB%C5%8D_Line_(Rapid)"
+   "label": "JR East press release, 6 March 2007",
+   "url": "https://www.jreast.co.jp/e/press/20070301/index.html"
   }
  },
  "ochanomizu-chuo-sobu": {
@@ -567,14 +567,14 @@
    "ja": "黄色い線"
   },
   "text": {
-   "en": "The yellow trains are the Chuo-Sobu Line, a local service running 60.2 km across the metropolis from Mitaka in the west to Chiba in the east, with 39 stations.",
-   "ja": "黄色い電車は中央・総武線各駅停車。西の三鷹から東の千葉まで、首都圏を横断する60.2km、39駅の路線だ。"
+   "en": "The yellow trains are the Chuo-Sobu Line, a local service running across the metropolis from Mitaka in the west to Chiba in the east.",
+   "ja": "黄色い電車は中央・総武線各駅停車。西の三鷹から東の千葉まで、首都圏を横断して走る。"
   },
   "ja": "中央・総武線",
   "romaji": "Chuo-Sobu-sen",
   "source": {
-   "label": "Wikipedia: Chuo-Sobu Line",
-   "url": "https://en.wikipedia.org/wiki/Chuo-Sobu_Line"
+   "label": "JR East: Mitaka Station timetable",
+   "url": "https://timetables.jreast.co.jp/en/timetable/list1463.html"
   }
  },
  "ochanomizu-gorge": {
@@ -584,14 +584,14 @@
    "ja": "丘を貫いて移された川"
   },
   "text": {
-   "en": "The green ravine the trains run through was not always a river valley. Ochanomizu was a highland between two valleys, and in the Edo period the Kanda River was rerouted to pass through it.",
-   "ja": "電車が走る緑の谷は、もとから川の谷だったわけではない。御茶ノ水はふたつの谷にはさまれた台地で、江戸時代、神田川がそこを貫くように付け替えられたのである。"
+   "en": "The green ravine the trains run through was not always a river valley. In the Edo period the Sendai domain, on the shogunate's orders, dug through the plateau here to carry the Kanda River as part of Edo Castle's outer moat, finishing in 1661.",
+   "ja": "電車が走る緑の谷は、もとから川の谷だったわけではない。江戸時代、仙台藩が幕府の命を受けてこの台地を掘り割り、神田川を江戸城の外堀の一部として通した。工事が終わったのは1661年である。"
   },
   "ja": "神田川",
   "romaji": "Kanda-gawa",
   "source": {
-   "label": "Wikipedia: Ochanomizu Station",
-   "url": "https://en.wikipedia.org/wiki/Ochanomizu_Station"
+   "label": "Sendai City: Sendaibori (Japanese)",
+   "url": "https://www.city.sendai.jp/tokyojimu/shise/tokyo/masamuneko/sendaibori.html"
   }
  },
  "ochanomizu-hijiribashi": {
@@ -624,8 +624,8 @@
   "ja": "丸ノ内線",
   "romaji": "Marunouchi-sen",
   "source": {
-   "label": "Wikipedia: Ochanomizu Station",
-   "url": "https://en.wikipedia.org/wiki/Ochanomizu_Station"
+   "label": "Tokyo Metro: corporate history (Japanese)",
+   "url": "https://www.tokyometro.jp/corporate/profile/history/index.html"
   }
  },
  "ochanomizu-name": {
@@ -726,8 +726,8 @@
   "ja": "小田急小田原線",
   "romaji": "Odakyu Odawara-sen",
   "source": {
-   "label": "Wikipedia: Odakyu Odawara Line",
-   "url": "https://en.wikipedia.org/wiki/Odakyu_Odawara_Line"
+   "label": "Odakyu Electric Railway: company history (Japanese)",
+   "url": "https://www.odakyu.jp/company/history/"
   }
  },
  "yoyogi-romancecar": {
@@ -788,14 +788,14 @@
    "ja": "出口は200通り"
   },
   "text": {
-   "en": "The whole above- and underground complex has well over 200 exits and, counting the private railways next door, 35 platforms. Getting lost here is not a failure; it is a rite of passage.",
-   "ja": "地上と地下にまたがる駅全体の出口は優に200を超え、隣接する私鉄を含めればホームは35面。ここで迷うのは失敗ではない。通過儀礼である。"
+   "en": "The whole above- and underground complex has well over 200 exits and, counting the private railways next door, 36 platforms. Getting lost here is not a failure; it is a rite of passage.",
+   "ja": "地上と地下にまたがる駅全体の出口は優に200を超え、隣接する私鉄を含めればホームは36面。ここで迷うのは失敗ではない。通過儀礼である。"
   },
   "ja": "出口",
   "romaji": "deguchi",
   "source": {
-   "label": "Wikipedia: Shinjuku Station",
-   "url": "https://en.wikipedia.org/wiki/Shinjuku_Station"
+   "label": "Time Out Tokyo: the most confusing train stations in Tokyo",
+   "url": "https://www.timeout.com/tokyo/things-to-do/most-confusing-train-stations-in-tokyo"
   }
  },
  "shinjuku-gyoen-farm": {
@@ -856,14 +856,14 @@
    "ja": "ひとつの公園に3つの国"
   },
   "text": {
-   "en": "The 58.3-hectare garden combines French formal and English landscape gardens in the north with a traditional Japanese garden in the south, and about 1,500 cherry trees among more than 20,000 trees.",
-   "ja": "58.3ヘクタールの庭園は、北側にフランス式整形庭園とイギリス風景式庭園、南側に伝統的な日本庭園を組み合わせたもの。2万本を超える木々のうち、約1,500本が桜だ。"
+   "en": "The 58.3-hectare garden combines a European-style formal garden and landscape garden with a traditional Japanese garden, and about 900 cherry trees among some 10,000 trees.",
+   "ja": "58.3ヘクタールの庭園は、ヨーロッパ式の整形庭園と風景式庭園に、伝統的な日本庭園を組み合わせたもの。約1万本の木々のうち、約900本が桜だ。"
   },
   "ja": "日本庭園",
   "romaji": "Nihon teien",
   "source": {
-   "label": "Wikipedia: Shinjuku Gyoen",
-   "url": "https://en.wikipedia.org/wiki/Shinjuku_Gyoen"
+   "label": "Ministry of the Environment: Shinjuku Gyoen overview",
+   "url": "https://policies.env.go.jp/national-garden/shinjukugyoen/english/intro/overview/"
   }
  },
  "shibuya-crossing": {
@@ -873,14 +873,14 @@
    "ja": "青信号1回で最大3,000人"
   },
   "text": {
-   "en": "A 2014 survey estimated about 260,000 pedestrians a day on weekdays at the scramble crossing and 390,000 on days off; one estimate puts a single green phase at as many as 3,000 people. Since June 2024, drinking in public around it is banned every night from 6 pm to 5 am.",
-   "ja": "2014年の調査では、スクランブル交差点を渡る歩行者は平日で1日約26万人、休日は39万人と推計された。1回の青信号で3,000人に達するという推計もある。2024年6月からは、周辺での路上飲酒が毎晩18時から翌朝5時まで禁止されている。"
+   "en": "More than 500,000 pedestrians a day are said to use the scramble crossing, and about 3,000 cross on a single green light. Since October 2024, drinking in public around Shibuya Station is banned all year from 6 pm to 5 am.",
+   "ja": "スクランブル交差点を渡る歩行者は1日50万人を超えるといわれ、1回の青信号で約3,000人が渡る。2024年10月からは、渋谷駅周辺での路上飲酒が一年を通じて18時から翌朝5時まで禁止されている。"
   },
   "ja": "スクランブル交差点",
   "romaji": "sukuranburu kosaten",
   "source": {
-   "label": "Wikipedia: Shibuya Crossing",
-   "url": "https://en.wikipedia.org/wiki/Shibuya_Crossing"
+   "label": "Tokyo Metropolitan Road Improvement and Management Corporation, TRM magazine no. 24 (Japanese)",
+   "url": "https://www.tmpc.or.jp/Portals/0/images/02_about-us/trmag/trmag_24.pdf"
   }
  },
  "shibuya-hachiko": {
@@ -913,8 +913,8 @@
   "ja": "国立科学博物館",
   "romaji": "Kokuritsu Kagaku Hakubutsukan",
   "source": {
-   "label": "Wikipedia: Hachiko",
-   "url": "https://en.wikipedia.org/wiki/Hachik%C5%8D"
+   "label": "Japan Up Close (Ministry of Foreign Affairs): National Museum of Nature and Science",
+   "url": "https://japanupclose.web-japan.org/techculture/c20240315_4.html"
   }
  },
  "tokyo-station-amsterdam": {
@@ -1689,14 +1689,14 @@
    "ja": "小さな池の七不思議"
   },
   "text": {
-   "en": "Local lore credits the pond with seven wonders: it is never clear, never muddy, has no inflow and no outflow, breeds no frogs, grows no algae, and holds seven parts fish to three parts water.",
-   "ja": "地元の言い伝えでは、この池には七不思議がある。澄まず、濁らず、水が流れ込まず、流れ出ず、蛙がわかず、藻が生えず、魚が七分に水が三分。"
+   "en": "Local lore credits the pond with seven wonders: it is never clear, never muddy, has no inflow and no outflow yet keeps its level, has no frogs, grows no algae, and though many fish are released into it every year, it never overflows with fish.",
+   "ja": "地元の言い伝えでは、この池には七不思議がある。澄まず、濁らず、水が流れ込まず流れ出ないのに水位が変わらず、蛙がすまず、藻が生えず、そして毎年たくさんの魚が放たれるのに、魚であふれることがない。"
   },
   "ja": "猿沢池の七不思議",
   "romaji": "Sarusawa-ike no nana-fushigi",
   "source": {
-   "label": "Wikipedia (ja): Sarusawa-ike",
-   "url": "https://ja.wikipedia.org/wiki/%E7%8C%BF%E6%B2%A2%E6%B1%A0"
+   "label": "Nara City Tourism Association: Sarusawa Pond (Japanese)",
+   "url": "https://narashikanko.or.jp/spot/nature/sarusawaike/"
   }
  },
  "sarusawa-uneme": {
@@ -1740,14 +1740,14 @@
    "ja": "厳密に言えば、草"
   },
   "text": {
-   "en": "Mōsō bamboo belongs to the grass family. It can reach 28 metres and has been recorded growing as much as 119 cm in twenty-four hours. Stand still long enough and you could almost watch it.",
-   "ja": "孟宗竹はイネ科の植物だ。高さは28メートルに達することがあり、24時間で119cm伸びた記録もある。じっと立っていれば、伸びるところが見えそうなほどだ。"
+   "en": "Bamboo belongs to the grass family, and mōsō bamboo has been recorded growing more than a metre in a single day. Stand still long enough and you could almost watch it.",
+   "ja": "竹はイネ科の植物で、孟宗竹では1日に1メートル以上伸びた記録もある。じっと立っていれば、伸びるところが見えそうなほどだ。"
   },
   "ja": "竹",
   "romaji": "take",
   "source": {
-   "label": "Wikipedia: Phyllostachys edulis",
-   "url": "https://en.wikipedia.org/wiki/Phyllostachys_edulis"
+   "label": "Ministry of Agriculture, Forestry and Fisheries: aff magazine, March 2021, Life with Bamboo (Japanese)",
+   "url": "https://www.maff.go.jp/j/pr/aff/2103/pdf/aff2103_02.pdf"
   }
  },
  "arashiyama-bamboo-nonomiya": {
@@ -1859,14 +1859,14 @@
    "ja": "ひとつの川に3つの名前"
   },
   "text": {
-   "en": "The river changes its name like a traveller changes trains: through the gorge from Kameoka it is the Hozu, above Togetsukyo it is the Oi, and below the bridge it becomes the Katsura.",
-   "ja": "この川は、旅人が電車を乗り換えるように名前を変える。亀岡からの渓谷では保津川、渡月橋の上流では大堰川、橋の下流では桂川になる。"
+   "en": "The river changes its name like a traveller changes trains: officially it is the Katsura, but from Hozu Bridge near Kameoka it is known as the Hozu, and around Arashiyama, where Togetsukyo crosses it, as the Oi.",
+   "ja": "この川は、旅人が電車を乗り換えるように名前を変える。正式な名前は桂川だが、亀岡の保津橋から下流は保津川、渡月橋の架かる嵐山のあたりでは大堰川と呼ばれる。"
   },
   "ja": "保津川・大堰川・桂川",
   "romaji": "Hozugawa, Ōigawa, Katsuragawa",
   "source": {
-   "label": "Wikipedia (ja): Katsura River",
-   "url": "https://ja.wikipedia.org/wiki/%E6%A1%82%E5%B7%9D_(%E6%B7%80%E5%B7%9D%E6%B0%B4%E7%B3%BB)"
+   "label": "Kyoto Prefecture: Arashiyama Park (Japanese)",
+   "url": "https://www.pref.kyoto.jp/koen-annai/ara.html"
   }
  },
  "iwatayama-cage": {
@@ -1910,14 +1910,14 @@
    "ja": "世界でいちばん北に住む猿"
   },
   "text": {
-   "en": "The Japanese macaque is the northernmost-living non-human primate: no other lives farther north or in a colder climate. In Japan it is often simply saru, monkey, because it is the only native species. In 1972 a troop from Kyoto was even moved to a primate observatory in Texas.",
-   "ja": "ニホンザルは、人間以外の霊長類としてもっとも北に暮らす種だ。これより北、これより寒い土地に住む霊長類はいない。日本では単に「猿」と呼ばれることが多い。在来の猿はこの一種しかいないからだ。1972年には、京都の群れがアメリカ・テキサス州の霊長類観察施設に移されたこともある。"
+   "en": "The Japanese macaque is the northernmost-living non-human primate in the world. Its range runs from Kyushu to the Shimokita Peninsula at the northern tip of Honshu, and unusually for a primate it can live in cold regions with heavy snow.",
+   "ja": "ニホンザルは、人間以外の霊長類として世界でもっとも北に暮らす種だ。分布は九州から本州最北端の下北半島まで。霊長類としては珍しく、雪の多い寒い地方でも生きていける。"
   },
   "ja": "猿",
   "romaji": "saru",
   "source": {
-   "label": "Wikipedia: Japanese macaque",
-   "url": "https://en.wikipedia.org/wiki/Japanese_macaque"
+   "label": "Highlighting Japan (Government of Japan), January 2026",
+   "url": "https://www.gov-online.go.jp/hlj/en/january_2026/january_2026-12.html"
   }
  },
  "iwatayama-research": {
@@ -2165,14 +2165,14 @@
    "ja": "夜明けの記念日"
   },
   "text": {
-   "en": "Fuji stands 3,776.24 m tall. Its last recorded eruption, the Hoei eruption, began on 16 December 1707 and lasted into 1708. A mid-December sunrise over the summit is, almost to the day, an anniversary.",
-   "ja": "富士山の高さは3,776.24m。記録に残る最後の噴火である宝永大噴火は1707年12月16日に始まり、1708年まで続いた。12月半ばに山頂を照らす日の出は、ほぼその日の記念日なのだ。"
+   "en": "Fuji stands 3,776 m tall. Its last eruption, the Hoei eruption, began on 16 December 1707 and went on intermittently until the end of that month. A mid-December sunrise over the summit is, almost to the day, an anniversary.",
+   "ja": "富士山の高さは3,776m。最後の噴火である宝永大噴火は1707年12月16日に始まり、その月の末まで断続的に続いた。12月半ばに山頂を照らす日の出は、ほぼその日の記念日なのだ。"
   },
   "ja": "宝永大噴火",
   "romaji": "Hoei daifunka",
   "source": {
-   "label": "Wikipedia: Mount Fuji",
-   "url": "https://en.wikipedia.org/wiki/Mount_Fuji"
+   "label": "Japan Meteorological Agency: Fujisan eruption history (Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html"
   }
  },
  "fuji-summit-owner": {
@@ -2511,8 +2511,8 @@
   "ja": "のぞみ",
   "romaji": "Nozomi",
   "source": {
-   "label": "Wikipedia: Tokaido Shinkansen",
-   "url": "https://en.wikipedia.org/wiki/Tokaido_Shinkansen"
+   "label": "JR Central: Fact Sheets 2022",
+   "url": "https://global.jr-central.co.jp/en/company/ir/factsheets/_pdf/factsheets2022.pdf"
   }
  },
  "shizuoka-station-pass-tracks": {
@@ -2607,14 +2607,14 @@
    "ja": "よみがえった川"
   },
   "text": {
-   "en": "The Genbe River flows from Kohama Pond, a Fuji spring in Rakujuen park. Around 1960 corporate pumping cut its flow and household waste fouled it. Citizens, the NPO Groundwork Mishima and the city restored it; over 100 species now live along it.",
-   "ja": "源兵衛川は、楽寿園にある富士山の湧水池・小浜池から流れ出している。1960年ごろ、企業の地下水くみ上げで水量が減り、生活排水で汚れた。市民とNPO法人グラウンドワーク三島、そして市が再生に取り組み、今では100種を超える生きものが川沿いに暮らしている。"
+   "en": "The Genbe River is Mishima's largest spring-fed river. From around 1960, falling groundwater and household waste turned it into a rubbish-filled ditch. From 1992 the group Groundwork Mishima, now an NPO, working with citizens, the city and companies, brought it back; fireflies, kingfishers and the rare Mishima baikamo water plant have returned.",
+   "ja": "源兵衛川は、三島でいちばん大きな湧水の川だ。1960年ごろから、地下水の減少と生活排水によって、ごみの浮かぶどぶ川になってしまった。1992年からは、現在はNPO法人となったグラウンドワーク三島が市民や市、企業とともに再生に取り組み、ホタルやカワセミ、希少な水草ミシマバイカモが戻ってきた。"
   },
   "ja": "源兵衛川",
   "romaji": "Genbe-gawa",
   "source": {
-   "label": "Wikipedia (ja): Genbe River",
-   "url": "https://ja.wikipedia.org/wiki/源兵衛川"
+   "label": "Japan Water Prize: Groundwork Mishima, Minister of the Environment Award (Japanese)",
+   "url": "https://www.japanriver.or.jp/taisyo/oubo_jyusyou/jyusyou_katudou/no18/no18_pdf/gwmishima.pdf"
   }
  },
  "mishima-skywalk": {
@@ -3372,14 +3372,14 @@
    "ja": "冷蔵庫からアニメへ"
   },
   "text": {
-   "en": "In the 1950s the shops sold washing machines, fridges and TVs. In the 1980s, as appliances lost their futuristic glow, they switched to home computers, drawing hobbyist otaku; the market then turned to anime, manga and video games, and the Electric Town became the capital of otaku culture.",
-   "ja": "1950年代、店々は洗濯機、冷蔵庫、テレビを売っていた。1980年代、家電が未来の輝きを失うと、店はパソコンへと舵を切り、マニアのオタクたちを引き寄せた。やがて市場はアニメ、マンガ、ゲームへと移り、電気街はオタク文化の首都になった。"
+   "en": "Akihabara grew up as an electric town selling radio parts. Then came TVs and home appliances, audio, microcomputers and PCs, game software and video; today the Electric Town draws the world for manga, anime and figures.",
+   "ja": "秋葉原は、ラジオ部品を売る電気街として育った。その後、テレビと家電、オーディオ、マイコンとパソコン、ゲームソフトとビデオへと主役が移り、今ではマンガ、アニメ、フィギュアを求めて世界中から人が集まる。"
   },
   "ja": "電気街",
   "romaji": "Denki-gai",
   "source": {
-   "label": "Wikipedia: Akihabara",
-   "url": "https://en.wikipedia.org/wiki/Akihabara"
+   "label": "Akihabara Electric Town Promotion Association: history, chapter 8",
+   "url": "https://akiba.or.jp/wp_en/archives/history08"
   }
  },
  "akihabara-under-the-tracks": {
@@ -3525,14 +3525,14 @@
    "ja": "上から下へ読む看板"
   },
   "text": {
-   "en": "Vertical shop signs follow tategaki, the traditional way of writing Japanese in columns read top to bottom, right to left. Horizontal writing spread from the Meiji era; before the end of World War II horizontal signs were read right to left, a style that survives on some old signboards, vehicles and festival food stalls.",
-   "ja": "縦長の店の看板は、日本語を上から下へ、右から左へと列で書く伝統的な縦書きに従っている。横書きが広まったのは明治以降で、第二次世界大戦が終わるまで、横書きの看板は右から左へ読むものだった。その書き方は今も、古い看板や乗り物、祭りの屋台に残っている。"
+   "en": "Vertical shop signs follow tategaki, the original way of writing Japanese, in columns read top to bottom, right to left. Horizontal writing appeared only at the end of the Edo period and in early Meiji, in two rival forms, right to left and left to right; left to right won around 1948.",
+   "ja": "縦長の店の看板は、上から下へ、右から左へと列で書く、日本語本来の書き方である縦書きに従っている。横書きが現れたのは江戸時代の終わりから明治の初めにかけてのことで、右から左と左から右のふたつの書き方が競い合った。左から右に落ち着いたのは1948年ごろである。"
   },
   "ja": "縦書き",
   "romaji": "tategaki",
   "source": {
-   "label": "Wikipedia: Horizontal and vertical writing in East Asian scripts",
-   "url": "https://en.wikipedia.org/wiki/Horizontal_and_vertical_writing_in_East_Asian_scripts"
+   "label": "KAKEN research report: writing direction in modern Japanese (Japanese)",
+   "url": "https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-10610413/106104132001kenkyu_seika_hokoku_gaiyo/"
   }
  },
  "ginza-goldfish-arrival": {
@@ -3610,14 +3610,14 @@
    "ja": "琉金"
   },
   "text": {
-   "en": "The ryukin is named after the Ryukyu Islands (now Okinawa), the route by which it was said to have reached Japan, reportedly in the 1770s. It has a short, deep body, a pronounced hump behind the head and a tail often about twice as long as the body.",
-   "ja": "琉金の名は、日本に伝わった経路とされる琉球（今の沖縄）にちなむ。伝来は1770年代といわれる。短く体高のある体、頭の後ろの目立つこぶ、そして体の倍ほどにもなる長い尾が特徴だ。"
+   "en": "The ryukin has a round red body and long, flowing tail fins, and it is the variety most often drawn in Japanese goldfish designs, from paper fans to shop curtains.",
+   "ja": "琉金は丸く赤い体と、長くたなびく尾びれをもつ金魚で、うちわからのれんまで、日本の金魚の図柄にいちばんよく描かれる品種だ。"
   },
   "ja": "琉金",
   "romaji": "ryūkin",
   "source": {
-   "label": "Wikipedia: Ryukin",
-   "url": "https://en.wikipedia.org/wiki/Ryukin"
+   "label": "Web Japan (Ministry of Foreign Affairs): goldfish in Japan",
+   "url": "https://web-japan.org/trends/11_culture/pop202003_kingyo.html"
   }
  },
  "ginza-silver-mint": {
@@ -3916,14 +3916,14 @@
    "ja": "中に五重塔"
   },
   "text": {
-   "en": "The Skytree's sway-control system is called shinbashira, after the central pillar of traditional five-storey pagodas. Its designers said the idea came from the fact that pagodas rarely topple in earthquakes.",
-   "ja": "スカイツリーの制振システムは、伝統的な五重塔の中心を貫く柱にちなんで「心柱」と呼ばれる。設計者たちは、五重塔が地震でめったに倒れないことから着想を得たと語っている。"
+   "en": "The Skytree's sway-control system is called shinbashira, after the central pillar of traditional five-storey pagodas, which are said almost never to have collapsed in earthquakes. According to the designers, Nikken Sekkei, their search for the latest damping system ended in a structure much like a pagoda's, so they borrowed the name.",
+   "ja": "スカイツリーの制振システムは、伝統的な五重塔の中心を貫く柱にちなんで「心柱」と呼ばれる。五重塔は、地震で倒れたことがほとんどないといわれる。設計を担った日建設計によれば、最新の制振システムを追い求めた末にたどり着いたのが五重塔によく似た構造だったため、その名を借りたのだという。"
   },
   "ja": "心柱",
   "romaji": "shinbashira",
   "source": {
-   "label": "Wikipedia: Shinbashira",
-   "url": "https://en.wikipedia.org/wiki/Shinbashira"
+   "label": "Highlighting Japan (Government of Japan), December 2011 (Japanese)",
+   "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201112/201112_01j.html"
   }
  },
  "sumida-river-beer-mug": {
@@ -3967,14 +3967,14 @@
    "ja": "東京での呼び名"
   },
   "text": {
-   "en": "The sculpture is nicknamed kin no unko, the 'golden turd', and the hall the 'poo building'. It is hollow and was built by shipbuilders using submarine construction techniques.",
-   "ja": "このオブジェのあだ名は「金のうんこ」、ホールのほうは「うんこビル」。中は空洞で、造船会社が潜水艦の建造技術を使って造った。"
+   "en": "Asahi says the sculpture is a flame, but Tokyo has long called it the 'golden poo', kin no unko, because its shape matches the way Japan draws droppings.",
+   "ja": "アサヒはこのオブジェを炎だとしているが、東京では昔から「金のうんこ」と呼ばれてきた。日本でおなじみの、あのうんちの絵の形にそっくりだからだ。"
   },
   "ja": "金のうんこ",
   "romaji": "kin no unko",
   "source": {
-   "label": "Wikipedia: Asahi Beer Hall",
-   "url": "https://en.wikipedia.org/wiki/Asahi_Beer_Hall"
+   "label": "SoraNews24, 7 November 2017",
+   "url": "https://soranews24.com/2017/11/07/tokyos-famous-giant-golden-poo-disappears-form-view-but-is-it-gone-for-good/"
   }
  },
  "sumida-river-river-walk": {

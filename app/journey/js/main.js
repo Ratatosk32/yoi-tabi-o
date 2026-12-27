@@ -1,6 +1,6 @@
 import { h, clear, reducedMotion } from './dom.js';
 import { loadShared, loadStory, loadLangExtras } from './data.js';
-import { LANGS, savedLang, saveLang, langById, uiStrings, hiddenLang } from './i18n.js';
+import { LANGS, savedLang, saveLang, langById, uiStrings, hiddenLang, urlLang } from './i18n.js';
 import { renderArticle } from './article.js';
 import { createMap } from './map.js';
 import { initPopover, closePopover } from './popover.js';
@@ -13,7 +13,7 @@ const els = {
   mapToggle: $('map-toggle'), lang: $('lang-switch'), theme: $('theme-toggle'), back: document.querySelector('.mh-back'), seal: document.querySelector('.mh-seal'),
 };
 
-const app = { shared: null, lang: 'en', ui: uiStrings('en'), story: null, chapters: [], legChapters: new Map(), map: null, active: -1, activeSpot: null, rendering: false };
+const app = { shared: null, lang: 'en', ui: uiStrings('en'), story: null, chapters: [], legChapters: new Map(), map: null, active: -1, activeSpot: null, rendering: false, prerendered: !!els.story.querySelector('.chapter') };
 
 function currentTheme() {
   const t = document.documentElement.dataset.theme;
@@ -124,6 +124,36 @@ function scheduleSettle() {
   settleTimer = setTimeout(settleNotes, 120);
 }
 
+function readAnchor() {
+  if (scrollY < 1) return null;
+  for (const section of els.story.querySelectorAll('.chapter')) {
+    const kids = [...section.children];
+    const index = kids.findIndex((el) => el.getBoundingClientRect().bottom > 0);
+    if (index >= 0) return { id: section.id, index, top: kids[index].getBoundingClientRect().top };
+  }
+  return null;
+}
+
+function restoreAnchor(anchor) {
+  const el = document.getElementById(anchor.id)?.children[anchor.index];
+  if (el) scrollBy({ top: el.getBoundingClientRect().top - anchor.top, behavior: 'instant' });
+}
+
+function adoptImages(fresh, old) {
+  const key = (img) => (img.parentElement?.localName === 'picture' ? 'picture ' : '') + img.src;
+  const pool = new Map();
+  for (const root of old) for (const img of root.querySelectorAll('img')) pool.set(key(img), [...(pool.get(key(img)) || []), img]);
+  for (const root of fresh) {
+    for (const img of [...root.querySelectorAll('img')]) {
+      const prev = pool.get(key(img))?.shift();
+      if (!prev) continue;
+      for (const { name, value } of img.attributes) if (name !== 'src' && name !== 'srcset' && prev.getAttribute(name) !== value) prev.setAttribute(name, value);
+      if (img.parentElement.localName === 'picture') img.parentElement.replaceWith(prev.parentElement);
+      else img.replaceWith(prev);
+    }
+  }
+}
+
 function regionOfSpot(id) {
   return app.shared.places.spots.find((s) => s.id === id)?.region;
 }
@@ -191,7 +221,14 @@ async function render(lang, keep) {
   document.title = plain(story.title) || document.title;
   els.back.setAttribute('aria-label', app.ui.backToApp);
   els.seal.setAttribute('aria-label', app.ui.top);
-  const { chapters } = renderArticle({ story, shared: app.shared, lang: fallback || lang, ui: app.ui, notice: fixture || app.shared.fixture.facts || app.shared.fixture.places ? app.ui.placeholder : fallback ? app.ui.translationPending : null, heroEl: els.hero, storyEl: els.story });
+  const anchor = app.prerendered ? readAnchor() : null;
+  const heroEl = document.createElement('section');
+  const storyEl = document.createElement('main');
+  const { chapters } = renderArticle({ story, shared: app.shared, lang: fallback || lang, ui: app.ui, notice: fixture || app.shared.fixture.facts || app.shared.fixture.places ? app.ui.placeholder : fallback ? app.ui.translationPending : null, heroEl, storyEl });
+  if (app.prerendered) adoptImages([heroEl, storyEl], [els.hero, els.story]);
+  els.hero.replaceChildren(...heroEl.childNodes);
+  els.story.replaceChildren(...storyEl.childNodes);
+  app.prerendered = false;
   app.chapters = chapters;
   app.map.setChapters(new Map(chapters.map((c) => [c.id, new Set([c.spot, ...[...c.el.querySelectorAll('[data-spot]')].map((el) => el.dataset.spot)].filter(Boolean))])));
   app.legChapters = assignLegs(chapters, story, app.shared.route.legs || []);
@@ -206,6 +243,8 @@ async function render(lang, keep) {
     if (el) scrollTo({ top: el.getBoundingClientRect().top + scrollY + keep.offset, behavior: 'auto' });
   }
   settleNotes();
+  if (anchor) restoreAnchor(anchor);
+  document.documentElement.classList.remove('relang');
   document.fonts?.ready.then(settleNotes);
   app.rendering = false;
   spy();
@@ -222,11 +261,18 @@ async function switchLang(id) {
 
 function showError(e) {
   console.error(e);
+  document.documentElement.classList.remove('relang');
+  if (app.prerendered) return;
   clear(els.story).append(h('p.loading', { role: 'alert' }, app.ui.loadError));
 }
 
 async function boot() {
   initPopover();
+  if (app.prerendered) {
+    settleNotes();
+    document.fonts?.ready.then(settleNotes);
+  }
+  addEventListener('resize', scheduleSettle, { passive: true });
   els.theme.addEventListener('click', () => setTheme(currentTheme() === 'dark' ? 'light' : 'dark'));
   els.mapToggle.addEventListener('click', toggleMap);
   try {
@@ -235,7 +281,7 @@ async function boot() {
     showError(e);
     return;
   }
-  const lang = hiddenLang() || savedLang();
+  const lang = hiddenLang() || urlLang() || savedLang();
   await loadLangExtras(lang);
   app.ui = uiStrings(lang);
   app.map = createMap(els.panel, {
@@ -250,7 +296,6 @@ async function boot() {
   }
   addEventListener('scroll', onScroll, { passive: true });
   addEventListener('resize', onScroll, { passive: true });
-  addEventListener('resize', scheduleSettle, { passive: true });
   if (location.hash.length > 1) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
   document.documentElement.dataset.ready = '1';
 }

@@ -3,10 +3,18 @@ import { inline, plain } from './markup.js';
 import { fill } from './i18n.js';
 import { figure, gallery, image, resetPhotos } from './photos.js';
 import { factBody, openFact, openTerm } from './popover.js';
+import { photoUrl } from './data.js';
 
-const NUMERALS = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二', '十三', '十四', '十五'];
+const DIGITS = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九'];
 
-export function renderArticle({ story, shared, lang, ui, notice, heroEl, storyEl }) {
+export function kanjiNumber(n) {
+  if (n < 10) return DIGITS[n] || String(n);
+  if (n >= 100) return String(n);
+  const tens = Math.floor(n / 10);
+  return (tens > 1 ? DIGITS[tens] : '') + '十' + DIGITS[n % 10];
+}
+
+export function renderArticle({ story, shared, lang, ui, notice, heroEl, storyEl, staticHtml = false }) {
   const facts = shared.facts;
   const photos = shared.photos;
   const order = [];
@@ -16,9 +24,11 @@ export function renderArticle({ story, shared, lang, ui, notice, heroEl, storyEl
     return order.indexOf(id) + 1;
   };
   const spotByJa = new Map(shared.places.spots.map((s) => [s.name?.ja, s.id]));
+  const referenced = new Set();
 
   const ctx = {
     lang, ui, photos, facts,
+    static: staticHtml,
     eager: true,
     factNumber: numberOf,
     factMarker(id) {
@@ -26,6 +36,11 @@ export function renderArticle({ story, shared, lang, ui, notice, heroEl, storyEl
       if (!fact) return null;
       const n = numberOf(id);
       const title = (fact.title && (fact.title[lang] || fact.title.en)) || '';
+      if (staticHtml) {
+        const first = !referenced.has(id);
+        referenced.add(id);
+        return h('a.fm', { href: '#fn-' + n, id: first ? 'fnref-' + n : null, 'aria-label': `${fill(ui.fact, { n })}: ${title}`, dataset: { fact: id } }, String(n));
+      }
       const btn = h('button.fm', { type: 'button', 'aria-label': `${fill(ui.fact, { n })}: ${title}`, 'aria-haspopup': 'dialog', 'aria-expanded': 'false', dataset: { fact: id } }, String(n));
       btn.addEventListener('click', () => openFact(btn, fact, n, ui, lang));
       return btn;
@@ -58,7 +73,7 @@ export function renderArticle({ story, shared, lang, ui, notice, heroEl, storyEl
     if (cover) section.append(figure(cover, { ...ctx, eager: ci === 0 }, { cover: true }));
     const jaLen = ch.titleJa ? Array.from(ch.titleJa).length : 0;
     section.append(h('header.ch-head', { style: jaLen ? { '--ja-len': String(jaLen) } : null },
-      h('span.ch-seal', { 'aria-hidden': 'true', lang: 'ja' }, NUMERALS[ci] || String(ci + 1)),
+      h('span.ch-seal', { 'aria-hidden': 'true', lang: 'ja' }, kanjiNumber(ci + 1)),
       h('p.ch-kicker', kickerText(ch, ci, ui)),
       h('h2.ch-title', { id: 'cht-' + ch.id }, ctx.inline(ch.title)),
       ch.date ? h('p.ch-date', ch.date) : null,
@@ -79,7 +94,7 @@ export function renderArticle({ story, shared, lang, ui, notice, heroEl, storyEl
     chapters.push({ id: ch.id, el: section, region: ch.region, spot: ch.spot, title: plain(ch.title), kicker: kickerText(ch, ci, ui), index: ci });
   });
 
-  storyEl.append(colophon(order, facts, shared, ui, lang, ctx.inline));
+  storyEl.append(colophon(order, facts, shared, ui, lang, ctx.inline, staticHtml));
   return { chapters };
 }
 
@@ -98,17 +113,18 @@ function groupAsides(blocks) {
 }
 
 function menuBoard(group, ctx) {
-  const wide = matchMedia('(min-width: 760px)').matches;
+  const wide = ctx.static || matchMedia('(min-width: 760px)').matches;
   const source = (b) => (b.source?.url ? h('p.note-source', h('a', { href: b.source.url, target: '_blank', rel: 'noopener' }, `${ctx.ui.source}: ${b.source.label || new URL(b.source.url).hostname}`)) : null);
   return h('aside.menu', { 'aria-label': `${ctx.ui.menuTitle}: ${plain(group.about)}` },
     h('p.menu-head', h('span.menu-ja', { lang: 'ja', 'aria-hidden': 'true' }, ctx.ui.menuJa), h('span.menu-about', plain(group.about))),
-    h('ol.menu-list', group.items.map((b) => h('li.menu-item',
+    h('div.menu-list', group.items.map((b) => h('article.menu-item',
       h('details', { open: wide || (b.text || '').length < 200 ? true : null },
         h('summary',
-          b.ja ? h('span.menu-kanji', { lang: 'ja' }, b.ja) : null,
-          h('span.menu-name',
-            b.romaji && ctx.lang !== 'ja' ? h('span.menu-romaji', b.romaji) : null,
-            b.title ? h('span.menu-title', ctx.inline(b.title)) : null)),
+          h('h3.menu-dish',
+            b.ja ? h('span.menu-kanji', { lang: 'ja' }, b.ja) : null,
+            h('span.menu-name',
+              b.romaji && ctx.lang !== 'ja' ? h('span.menu-romaji', b.romaji) : null,
+              b.title ? h('span.menu-title', ctx.inline(b.title)) : null))),
         h('div.menu-body',
           b.text ? h('p.note-text', ctx.inline(b.text)) : null,
           source(b)))))));
@@ -177,7 +193,7 @@ function hero(story, photos, ui, lang, words) {
   const wideId = story.cover && photos[story.cover] ? story.cover : photos.P080 ? 'P080' : Object.keys(photos)[0];
   const tallId = story.coverTall && photos[story.coverTall] ? story.coverTall : photos.P079 ? 'P079' : wideId;
   const pic = wideId ? h('picture.hero-img',
-    tallId && photos[tallId] ? h('source', { media: '(max-aspect-ratio: 4/5)', srcset: `${img(tallId, 's')} ${photos[tallId].sw}w, ${img(tallId, 'l')} ${photos[tallId].w}w`, sizes: '100vw' }) : null,
+    tallId && photos[tallId] ? h('source', { media: '(max-aspect-ratio: 4/5)', srcset: `${photoUrl(tallId, 's')} ${photos[tallId].sw}w, ${photoUrl(tallId, 'l')} ${photos[tallId].w}w`, sizes: '100vw' }) : null,
     image(wideId, photos[wideId], { sizes: '100vw', eager: true, alt: '' })) : null;
   const minutes = Math.max(1, Math.round(words / 230));
   return [
@@ -192,16 +208,16 @@ function hero(story, photos, ui, lang, words) {
   ];
 }
 
-function img(id, size) {
-  return new URL(`../photos/${id}-${size}.webp`, import.meta.url).href;
-}
-
-function colophon(order, facts, shared, ui, lang, inlineText) {
+function colophon(order, facts, shared, ui, lang, inlineText, staticHtml) {
   const t = (f, k) => (f[k] && (f[k][lang] || f[k].en)) || '';
-  const sources = order.map((id) => facts[id]).filter((f) => f?.source?.url);
+  const sources = order.map((id, i) => ({ fact: facts[id], n: i + 1 })).filter(({ fact }) => fact?.source?.url);
+  const link = (f) => h('a', { href: f.source.url, target: '_blank', rel: 'noopener' }, f.source.label || f.source.url);
+  const entry = ({ fact: f, n }) => (staticHtml
+    ? h('li', { id: 'fn-' + n, value: String(n) }, h('strong', t(f, 'title')), '. ', t(f, 'text'), ' ', ui.source, ': ', link(f), ' ', h('a.fn-back', { href: '#fnref-' + n, 'aria-label': ui.backToText }, '↩'))
+    : h('li', t(f, 'title'), ' — ', link(f)));
   const mapCredits = shared.map?.attribution || [];
   return h('footer.colophon',
-    sources.length ? [h('h2', ui.sources), h('ol', sources.map((f) => h('li', t(f, 'title'), ' — ', h('a', { href: f.source.url, target: '_blank', rel: 'noopener' }, f.source.label || f.source.url))))] : null,
+    sources.length ? [h('h2', ui.sources), h('ol', sources.map(entry))] : null,
     h('h2', ui.credits),
     h('p', ui.photoCredit),
     mapCredits.map((c) => h('p', c.url ? h('a', { href: c.url, target: '_blank', rel: 'noopener' }, c.label) : c.label)),
